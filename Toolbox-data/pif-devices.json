@@ -1,17 +1,6 @@
 {
   "devices": [
     {
-      "name": "Pixel 6a (bluejay)",
-      "MANUFACTURER": "Google",
-      "BRAND": "google",
-      "MODEL": "Pixel 6a",
-      "DEVICE": "bluejay",
-      "PRODUCT": "bluejay_beta",
-      "FINGERPRINT": "google/bluejay_beta/bluejay:CANARY/ZP11.261016.008/16754936:user/release-keys",
-      "SECURITY_PATCH": "2026-11-05",
-      "DEVICE_INITIAL_SDK_INT": "32"
-    },
-    {
       "name": "Pixel 7 (panther)",
       "MANUFACTURER": "Google",
       "BRAND": "google",
