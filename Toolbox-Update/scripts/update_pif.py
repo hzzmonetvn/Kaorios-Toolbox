@@ -73,9 +73,8 @@ def official_images():
     """Discover OTA names on Google's Android Developers page (not a mirror)."""
     html = request(OTA_PAGE)[0].decode("utf-8")
     found = {}
-    first = FILENAME.search(html)
-    if first:
-        print("Google OTA download-link context:", repr(html[max(0, first.start()-240):first.end()+80]))
+    for match in list(FILENAME.finditer(html))[:6]:
+        print("Google OTA HTML context:", repr(html[max(0, match.start()-200):match.end()+80]))
     for match in FILENAME.finditer(html):
         device = match.group("device")
         filename = match.group(0)
