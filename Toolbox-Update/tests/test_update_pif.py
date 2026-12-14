@@ -18,6 +18,7 @@ SPEC.loader.exec_module(pif)
 
 class PixelOtaTests(unittest.TestCase):
     FILENAME = "grizzly_beta-ota-dp11.261109.008.a1-66b75907.zip"
+    DOWNLOAD_URL = "https://dl.google.com/developers/android/cinnamonbun/images/ota/" + FILENAME
     FINGERPRINT = (
         "google/grizzly_beta/grizzly:17/DP11.261109.008.A1/"
         "17161117:user/release-keys"
@@ -44,7 +45,7 @@ class PixelOtaTests(unittest.TestCase):
 
         def fake_request(url, *, byte_range=None, max_bytes=pif.MAX_HTML):
             nonlocal transferred
-            self.assertEqual(url, pif.OTA_BASE + self.FILENAME)
+            self.assertEqual(url, self.DOWNLOAD_URL)
             self.assertIsNotNone(byte_range)
             start, end = byte_range
             body = archive[start:end + 1]
@@ -53,7 +54,7 @@ class PixelOtaTests(unittest.TestCase):
             return body, f"bytes {start}-{end}/{len(archive)}"
 
         with patch.object(pif, "request", side_effect=fake_request):
-            fields = pif.read_ota_metadata(self.FILENAME)
+            fields = pif.read_ota_metadata(self.DOWNLOAD_URL)
         self.assertEqual(fields, self.metadata())
         self.assertLess(transferred, len(archive) * 0.75)
 
@@ -86,13 +87,16 @@ class PixelOtaTests(unittest.TestCase):
         devices = json.loads(pif.CATALOG.read_text())["devices"]
         self.assertEqual(len(devices), 23)
         names = "\n".join(
-            f"<button>{item['DEVICE']}_beta-ota-dp11.261109.008.a1-12345678.zip</button>"
+            f'<a href="https://dl.google.com/developers/android/cinnamonbun/images/ota/'
+            f'{item["DEVICE"]}_beta-ota-dp11.261109.008.a1-12345678.zip">Download</a>'
             for item in devices
         )
         with patch.object(pif, "request", return_value=(names.encode(), None)):
             found = pif.official_images()
         self.assertEqual(set(found), {item["DEVICE"] for item in devices})
         self.assertIn("grizzly", found)
+        self.assertEqual(found["grizzly"].split("/")[-1],
+                         "grizzly_beta-ota-dp11.261109.008.a1-12345678.zip")
 
     def test_catalog_refuses_older_google_build(self):
         original = json.loads(pif.CATALOG.read_text())
