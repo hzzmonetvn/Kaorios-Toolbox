@@ -73,8 +73,13 @@ def official_images():
     """Discover OTA names on Google's Android Developers page (not a mirror)."""
     html = request(OTA_PAGE)[0].decode("utf-8")
     found = {}
-    for match in list(FILENAME.finditer(html))[:6]:
-        print("Google OTA HTML context:", repr(html[max(0, match.start()-200):match.end()+80]))
+    print("OTA bluejay occurrences:", len(re.findall(r"bluejay_beta-ota", html)))
+    for match in FILENAME.finditer(html):
+        if match.group("device") == "bluejay":
+            print("Google OTA HTML context:", repr(html[max(0, match.start()-500):match.end()+500]))
+    index = html.find("id=\"bluejay_ota_zip\"")
+    if index >= 0:
+        print("Google OTA modal context:", repr(html[index:index+1800]))
     for match in FILENAME.finditer(html):
         device = match.group("device")
         filename = match.group(0)
