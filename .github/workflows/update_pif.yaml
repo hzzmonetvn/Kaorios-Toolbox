@@ -22,7 +22,7 @@ jobs:
         run: |
           git config --global user.name "GitHub Actions"
           git config --global user.email "actions@github.com"
-          git add Toolbox-data/pif-devices.json
+          git add Toolbox-data/pif-devices.json Toolbox-data/Pif-props.json
           # Check if there are changes
           if git diff --staged --quiet; then
             echo "No changes to commit."
