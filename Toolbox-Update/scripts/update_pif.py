@@ -25,7 +25,11 @@ ROOT = Path(__file__).resolve().parents[2]
 CATALOG = ROOT / "Toolbox-data/pif-devices.json"
 DEFAULT = ROOT / "Toolbox-data/Pif-props.json"
 OTA_PAGE = "https://developer.android.com/about/versions/17/qpr3/download-ota"
-OTA_BASE = "https://dl.google.com/dl/android/aosp/"
+OTA_BASE = "https://dl.google.com/"
+OTA_URL = re.compile(
+    r"https://dl\.google\.com/(?:dl/android/aosp|developers/android/[a-z0-9_-]+/images/ota)/"
+    r"[a-z0-9_.-]+\.zip"
+)
 DEFAULT_DEVICE = "grizzly"
 META_PATH = "META-INF/com/android/metadata"
 FILENAME = re.compile(r"(?P<device>[a-z0-9]+)_beta-ota-(?P<build>[a-z0-9.]+)-[0-9a-f]{8}\.zip")
@@ -70,34 +74,29 @@ def request(url, *, byte_range=None, max_bytes=MAX_HTML):
 
 
 def official_images():
-    """Discover OTA names on Google's Android Developers page (not a mirror)."""
+    """Discover actual official download URLs in Google's consent dialogs."""
     html = request(OTA_PAGE)[0].decode("utf-8")
     found = {}
-    print("OTA bluejay occurrences:", len(re.findall(r"bluejay_beta-ota", html)))
-    for match in FILENAME.finditer(html):
-        if match.group("device") == "bluejay":
-            print("Google OTA HTML context:", repr(html[max(0, match.start()-500):match.end()+500]))
-    index = html.find("id=\"bluejay_ota_zip\"")
-    if index >= 0:
-        print("Google OTA modal context:", repr(html[index:index+1800]))
-    for match in FILENAME.finditer(html):
-        device = match.group("device")
-        filename = match.group(0)
-        if device in found and found[device] != filename:
-            raise ValueError(f"Ambiguous OTA files for {device}")
-        found[device] = filename
+    for match in OTA_URL.finditer(html):
+        url = match.group(0)
+        filename = url.rsplit("/", 1)[-1]
+        parsed = FILENAME.fullmatch(filename)
+        if parsed is None:
+            continue
+        device = parsed.group("device")
+        if device in found and found[device] != url:
+            raise ValueError(f"Ambiguous OTA downloads for {device}")
+        found[device] = url
     if len(found) < 20 or DEFAULT_DEVICE not in found:
-        raise ValueError(f"Google OTA page is incomplete ({len(found)} devices)")
+        raise ValueError(f"Google OTA links incomplete ({len(found)} devices)")
     return found
-
 
 class RemoteZip(io.RawIOBase):
     """A seekable, read-only byte-range view of a Google-hosted OTA ZIP."""
 
     def __init__(self, url):
         super().__init__()
-        if not url.startswith(OTA_BASE) or not re.fullmatch(
-                r"[a-z0-9_.-]+\.zip", url[len(OTA_BASE):]):
+        if OTA_URL.fullmatch(url) is None:
             raise ValueError("Untrusted OTA URL")
         self.url = url
         first, content_range = request(url, byte_range=(0, 0), max_bytes=1)
@@ -168,8 +167,7 @@ class RemoteZip(io.RawIOBase):
         return b"".join(parts)
 
 
-def read_ota_metadata(filename):
-    url = OTA_BASE + filename
+def read_ota_metadata(url):
     with RemoteZip(url) as remote, zipfile.ZipFile(remote) as ota:
         entry = ota.getinfo(META_PATH)
         if entry.file_size > 65536 or entry.compress_size > 65536:
@@ -249,7 +247,7 @@ def build_catalog():
     def one(item):
         device = item["DEVICE"]
         metadata = read_ota_metadata(discovered[device])
-        return make_profile(device, item, discovered[device], metadata)
+        return make_profile(device, item, discovered[device].rsplit("/", 1)[-1], metadata)
     with ThreadPoolExecutor(max_workers=5) as pool:
         profiles = list(pool.map(one, items))
     for old_item, new_item in zip(items, profiles):
