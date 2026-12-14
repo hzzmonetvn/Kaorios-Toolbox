@@ -50,7 +50,11 @@ def request(url, *, byte_range=None, max_bytes=MAX_HTML):
     if byte_range is not None:
         headers["Range"] = f"bytes={byte_range[0]}-{byte_range[1]}"
     req = urllib.request.Request(url, headers=headers)
-    with urllib.request.urlopen(req, timeout=30) as response:
+    try:
+        response = urllib.request.urlopen(req, timeout=30)
+    except urllib.error.HTTPError as error:
+        raise ValueError(f"HTTP {error.code} from {url}") from error
+    with response:
         if response.geturl().split("/")[2] not in ("developer.android.com", "dl.google.com"):
             raise ValueError("Unexpected download host")
         expected_status = 206 if byte_range is not None else 200
