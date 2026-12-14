@@ -1,11 +1,11 @@
 {
-  "name": "Pixel 11 (cubs)",
+  "name": "Pixel 11 Pro (grizzly)",
   "MANUFACTURER": "Google",
   "BRAND": "google",
-  "MODEL": "Pixel 11",
-  "DEVICE": "cubs",
-  "PRODUCT": "cubs_beta",
-  "FINGERPRINT": "google/cubs_beta/cubs:17/DP11.261109.008.A1/17161117:user/release-keys",
+  "MODEL": "Pixel 11 Pro",
+  "DEVICE": "grizzly",
+  "PRODUCT": "grizzly_beta",
+  "FINGERPRINT": "google/grizzly_beta/grizzly:17/DP11.261109.008.A1/17161117:user/release-keys",
   "SECURITY_PATCH": "2026-11-05",
   "DEVICE_INITIAL_SDK_INT": "37"
 }
