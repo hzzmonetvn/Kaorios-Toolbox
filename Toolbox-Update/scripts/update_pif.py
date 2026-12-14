@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
-"""Refresh the public PIF device catalog from a single pinned bot snapshot."""
+"""Fetch verified Pixel Beta build properties and refresh the PIF catalog."""
 
-import datetime
+import argparse
+from concurrent.futures import ThreadPoolExecutor
+import datetime as dt
 import json
 import os
 from pathlib import Path
@@ -14,118 +16,211 @@ import urllib.request
 
 ROOT = Path(__file__).resolve().parents[2]
 CATALOG = ROOT / "Toolbox-data/pif-devices.json"
-API = "https://api.github.com/repos/KOWX712/PlayIntegrityFix"
-RAW = "https://raw.githubusercontent.com/KOWX712/PlayIntegrityFix"
-FIELDS = {"FINGERPRINT", "MANUFACTURER", "MODEL", "SECURITY_PATCH", "DEVICE_INITIAL_SDK_INT"}
-PRODUCT = re.compile(r"[a-z0-9]+_beta")
-MODEL = re.compile(r"Pixel [A-Za-z0-9 ]+")
+DEFAULT = ROOT / "Toolbox-data/Pif-props.json"
+UPSTREAM = "VictorGabriel7Dev/build.prop"
+API = f"https://api.github.com/repos/{UPSTREAM}"
+RAW = f"https://raw.githubusercontent.com/{UPSTREAM}"
+DEFAULT_DEVICE = "grizzly"  # Pixel 11 Pro
+MAX_PATCH_GAP_DAYS = 90  # Exclude discontinued beta cohorts, e.g. Pixel 6/6 Pro.
+FINGERPRINT_RE = re.compile(
+    r"google/([a-z0-9]+_beta)/([a-z0-9]+):(\d+)/([A-Z0-9._-]+)/([0-9]+):user/release-keys"
+)
+REQUIRED_PROPS = (
+    "ro.system_ext.build.fingerprint", "ro.product.system_ext.manufacturer",
+    "ro.product.system_ext.brand", "ro.product.system_ext.model",
+    "ro.product.system_ext.device", "ro.product.system_ext.name",
+    "ro.product.first_api_level", "ro.build.version.security_patch",
+    "ro.build.version.release", "ro.build.version.incremental", "ro.build.id",
+)
 
 
 class NoRedirect(urllib.request.HTTPRedirectHandler):
     def redirect_request(self, request, fp, code, msg, headers, newurl):
-        raise ValueError("Unexpected GitHub redirect")
+        raise ValueError("Unexpected redirect from source")
 
 
 def fetch(url, limit):
-    """Read at most `limit` bytes, rejecting redirects and oversized bodies."""
-    request = urllib.request.Request(url, headers={"User-Agent": "Kaorios-Toolbox-PIF-updater"})
-    with urllib.request.build_opener(NoRedirect()).open(request, timeout=15) as response:
+    """Fetch a size-bounded source file without following redirects."""
+    request = urllib.request.Request(url, headers={
+        "User-Agent": "Kaorios-Toolbox-PIF-updater",
+        "Accept": "application/vnd.github+json" if url.startswith(API) else "text/plain",
+    })
+    with urllib.request.build_opener(NoRedirect()).open(request, timeout=20) as response:
         if response.status != 200 or response.geturl() != url:
-            raise ValueError("Unexpected GitHub response")
-        payload = response.read(limit + 1)
-    if len(payload) > limit:
-        raise ValueError("GitHub response exceeds limit")
-    return payload
+            raise ValueError("Unexpected source response")
+        body = response.read(limit + 1)
+    if len(body) > limit:
+        raise ValueError("Source file is too large")
+    return body
 
 
-def parse_prop(data, product, model):
-    device = product.removesuffix("_beta")
+def parse_properties(content):
     props = {}
-    for line in data.decode("ascii").splitlines():
-        if line.count("=") != 1:
-            raise ValueError("Invalid property line")
+    for line in content.decode("utf-8").splitlines():
+        line = line.strip()
+        if not line or line.startswith("#"):
+            continue
+        if "=" not in line:
+            raise ValueError("Malformed build.prop line")
         key, value = line.split("=", 1)
-        if key not in FIELDS or key in props or not value or value != value.strip():
-            raise ValueError("Invalid or duplicate property")
+        if key in REQUIRED_PROPS and key in props and props[key] != value:
+            raise ValueError(f"Conflicting property: {key}")
         props[key] = value
-    sdk = props.get("DEVICE_INITIAL_SDK_INT", "")
-    if (set(props) != FIELDS or props["MANUFACTURER"] != "Google" or props["MODEL"] != model
+    missing = set(REQUIRED_PROPS) - props.keys()
+    if missing:
+        raise ValueError(f"Missing build properties: {sorted(missing)}")
+    return props
+
+
+def parse_device(codename, metadata, channel, content):
+    props = parse_properties(content)
+    fingerprint = props["ro.system_ext.build.fingerprint"]
+    match = FINGERPRINT_RE.fullmatch(fingerprint)
+    if not match:
+        raise ValueError(f"Unexpected fingerprint for {codename}")
+    product, device, android, build, incremental = match.groups()
+    model = metadata["model"]
+    sdk = str(metadata["first_api_level"])
+    patch = props["ro.build.version.security_patch"]
+    dt.date.fromisoformat(patch)
+    expected = {
+        "ro.product.system_ext.manufacturer": "Google",
+        "ro.product.system_ext.brand": "google",
+        "ro.product.system_ext.model": model,
+        "ro.product.system_ext.device": codename,
+        "ro.product.system_ext.name": product,
+        "ro.product.first_api_level": sdk,
+        "ro.build.version.security_patch": channel["security_patch"],
+        "ro.build.version.release": android,
+        "ro.build.version.incremental": incremental,
+        "ro.build.id": build,
+    }
+    if (device != codename or product != f"{codename}_beta"
+            or android != str(channel["android"])
+            or build != channel["build"] or incremental != str(channel["incremental"])
+            or any(props[key] != value for key, value in expected.items())
             or not sdk.isdigit() or not 1 <= int(sdk) <= 100):
-        raise ValueError("Unexpected device properties")
-    fingerprint = props["FINGERPRINT"]
-    if not re.fullmatch(rf"google/{product}/{device}:CANARY/[A-Z0-9._-]+/[0-9]+:user/release-keys", fingerprint):
-        raise ValueError("Unexpected fingerprint")
-    patch = props["SECURITY_PATCH"]
-    if not re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}", patch):
-        raise ValueError("Invalid security patch")
-    datetime.date.fromisoformat(patch)
+        raise ValueError(f"Inconsistent build properties for {codename}")
     return {
-        "name": f"{model} ({device})", "MANUFACTURER": "Google", "BRAND": "google",
-        "MODEL": model, "DEVICE": device, "PRODUCT": product,
+        "name": f"{model} ({codename})", "MANUFACTURER": "Google", "BRAND": "google",
+        "MODEL": model, "DEVICE": codename, "PRODUCT": product,
         "FINGERPRINT": fingerprint, "SECURITY_PATCH": patch, "DEVICE_INITIAL_SDK_INT": sdk,
     }
 
 
-def collect():
-    branch = json.loads(fetch(f"{API}/branches/bot", 16384))
-    sha = branch.get("commit", {}).get("sha") if isinstance(branch, dict) else None
+def get_snapshot():
+    branch = json.loads(fetch(f"{API}/branches/main", 16384))
+    sha = branch.get("commit", {}).get("sha")
     if not isinstance(sha, str) or not re.fullmatch(r"[0-9a-f]{40}", sha):
-        raise ValueError("Invalid bot HEAD")
-    manifest = json.loads(fetch(f"{RAW}/{sha}/device_list.json", 32768))
-    if not isinstance(manifest, list) or not manifest:
-        raise ValueError("Invalid device list")
-    seen = set()
-    catalog = []
-    for entry in manifest:
-        product = entry.get("product") if isinstance(entry, dict) else None
-        model = entry.get("model") if isinstance(entry, dict) else None
-        if (not isinstance(product, str) or not isinstance(model, str)
-                or not PRODUCT.fullmatch(product) or not MODEL.fullmatch(model)
-                or product in seen):
-            raise ValueError("Invalid device list entry")
-        seen.add(product)
-        catalog.append(parse_prop(
-            fetch(f"{RAW}/{sha}/device_prop/{product}.prop", 8192), product, model))
-    return sha, {"devices": catalog}
+        raise ValueError("Invalid upstream commit SHA")
+    manifest = json.loads(fetch(f"{RAW}/{sha}/index.json", 262144))
+    devices = manifest.get("devices")
+    if not isinstance(devices, dict):
+        raise ValueError("Invalid upstream device index")
+
+    candidates = []
+    for codename, metadata in devices.items():
+        if not isinstance(codename, str) or not re.fullmatch(r"[a-z0-9]+", codename):
+            raise ValueError("Invalid device codename")
+        if not isinstance(metadata, dict):
+            raise ValueError(f"Invalid index entry for {codename}")
+        channel = metadata.get("channels", {}).get("beta")
+        if not channel or int(channel.get("android", 0)) < 17:
+            continue
+        if not isinstance(metadata.get("model"), str) or not metadata["model"].startswith("Pixel "):
+            raise ValueError(f"Invalid model for {codename}")
+        patch = dt.date.fromisoformat(channel["security_patch"])
+        path = channel["latest"]
+        if not isinstance(path, str) or not re.fullmatch(
+                rf"{codename}/{codename}_beta_[0-9]+\.prop", path):
+            raise ValueError(f"Unsafe beta file path for {codename}")
+        candidates.append((codename, metadata, channel, patch))
+    if not candidates:
+        raise ValueError("Upstream has no Pixel Beta profiles")
+    newest_patch = max(entry[3] for entry in candidates)
+    current = [(code, meta, channel) for code, meta, channel, patch in candidates
+               if (newest_patch - patch).days <= MAX_PATCH_GAP_DAYS]
+    if len(current) < 20 or DEFAULT_DEVICE not in {entry[0] for entry in current}:
+        raise ValueError("Incomplete upstream beta cohort; refusing to overwrite")
+
+    def retrieve(entry):
+        code, meta, channel = entry
+        return parse_device(code, meta, channel, fetch(f"{RAW}/{sha}/{channel['latest']}", 262144))
+
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        profiles = list(pool.map(retrieve, current))
+    return sha, {profile["DEVICE"]: profile for profile in profiles}
 
 
-def stage(path, data):
-    with tempfile.NamedTemporaryFile(dir=path.parent, prefix=".pif-", delete=False) as output:
-        staged = Path(output.name)
-        try:
-            output.write(data)
-            output.flush()
-            os.fsync(output.fileno())
-            staged.chmod(stat.S_IMODE(path.stat().st_mode))
-        except BaseException:
-            staged.unlink(missing_ok=True)
-            raise
-    return staged
+def revision(profile):
+    match = FINGERPRINT_RE.fullmatch(profile["FINGERPRINT"])
+    if not match:
+        raise ValueError("Invalid existing PIF fingerprint")
+    return int(match.group(3)), int(match.group(5))
 
 
-def publish(catalog):
-    original = CATALOG.read_bytes()
-    contents = json.dumps(catalog, indent=2, ensure_ascii=True).encode() + b"\n"
-    if contents == original:
-        return False
-    staged = stage(CATALOG, contents)
+def make_catalog(profiles, existing):
+    old = existing.get("devices")
+    if not isinstance(old, list):
+        raise ValueError("Invalid existing PIF catalog")
+    old_by_code = {item["DEVICE"]: item for item in old}
+    if len(old_by_code) != len(old):
+        raise ValueError("Duplicate device in existing PIF catalog")
+    if not old_by_code.keys() <= profiles.keys():
+        raise ValueError("Upstream is missing existing devices; refusing to delete them")
+    outdated = [code for code, profile in old_by_code.items()
+                if revision(profiles[code]) < revision(profile)]
+    if outdated:
+        print(f"Upstream beta is older for {', '.join(outdated)}; keeping current catalog")
+        return existing
+    order = [item["DEVICE"] for item in old]
+    order.extend(sorted(profiles.keys() - old_by_code.keys()))
+    return {"devices": [profiles[code] for code in order]}
+
+
+def publish(data, dry_run=False):
+    files = [(CATALOG, data), (DEFAULT, next(
+        item for item in data["devices"] if item["DEVICE"] == DEFAULT_DEVICE))]
+    staged = []
     try:
-        os.replace(staged, CATALOG)
+        for path, value in files:
+            contents = (json.dumps(value, indent=2, ensure_ascii=False) + "\n").encode("utf-8")
+            if path.read_bytes() == contents:
+                continue
+            if dry_run:
+                print(f"Would update {path.relative_to(ROOT)}")
+                continue
+            with tempfile.NamedTemporaryFile(dir=path.parent, prefix=".pif-", delete=False) as output:
+                tmp = Path(output.name)
+                staged.append((tmp, path))
+                output.write(contents)
+                output.flush()
+                os.fsync(output.fileno())
+                tmp.chmod(stat.S_IMODE(path.stat().st_mode))
+        for tmp, path in staged:
+            os.replace(tmp, path)
     finally:
-        staged.unlink(missing_ok=True)
-    return True
+        for tmp, _ in staged:
+            tmp.unlink(missing_ok=True)
+    return len(staged)
 
 
 def main():
-    sha, catalog = collect()
-    changed = publish(catalog)
-    print(f"Bot snapshot {sha}: {len(catalog['devices'])} devices, "
-          f"{'catalog updated' if changed else 'catalog unchanged'}")
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--dry-run", action="store_true", help="Validate without changing JSON files")
+    args = parser.parse_args()
+    sha, profiles = get_snapshot()
+    old_catalog = json.loads(CATALOG.read_text(encoding="utf-8"))
+    catalog = make_catalog(profiles, old_catalog)
+    changed = publish(catalog, dry_run=args.dry_run)
+    print(f"Pixel Beta snapshot {sha[:12]}: {len(catalog['devices'])} devices; "
+          f"{changed} file(s) updated; default={DEFAULT_DEVICE}")
 
 
 if __name__ == "__main__":
     try:
         main()
-    except (ValueError, UnicodeError, KeyError, TypeError, OSError, urllib.error.URLError) as error:
+    except (ValueError, UnicodeError, KeyError, TypeError, StopIteration, OSError,
+            urllib.error.URLError) as error:
         print(f"PIF update failed: {error}", file=sys.stderr)
         sys.exit(1)
