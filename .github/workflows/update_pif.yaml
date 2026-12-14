@@ -1,6 +1,12 @@
 name: Update PIF
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'Toolbox-Update/scripts/update_pif.py'
+      - 'Toolbox-Update/tests/test_update_pif.py'
+      - '.github/workflows/update_pif.yaml'
   schedule:
     - cron: '0 0 * * *'
   workflow_dispatch:
@@ -11,9 +17,13 @@ permissions:
 jobs:
   update-pif:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - name: Checkout code
         uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+
+      - name: Run offline PIF regression tests
+        run: python3 -m unittest discover -s Toolbox-Update/tests -p 'test_*.py' -v
 
       - name: Update PIF
         run: bash Toolbox-Update/scripts/update_pif.sh
