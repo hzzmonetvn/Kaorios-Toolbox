@@ -23,6 +23,11 @@ on:
         type: boolean
         required: false
         default: false
+      release_build:
+        description: "Release build: bare version and file names (no -g<commit> suffix). Needs signing; not with unsigned_test"
+        type: boolean
+        required: false
+        default: false
 
 permissions:
   contents: read
@@ -86,6 +91,36 @@ jobs:
             echo "::error::No signing credentials in GitHub secrets (KAORIOS_KEYSTORE_BASE64, KAORIOS_STORE_PASSWORD, KAORIOS_KEY_ALIAS, KAORIOS_KEY_PASSWORD) or KeySign/keystore.properties, and unsigned_test is false; refusing to build a release APK that cannot be signed and verified."
             exit 1
           fi
+
+      - name: Resolve build version (commit-stamped unless release_build)
+        env:
+          RELEASE_BUILD: ${{ inputs.release_build }}
+          UNSIGNED_TEST: ${{ inputs.unsigned_test }}
+        run: |
+          set -euo pipefail
+          if [[ "$RELEASE_BUILD" == "true" && "$UNSIGNED_TEST" == "true" ]]; then
+            echo "::error::release_build cannot be combined with unsigned_test"
+            exit 1
+          fi
+          if [[ "$RELEASE_BUILD" == "true" ]]; then
+            suffix=""
+          else
+            suffix="-g${SOURCE_SHA:0:7}"
+          fi
+          if [[ -f tools/stamp-build-version.py ]]; then
+            python3 tools/stamp-build-version.py --check
+            version="$(python3 tools/stamp-build-version.py --suffix="$suffix")"
+          else
+            # Older source refs cannot stamp their versionName: only the file names carry the commit.
+            base="$(grep -oP 'versionName = "\K[0-9]+(\.[0-9]+){3}' app/build.gradle.kts | head -n 1)"
+            version="${base:?}${suffix}"
+            echo "::warning::source predates tools/stamp-build-version.py; only file names carry the commit"
+          fi
+          {
+            echo "KAORIOS_VERSION_SUFFIX=$suffix"
+            echo "KAORIOS_BUILD_VERSION=$version"
+          } >> "$GITHUB_ENV"
+          echo "Build version: $version"
 
       - name: Set up Java 21 for Gradle
         uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
@@ -502,13 +537,21 @@ jobs:
           if [[ "${{ inputs.unsigned_test }}" == "true" ]]; then
             printf '%s\n' 'UNSIGNED TEST BUILD: APK must be signed before installation. Not a verified release.' > dist/UNSIGNED-TEST.txt
           fi
-          cp "$app_apk" dist/KaoriosToolbox-release.apk
-          cp "$framework_apk" dist/KaoriosFramework-release.apk
-          unzip -p "$framework_apk" classes.dex > dist/classes.dex
+          # Every CI file name carries the build version (2.0.6.4-g<commit>); only release_build
+          # leaves the bare version.
+          version="${KAORIOS_BUILD_VERSION:?}"
+          toolbox_apk_name="KaoriosToolbox-${version}.apk"
+          framework_apk_name="KaoriosFramework-${version}.apk"
+          dex_name="classes-${version}.dex"
+          toolbox_so_name="libkaorios_toolbox-${version}.so"
+          pif_so_name="libkaoripif-${version}.so"
+          cp "$app_apk" "dist/$toolbox_apk_name"
+          cp "$framework_apk" "dist/$framework_apk_name"
+          unzip -p "$framework_apk" classes.dex > "dist/$dex_name"
 
           mkdir -p dist/lib/arm64-v8a
           unzip -p "$app_apk" "$toolbox_native_entry" \
-            > dist/lib/arm64-v8a/libkaorios_toolbox.so
+            > "dist/lib/arm64-v8a/$toolbox_so_name"
 
           readelf="$ANDROID_SDK_ROOT/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/llvm-readelf"
           for abi in arm64-v8a armeabi-v7a; do
@@ -529,7 +572,7 @@ jobs:
             esac
             "$readelf" --dyn-syms --wide "$so" > "$build/libkaoripif.so.symbols"
             grep -E "GLOBAL +DEFAULT +[0-9]+ +Java_android_security_kaorios_KaoriosPifInstaller_nativeInstallPif$" "$build/libkaoripif.so.symbols"
-            install -m 0644 "$so" "dist/lib/$abi/libkaoripif.so"
+            install -m 0644 "$so" "dist/lib/$abi/$pif_so_name"
           done
 
           mkdir -p dist/framework-r8
@@ -538,8 +581,8 @@ jobs:
             cp "framework/build/outputs/mapping/release/$report" dist/framework-r8/
           done
           cp "$framework_packages" dist/framework-r8/defined-packages.txt
-          printf 'source=%s\nworkflow=%s\nrun=%s\nndk=28.2.13676358\napi=31\n' \
-            "$SOURCE_SHA" "$GITHUB_SHA" "$GITHUB_RUN_ID" > dist/BUILD-PROVENANCE.txt
+          printf 'version=%s\nsource=%s\nworkflow=%s\nrun=%s\nndk=28.2.13676358\napi=31\n' \
+            "$version" "$SOURCE_SHA" "$GITHUB_SHA" "$GITHUB_RUN_ID" > dist/BUILD-PROVENANCE.txt
 
           if [[ -f rust_app/target/aarch64-linux-android/release/kaorios-toolbox ]]; then
             cp rust_app/target/aarch64-linux-android/release/kaorios-toolbox dist/kaorios-toolbox
@@ -547,17 +590,17 @@ jobs:
             tar -czf dist/kaorios-toolbox-aarch64.tar.gz -C dist kaorios-toolbox
           fi
 
-          if [[ ! -s dist/classes.dex ]]; then
+          if [[ ! -s "dist/$dex_name" ]]; then
             echo "::error::classes.dex được tách ra nhưng đang rỗng"
             exit 1
           fi
-          if [[ "$(LC_ALL=C head -c 3 dist/classes.dex)" != "dex" ]]; then
+          if [[ "$(LC_ALL=C head -c 3 "dist/$dex_name")" != "dex" ]]; then
             echo "::error::File được tách ra không có DEX magic hợp lệ"
             exit 1
           fi
-          test -s dist/lib/arm64-v8a/libkaorios_toolbox.so
+          test -s "dist/lib/arm64-v8a/$toolbox_so_name"
           "$ANDROID_SDK_ROOT/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/llvm-readelf" \
-            -h dist/lib/arm64-v8a/libkaorios_toolbox.so | grep -F "AArch64"
+            -h "dist/lib/arm64-v8a/$toolbox_so_name" | grep -F "AArch64"
 
           if [[ -f dist/kaorios-toolbox ]]; then
             test -s dist/kaorios-toolbox
@@ -568,12 +611,12 @@ jobs:
           (
             cd dist
             sha256sum \
-              KaoriosToolbox-release.apk \
-              KaoriosFramework-release.apk \
-              classes.dex \
-              lib/arm64-v8a/libkaorios_toolbox.so \
-              lib/arm64-v8a/libkaoripif.so \
-              lib/armeabi-v7a/libkaoripif.so \
+              "$toolbox_apk_name" \
+              "$framework_apk_name" \
+              "$dex_name" \
+              "lib/arm64-v8a/$toolbox_so_name" \
+              "lib/arm64-v8a/$pif_so_name" \
+              "lib/armeabi-v7a/$pif_so_name" \
               framework-r8/*.txt \
               BUILD-PROVENANCE.txt \
               > SHA256SUMS
@@ -593,17 +636,19 @@ jobs:
           {
             echo "## Kaorios CI build artifacts"
             echo
+            echo "Version: \`${version}\`"
+            echo
             echo "Commit: \`${SOURCE_SHA}\`"
             echo
             echo "Not verified as a release. The SHA-256 values below identify the artifacts produced by this run; no published release checksum exists to compare them against."
             echo
             echo "Toolbox APK: boot-framework helper classes excluded."
             echo
-            echo "Toolbox native logic: \`lib/arm64-v8a/libkaorios_toolbox.so\` (AArch64)."
+            echo "Toolbox native logic: \`lib/arm64-v8a/${toolbox_so_name}\` (AArch64)."
             echo
             echo "Toolbox native CLI binary: \`kaorios-toolbox\` (AArch64 standalone)."
             echo
-            echo "Framework full DEX: \`classes.dex\` extracted from \`KaoriosFramework-release.apk\`."
+            echo "Framework full DEX: \`${dex_name}\` extracted from \`${framework_apk_name}\`."
             echo
             echo '```text'
             cat dist/SHA256SUMS
@@ -625,7 +670,7 @@ jobs:
             # bundles and the checksum files stay in the job log and the
             # GitHub artifact archive.
             case "$file" in
-              dist/KaoriosToolbox-release.apk|dist/classes.dex|dist/lib/*/*.so) ;;
+              dist/KaoriosToolbox-*.apk|dist/classes-*.dex|dist/lib/*/*.so) ;;
               *) continue ;;
             esac
             fname=${file#dist/}
