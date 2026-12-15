@@ -490,7 +490,6 @@ jobs:
           grep -F 'com.kousei.framework.KaoriosFramework' "$framework_packages"
           grep -F 'android.security.kaorios.KaoriosHook' "$framework_packages"
           grep -F 'android.security.kaorios.KaoriosPifInstaller' "$framework_packages"
-          grep -F 'android.security.kaorios.PifNative' "$framework_packages"
 
           dex_entries="$(unzip -Z1 "$framework_apk" | grep -E '^classes([0-9]+)?\.dex$' || true)"
           if [[ "$dex_entries" != "classes.dex" ]]; then
@@ -520,24 +519,17 @@ jobs:
               -DANDROID_STL=c++_static -DCMAKE_BUILD_TYPE=Release
             cmake --build "$build" --parallel 2
             mkdir -p "dist/lib/$abi"
-            for library in libkaoripif.so libkaoripif_diagnostic.so; do
-              so="$build/$library"
-              test -s "$so"
-              "$readelf" -h "$so" > "$build/$library.header"
-              grep -F 'DYN (Shared object file)' "$build/$library.header"
-              case "$abi" in
-                arm64-v8a) grep -F AArch64 "$build/$library.header" ;;
-                armeabi-v7a) grep -F ARM "$build/$library.header" ;;
-              esac
-              "$readelf" --dyn-syms --wide "$so" > "$build/$library.symbols"
-              if [[ "$library" == libkaoripif.so ]]; then
-                symbol=Java_android_security_kaorios_KaoriosPifInstaller_nativeInstallPif
-              else
-                symbol=Java_android_security_kaorios_PifNative_nativeResolve
-              fi
-              grep -E "GLOBAL +DEFAULT +[0-9]+ +${symbol}$" "$build/$library.symbols"
-              install -m 0644 "$so" "dist/lib/$abi/$library"
-            done
+            so="$build/libkaoripif.so"
+            test -s "$so"
+            "$readelf" -h "$so" > "$build/libkaoripif.so.header"
+            grep -F 'DYN (Shared object file)' "$build/libkaoripif.so.header"
+            case "$abi" in
+              arm64-v8a) grep -F AArch64 "$build/libkaoripif.so.header" ;;
+              armeabi-v7a) grep -F ARM "$build/libkaoripif.so.header" ;;
+            esac
+            "$readelf" --dyn-syms --wide "$so" > "$build/libkaoripif.so.symbols"
+            grep -E "GLOBAL +DEFAULT +[0-9]+ +Java_android_security_kaorios_KaoriosPifInstaller_nativeInstallPif$" "$build/libkaoripif.so.symbols"
+            install -m 0644 "$so" "dist/lib/$abi/libkaoripif.so"
           done
 
           mkdir -p dist/framework-r8
@@ -581,9 +573,7 @@ jobs:
               classes.dex \
               lib/arm64-v8a/libkaorios_toolbox.so \
               lib/arm64-v8a/libkaoripif.so \
-              lib/arm64-v8a/libkaoripif_diagnostic.so \
               lib/armeabi-v7a/libkaoripif.so \
-              lib/armeabi-v7a/libkaoripif_diagnostic.so \
               framework-r8/*.txt \
               BUILD-PROVENANCE.txt \
               > SHA256SUMS
