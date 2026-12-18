@@ -3,6 +3,691 @@
   "license": "Apache-2.0",
   "gpus": [
     {
+      "key": "adreno302",
+      "name": "Adreno 302",
+      "renderer": null,
+      "vendor": "Qualcomm",
+      "vendor_id": "0x5143",
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list",
+      "chipsets": [
+        "Snapdragon 200"
+      ]
+    },
+    {
+      "key": "adreno304",
+      "name": "Adreno 304",
+      "renderer": null,
+      "vendor": "Qualcomm",
+      "vendor_id": "0x5143",
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list",
+      "chipsets": [
+        "Snapdragon 205",
+        "Snapdragon 208",
+        "Snapdragon 210",
+        "Snapdragon 212"
+      ]
+    },
+    {
+      "key": "adreno305",
+      "name": "Adreno 305",
+      "renderer": null,
+      "vendor": "Qualcomm",
+      "vendor_id": "0x5143",
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list",
+      "chipsets": [
+        "Snapdragon 400"
+      ]
+    },
+    {
+      "key": "adreno306",
+      "name": "Adreno 306",
+      "renderer": null,
+      "vendor": "Qualcomm",
+      "vendor_id": "0x5143",
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list",
+      "chipsets": [
+        "Snapdragon 410",
+        "Snapdragon 412"
+      ]
+    },
+    {
+      "key": "adreno308",
+      "name": "Adreno 308",
+      "renderer": null,
+      "vendor": "Qualcomm",
+      "vendor_id": "0x5143",
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list",
+      "chipsets": [
+        "Snapdragon 215",
+        "Snapdragon 425",
+        "Snapdragon 427"
+      ]
+    },
+    {
+      "key": "adreno320",
+      "name": "Adreno 320",
+      "renderer": null,
+      "vendor": "Qualcomm",
+      "vendor_id": "0x5143",
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list",
+      "chipsets": [
+        "Snapdragon 600",
+        "Snapdragon 602A"
+      ]
+    },
+    {
+      "key": "adreno330",
+      "name": "Adreno 330",
+      "renderer": null,
+      "vendor": "Qualcomm",
+      "vendor_id": "0x5143",
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list",
+      "chipsets": [
+        "Snapdragon 800",
+        "Snapdragon 801"
+      ]
+    },
+    {
+      "key": "adreno405",
+      "name": "Adreno 405",
+      "renderer": null,
+      "vendor": "Qualcomm",
+      "vendor_id": "0x5143",
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list",
+      "chipsets": [
+        "Snapdragon 415",
+        "Snapdragon 610",
+        "Snapdragon 615",
+        "Snapdragon 616",
+        "Snapdragon 617"
+      ]
+    },
+    {
+      "key": "adreno418",
+      "name": "Adreno 418",
+      "renderer": null,
+      "vendor": "Qualcomm",
+      "vendor_id": "0x5143",
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list",
+      "chipsets": [
+        "Snapdragon 808"
+      ]
+    },
+    {
+      "key": "adreno420",
+      "name": "Adreno 420",
+      "renderer": null,
+      "vendor": "Qualcomm",
+      "vendor_id": "0x5143",
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list",
+      "chipsets": [
+        "Snapdragon 805"
+      ]
+    },
+    {
+      "key": "adreno430",
+      "name": "Adreno 430",
+      "renderer": null,
+      "vendor": "Qualcomm",
+      "vendor_id": "0x5143",
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list",
+      "chipsets": [
+        "Snapdragon 810"
+      ]
+    },
+    {
+      "key": "adreno504",
+      "name": "Adreno 504",
+      "renderer": null,
+      "vendor": "Qualcomm",
+      "vendor_id": "0x5143",
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list",
+      "chipsets": [
+        "Snapdragon 429"
+      ]
+    },
+    {
+      "key": "adreno505",
+      "name": "Adreno 505",
+      "renderer": null,
+      "vendor": "Qualcomm",
+      "vendor_id": "0x5143",
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list",
+      "chipsets": [
+        "Snapdragon 430",
+        "Snapdragon 435",
+        "Snapdragon 439"
+      ]
+    },
+    {
+      "key": "adreno506",
+      "name": "Adreno 506",
+      "renderer": null,
+      "vendor": "Qualcomm",
+      "vendor_id": "0x5143",
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list",
+      "chipsets": [
+        "Snapdragon 450",
+        "Snapdragon 625",
+        "Snapdragon 626",
+        "Snapdragon 632"
+      ]
+    },
+    {
+      "key": "adreno508",
+      "name": "Adreno 508",
+      "renderer": null,
+      "vendor": "Qualcomm",
+      "vendor_id": "0x5143",
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list",
+      "chipsets": [
+        "Snapdragon 630"
+      ]
+    },
+    {
+      "key": "adreno509",
+      "name": "Adreno 509",
+      "renderer": null,
+      "vendor": "Qualcomm",
+      "vendor_id": "0x5143",
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list",
+      "chipsets": [
+        "Snapdragon 636"
+      ]
+    },
+    {
+      "key": "adreno510",
+      "name": "Adreno 510",
+      "renderer": null,
+      "vendor": "Qualcomm",
+      "vendor_id": "0x5143",
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list",
+      "chipsets": [
+        "Snapdragon 650",
+        "Snapdragon 652",
+        "Snapdragon 653"
+      ]
+    },
+    {
+      "key": "adreno512",
+      "name": "Adreno 512",
+      "renderer": null,
+      "vendor": "Qualcomm",
+      "vendor_id": "0x5143",
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list",
+      "chipsets": [
+        "Snapdragon 660"
+      ]
+    },
+    {
+      "key": "adreno530",
+      "name": "Adreno 530",
+      "renderer": null,
+      "vendor": "Qualcomm",
+      "vendor_id": "0x5143",
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list",
+      "chipsets": [
+        "Snapdragon 820",
+        "Snapdragon 821"
+      ]
+    },
+    {
+      "key": "adreno540",
+      "name": "Adreno 540",
+      "renderer": null,
+      "vendor": "Qualcomm",
+      "vendor_id": "0x5143",
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list",
+      "chipsets": [
+        "Snapdragon 835"
+      ]
+    },
+    {
+      "key": "adreno610",
+      "name": "Adreno 610",
+      "renderer": null,
+      "vendor": "Qualcomm",
+      "vendor_id": "0x5143",
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list",
+      "chipsets": [
+        "Snapdragon 460",
+        "Snapdragon 662",
+        "Snapdragon 665",
+        "Snapdragon 680",
+        "Snapdragon 685",
+        "Snapdragon 6s 4G Gen 1"
+      ]
+    },
+    {
+      "key": "adreno611",
+      "name": "Adreno 611",
+      "renderer": null,
+      "vendor": "Qualcomm",
+      "vendor_id": "0x5143",
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list",
+      "chipsets": [
+        "Snapdragon 4s Gen 2"
+      ]
+    },
+    {
+      "key": "adreno612",
+      "name": "Adreno 612",
+      "renderer": null,
+      "vendor": "Qualcomm",
+      "vendor_id": "0x5143",
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list",
+      "chipsets": [
+        "Snapdragon 675",
+        "Snapdragon 678"
+      ]
+    },
+    {
+      "key": "adreno613",
+      "name": "Adreno 613",
+      "renderer": null,
+      "vendor": "Qualcomm",
+      "vendor_id": "0x5143",
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list",
+      "chipsets": [
+        "Snapdragon 4 Gen 2"
+      ]
+    },
+    {
+      "key": "adreno615",
+      "name": "Adreno 615",
+      "renderer": null,
+      "vendor": "Qualcomm",
+      "vendor_id": "0x5143",
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list",
+      "chipsets": [
+        "Snapdragon 670"
+      ]
+    },
+    {
+      "key": "adreno616",
+      "name": "Adreno 616",
+      "renderer": null,
+      "vendor": "Qualcomm",
+      "vendor_id": "0x5143",
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list",
+      "chipsets": [
+        "Snapdragon 710",
+        "Snapdragon 712"
+      ]
+    },
+    {
+      "key": "adreno618",
+      "name": "Adreno 618",
+      "renderer": null,
+      "vendor": "Qualcomm",
+      "vendor_id": "0x5143",
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list",
+      "chipsets": [
+        "Snapdragon 720G",
+        "Snapdragon 730",
+        "Snapdragon 730G",
+        "Snapdragon 732G"
+      ]
+    },
+    {
+      "key": "adreno619",
+      "name": "Adreno 619",
+      "renderer": null,
+      "vendor": "Qualcomm",
+      "vendor_id": "0x5143",
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list",
+      "chipsets": [
+        "Snapdragon 480",
+        "Snapdragon 4 Gen 1",
+        "Snapdragon 695",
+        "Snapdragon 6s Gen 3",
+        "Snapdragon 750G"
+      ]
+    },
+    {
+      "key": "adreno619l",
+      "name": "Adreno 619L",
+      "renderer": null,
+      "vendor": "Qualcomm",
+      "vendor_id": "0x5143",
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list",
+      "chipsets": [
+        "Snapdragon 690"
+      ]
+    },
+    {
+      "key": "adreno620",
+      "name": "Adreno 620",
+      "renderer": null,
+      "vendor": "Qualcomm",
+      "vendor_id": "0x5143",
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list",
+      "chipsets": [
+        "Snapdragon 765",
+        "Snapdragon 765G",
+        "Snapdragon 768G"
+      ]
+    },
+    {
+      "key": "adreno630",
+      "name": "Adreno 630",
+      "renderer": null,
+      "vendor": "Qualcomm",
+      "vendor_id": "0x5143",
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list",
+      "chipsets": [
+        "Snapdragon 845"
+      ]
+    },
+    {
+      "key": "adreno640",
+      "name": "Adreno 640",
+      "renderer": null,
+      "vendor": "Qualcomm",
+      "vendor_id": "0x5143",
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list",
+      "chipsets": [
+        "Snapdragon 855",
+        "Snapdragon 860"
+      ]
+    },
+    {
+      "key": "adreno642",
+      "name": "Adreno 642",
+      "renderer": null,
+      "vendor": "Qualcomm",
+      "vendor_id": "0x5143",
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list",
+      "chipsets": [
+        "Snapdragon 780G"
+      ]
+    },
+    {
+      "key": "adreno642l",
+      "name": "Adreno 642L",
+      "renderer": null,
+      "vendor": "Qualcomm",
+      "vendor_id": "0x5143",
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list",
+      "chipsets": [
+        "Snapdragon 778G",
+        "Snapdragon 782G"
+      ]
+    },
+    {
+      "key": "adreno644",
+      "name": "Adreno 644",
+      "renderer": null,
+      "vendor": "Qualcomm",
+      "vendor_id": "0x5143",
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list",
+      "chipsets": [
+        "Snapdragon 7 Gen 1"
+      ]
+    },
+    {
+      "key": "adreno650",
+      "name": "Adreno 650",
+      "renderer": null,
+      "vendor": "Qualcomm",
+      "vendor_id": "0x5143",
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list",
+      "chipsets": [
+        "Snapdragon 865",
+        "Snapdragon 870"
+      ]
+    },
+    {
+      "key": "adreno660",
+      "name": "Adreno 660",
+      "renderer": null,
+      "vendor": "Qualcomm",
+      "vendor_id": "0x5143",
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list",
+      "chipsets": [
+        "Snapdragon 888"
+      ]
+    },
+    {
+      "key": "adreno710",
+      "name": "Adreno 710",
+      "renderer": null,
+      "vendor": "Qualcomm",
+      "vendor_id": "0x5143",
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list",
+      "chipsets": [
+        "Snapdragon 6 Gen 1",
+        "Snapdragon 6 Gen 3",
+        "Snapdragon 7s Gen 2"
+      ]
+    },
+    {
+      "key": "adreno720",
+      "name": "Adreno 720",
+      "renderer": null,
+      "vendor": "Qualcomm",
+      "vendor_id": "0x5143",
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list",
+      "chipsets": [
+        "Snapdragon 7 Gen 3"
+      ]
+    },
+    {
+      "key": "adreno722",
+      "name": "Adreno 722",
+      "renderer": null,
+      "vendor": "Qualcomm",
+      "vendor_id": "0x5143",
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list",
+      "chipsets": [
+        "Snapdragon 7 Gen 4"
+      ]
+    },
+    {
+      "key": "adreno725",
+      "name": "Adreno 725",
+      "renderer": null,
+      "vendor": "Qualcomm",
+      "vendor_id": "0x5143",
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list",
+      "chipsets": [
+        "Snapdragon 7+ Gen 2"
+      ]
+    },
+    {
+      "key": "adreno730",
+      "name": "Adreno 730",
+      "renderer": null,
+      "vendor": "Qualcomm",
+      "vendor_id": "0x5143",
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list",
+      "chipsets": [
+        "Snapdragon 8 Gen 1"
+      ]
+    },
+    {
+      "key": "adreno735",
+      "name": "Adreno 735",
+      "renderer": null,
+      "vendor": "Qualcomm",
+      "vendor_id": "0x5143",
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list",
+      "chipsets": [
+        "Snapdragon 8s Gen 3"
+      ]
+    },
+    {
+      "key": "adreno740",
+      "name": "Adreno 740",
+      "renderer": null,
+      "vendor": "Qualcomm",
+      "vendor_id": "0x5143",
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list",
+      "chipsets": [
+        "Snapdragon 8 Gen 2"
+      ]
+    },
+    {
+      "key": "adreno750",
+      "name": "Adreno 750",
+      "renderer": null,
+      "vendor": "Qualcomm",
+      "vendor_id": "0x5143",
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list",
+      "chipsets": [
+        "Snapdragon 8 Gen 3"
+      ]
+    },
+    {
+      "key": "adreno825",
+      "name": "Adreno 825",
+      "renderer": null,
+      "vendor": "Qualcomm",
+      "vendor_id": "0x5143",
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list",
+      "chipsets": [
+        "Snapdragon 8s Gen 4"
+      ]
+    },
+    {
+      "key": "adreno829",
+      "name": "Adreno 829",
+      "renderer": null,
+      "vendor": "Qualcomm",
+      "vendor_id": "0x5143",
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list",
+      "chipsets": [
+        "Snapdragon 8 Gen 5"
+      ]
+    },
+    {
+      "key": "adreno830",
+      "name": "Adreno 830 (Snapdragon 8 Elite)",
+      "renderer": "Adreno (TM) 830",
+      "vendor": "Qualcomm",
+      "vendor_id": "0x5143",
+      "chipsets": [
+        "Snapdragon 8 Elite"
+      ]
+    },
+    {
+      "key": "adreno840",
+      "name": "Adreno 840 (Snapdragon 8 Elite Gen 5)",
+      "renderer": "Adreno (TM) 840",
+      "vendor": "Qualcomm",
+      "vendor_id": "0x5143",
+      "chipsets": [
+        "Snapdragon 8 Elite Gen 5"
+      ]
+    },
+    {
+      "key": "adreno845",
+      "name": "Adreno 845",
+      "renderer": null,
+      "vendor": "Qualcomm",
+      "vendor_id": "0x5143",
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list",
+      "chipsets": [
+        "Snapdragon 8 Elite Gen 6"
+      ]
+    },
+    {
       "key": "adreno850",
       "name": "Adreno 850 (Snapdragon 8 Elite Extreme Gen 6)",
       "renderer": null,
@@ -13,34 +698,47 @@
       "chipsets": [
         "Snapdragon 8 Elite Extreme Gen 6"
       ],
-      "source": "https://nanoreview.net/en/soc/qualcomm-snapdragon-8-elite-gen-6-pro"
+      "source": "https://www.qualcomm.com/developer/blog/2026/10/same-day-snapdragon-8-elite-gen-6-upstream-linux-support"
     },
     {
-      "key": "mali_g2_ultra_nx",
-      "name": "Arm Mali-G2 Ultra NX (Dimensity 9600 Pro)",
+      "key": "immortalis_g715_mc11",
+      "name": "Arm Immortalis-G715 MC11",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Dimensity 9200"
+      ]
+    },
+    {
+      "key": "immortalis_g720_mc12",
+      "name": "Arm Immortalis-G720 MC12 (Dimensity 9400e)",
       "renderer": null,
       "vendor": "ARM",
       "vendor_id": null,
       "renderer_status": "unverified",
       "profile_status": "metadata_only",
       "chipsets": [
-        "Dimensity 9600 Pro"
+        "Dimensity 9400e",
+        "Dimensity 9300"
       ],
-      "source": "https://www.mediatek.com/products/smartphones/mediatek-dimensity-9600-pro"
+      "source": "https://www.mediatek.com/products/smartphones/mediatek-dimensity-9400e"
     },
     {
-      "key": "mali_g1_ultra_mc12",
-      "name": "Arm Mali-G1 Ultra MC12 (Dimensity 9500 / 9600M)",
-      "renderer": "Mali-G1-Ultra",
+      "key": "immortalis_g925_mc11",
+      "name": "Arm Immortalis-G925 MC11 (Dimensity 9500s variant)",
+      "renderer": null,
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "khronos_reference",
-      "profile_status": "renderer_reference_only",
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
       "chipsets": [
-        "Dimensity 9500",
-        "Dimensity 9600M"
+        "Dimensity 9500s"
       ],
-      "source": "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      "source": "https://www.mediatek.com/products/smartphones/mediatek-dimensity-9500s"
     },
     {
       "key": "immortalis_g925_mc12",
@@ -58,30 +756,730 @@
       "source": "https://www.mediatek.com/products/smartphones/mediatek-dimensity-9400"
     },
     {
-      "key": "immortalis_g925_mc11",
-      "name": "Arm Immortalis-G925 MC11 (Dimensity 9500s variant)",
+      "key": "immortalis_g925_mc16",
+      "name": "Arm Immortalis-G925 MC16",
       "renderer": null,
       "vendor": "ARM",
       "vendor_id": null,
       "renderer_status": "unverified",
       "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
-        "Dimensity 9500s"
-      ],
-      "source": "https://www.mediatek.com/products/smartphones/mediatek-dimensity-9500s"
+        "Xring O1"
+      ]
     },
     {
-      "key": "immortalis_g720_mc12",
-      "name": "Arm Immortalis-G720 MC12 (Dimensity 9400e)",
+      "key": "mali_400_mp1",
+      "name": "Arm Mali-400 MP1",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "MT6572",
+        "Allwinner A10",
+        "Allwinner A13"
+      ]
+    },
+    {
+      "key": "mali_400_mp2",
+      "name": "Arm Mali-400 MP2",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "MT6580",
+        "MT6582",
+        "Exynos 3250",
+        "SC7731",
+        "SC9830",
+        "SC9832",
+        "Rockchip RK3228",
+        "Allwinner A20",
+        "Allwinner A23",
+        "Allwinner A33",
+        "Allwinner A64",
+        "Allwinner H3"
+      ]
+    },
+    {
+      "key": "mali_400_mp4",
+      "name": "Arm Mali-400 MP4",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Exynos 3470",
+        "Exynos 4210",
+        "Exynos 4212",
+        "Exynos 4412",
+        "Rockchip RK3066",
+        "Rockchip RK3188"
+      ]
+    },
+    {
+      "key": "mali_450_mp4",
+      "name": "Arm Mali-450 MP4",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "MT6592",
+        "Kirin 620",
+        "Kirin 930",
+        "Rockchip RK3328",
+        "Allwinner H5"
+      ]
+    },
+    {
+      "key": "mali_450_mp2",
+      "name": "Arm Mali-450-MP2",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Rockchip RK3528",
+        "Amlogic S805"
+      ]
+    },
+    {
+      "key": "mali_450_mp3",
+      "name": "Arm Mali-450-MP3",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Amlogic S905"
+      ]
+    },
+    {
+      "key": "mali_450_mp5",
+      "name": "Arm Mali-450-MP5",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Amlogic S905X",
+        "Amlogic S905W"
+      ]
+    },
+    {
+      "key": "mali_g1_ultra_mc12",
+      "name": "Arm Mali-G1 Ultra MC12 (Dimensity 9500 / 9600M)",
+      "renderer": "Mali-G1-Ultra",
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "khronos_reference",
+      "profile_status": "renderer_reference_only",
+      "chipsets": [
+        "Dimensity 9500",
+        "Dimensity 9600M"
+      ],
+      "source": "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+    },
+    {
+      "key": "mali_g2_ultra_nx",
+      "name": "Arm Mali-G2 Ultra NX (Dimensity 9600 Pro)",
       "renderer": null,
       "vendor": "ARM",
       "vendor_id": null,
       "renderer_status": "unverified",
       "profile_status": "metadata_only",
       "chipsets": [
-        "Dimensity 9400e"
+        "Dimensity 9600 Pro"
       ],
-      "source": "https://www.mediatek.com/products/smartphones/mediatek-dimensity-9400e"
+      "source": "https://www.mediatek.com/products/smartphones/mediatek-dimensity-9600-pro"
+    },
+    {
+      "key": "mali_g2_ultra_nx_mc16",
+      "name": "Arm Mali-G2 Ultra NX MC16",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Xring O3"
+      ]
+    },
+    {
+      "key": "mali_g31_mp2",
+      "name": "Arm Mali-G31 MP2",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Rockchip RK3326",
+        "Allwinner H616",
+        "Allwinner H618",
+        "Allwinner T507",
+        "Amlogic S905X2",
+        "Amlogic S905X3",
+        "Amlogic S905X4",
+        "Amlogic S905Y4"
+      ]
+    },
+    {
+      "key": "mali_g51_mp4",
+      "name": "Arm Mali-G51 MP4",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Kirin 710",
+        "Kirin 710A",
+        "Kirin 710F"
+      ]
+    },
+    {
+      "key": "mali_g52_mc2",
+      "name": "Arm Mali-G52 MC2",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Helio G88",
+        "Helio G91",
+        "Helio G92",
+        "Rockchip RK3562"
+      ]
+    },
+    {
+      "key": "mali_g52_mp2",
+      "name": "Arm Mali-G52 MP2",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Helio P65",
+        "Helio G70",
+        "Helio G80",
+        "Helio G85",
+        "MT6768",
+        "MT6769",
+        "T610",
+        "T618",
+        "Rockchip RK3566",
+        "Rockchip RK3568"
+      ]
+    },
+    {
+      "key": "mali_g52_mp4",
+      "name": "Arm Mali-G52 MP4",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Amlogic A311D"
+      ]
+    },
+    {
+      "key": "mali_g52_mp6",
+      "name": "Arm Mali-G52 MP6",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Kirin 810",
+        "Amlogic S922X"
+      ]
+    },
+    {
+      "key": "mali_g52_mc3",
+      "name": "Arm Mali-G52-MC3",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Rockchip RK3576"
+      ]
+    },
+    {
+      "key": "mali_g52_mp1",
+      "name": "Arm Mali-G52-MP1",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Exynos 850"
+      ]
+    },
+    {
+      "key": "mali_g52_mp8",
+      "name": "Arm Mali-G52-MP8",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Amlogic A311D2"
+      ]
+    },
+    {
+      "key": "mali_g57_mc1",
+      "name": "Arm Mali-G57 MC1",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Allwinner A523",
+        "Allwinner T527"
+      ]
+    },
+    {
+      "key": "mali_g57_mc2",
+      "name": "Arm Mali-G57 MC2",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Helio G99+",
+        "Helio G96",
+        "Helio G99 Ultra",
+        "Helio G100",
+        "Helio G100 Ultra",
+        "Helio G200",
+        "Dimensity 6020",
+        "Dimensity 6080",
+        "Dimensity 6100+",
+        "Dimensity 6300",
+        "Dimensity 6400",
+        "Dimensity 6500",
+        "Dimensity 700",
+        "Dimensity 810",
+        "Dimensity 7020",
+        "Dimensity 7025",
+        "T7200",
+        "T7250",
+        "T8200",
+        "T8300",
+        "T9300",
+        "Amlogic S928X"
+      ]
+    },
+    {
+      "key": "mali_g57_mc3",
+      "name": "Arm Mali-G57 MC3",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Dimensity 600",
+        "Dimensity 720"
+      ]
+    },
+    {
+      "key": "mali_g57_mc4",
+      "name": "Arm Mali-G57 MC4",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Dimensity 800",
+        "T770",
+        "T8100",
+        "T820",
+        "T9100"
+      ]
+    },
+    {
+      "key": "mali_g57_mc5",
+      "name": "Arm Mali-G57 MC5",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Dimensity 820"
+      ]
+    },
+    {
+      "key": "mali_g57_mp1",
+      "name": "Arm Mali-G57 MP1",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "T606",
+        "T612",
+        "T615",
+        "T616",
+        "T620"
+      ]
+    },
+    {
+      "key": "mali_g57_mp4",
+      "name": "Arm Mali-G57 MP4",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "T750",
+        "T760",
+        "T800"
+      ]
+    },
+    {
+      "key": "mali_g57_mp6",
+      "name": "Arm Mali-G57-MP6",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Kirin 820"
+      ]
+    },
+    {
+      "key": "mali_g610_mc3",
+      "name": "Arm Mali-G610 MC3",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Dimensity 1050",
+        "Dimensity 7030"
+      ]
+    },
+    {
+      "key": "mali_g610_mc4",
+      "name": "Arm Mali-G610 MC4",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Dimensity 7200",
+        "Dimensity 7200 Ultra",
+        "Dimensity 7350",
+        "Rockchip RK3588",
+        "Rockchip RK3588S"
+      ]
+    },
+    {
+      "key": "mali_g610_mc6",
+      "name": "Arm Mali-G610 MC6",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Dimensity 8000",
+        "Dimensity 8100",
+        "Dimensity 8100 MAX",
+        "Dimensity 8200",
+        "Dimensity 8200 Ultra",
+        "Dimensity 8250"
+      ]
+    },
+    {
+      "key": "mali_g615_mc2",
+      "name": "Arm Mali-G615 MC2",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Dimensity 7360"
+      ]
+    },
+    {
+      "key": "mali_g615_mc6",
+      "name": "Arm Mali-G615 MC6",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Dimensity 8350",
+        "Dimensity 7300",
+        "Dimensity 7300X",
+        "Dimensity 7400",
+        "Dimensity 7400X",
+        "Dimensity 8300",
+        "Dimensity 8300 Ultra",
+        "Dimensity 8350 Ultimate"
+      ]
+    },
+    {
+      "key": "mali_g68_mc2",
+      "name": "Arm Mali-G68 MC2",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Exynos 1330"
+      ]
+    },
+    {
+      "key": "mali_g68_mc4",
+      "name": "Arm Mali-G68 MC4",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Dimensity 900",
+        "Dimensity 920",
+        "Dimensity 930",
+        "Dimensity 1080",
+        "Dimensity 7050"
+      ]
+    },
+    {
+      "key": "mali_g68_mp4",
+      "name": "Arm Mali-G68 MP4",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Exynos 1280"
+      ]
+    },
+    {
+      "key": "mali_g68_mp5",
+      "name": "Arm Mali-G68 MP5",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Exynos 1380"
+      ]
+    },
+    {
+      "key": "mali_g71_mp2",
+      "name": "Arm Mali-G71 MP2",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Helio P23",
+        "Helio P30",
+        "MT6763",
+        "Exynos 7884",
+        "Exynos 7884B",
+        "Exynos 7885",
+        "Exynos 7904"
+      ]
+    },
+    {
+      "key": "mali_g71_mp20",
+      "name": "Arm Mali-G71 MP20",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Exynos 8895"
+      ]
+    },
+    {
+      "key": "mali_g71_mp8",
+      "name": "Arm Mali-G71 MP8",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Kirin 960"
+      ]
+    },
+    {
+      "key": "mali_g71_mp1",
+      "name": "Arm Mali-G71-MP1",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Exynos 7872"
+      ]
+    },
+    {
+      "key": "mali_g710_mc10",
+      "name": "Arm Mali-G710 MC10",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Dimensity 9000"
+      ]
+    },
+    {
+      "key": "mali_g710_mp7",
+      "name": "Arm Mali-G710 MP7",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Tensor G2"
+      ]
+    },
+    {
+      "key": "mali_g715_mc7",
+      "name": "Arm Mali-G715 MC7",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Tensor G3",
+        "Tensor G4"
+      ]
+    },
+    {
+      "key": "mali_g72_mp12",
+      "name": "Arm Mali-G72 MP12",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Kirin 970"
+      ]
+    },
+    {
+      "key": "mali_g72_mp3",
+      "name": "Arm Mali-G72 MP3",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Helio P60",
+        "Helio P70",
+        "MT6771",
+        "Exynos 9609",
+        "Exynos 9610",
+        "Exynos 9611"
+      ]
+    },
+    {
+      "key": "mali_g720_mc7",
+      "name": "Arm Mali-G720 MC7",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Dimensity 8400",
+        "Dimensity 8400 Ultra",
+        "Dimensity 8450"
+      ]
     },
     {
       "key": "mali_g720_mc8",
@@ -97,20 +1495,863 @@
       "source": "https://www.mediatek.com/products/smartphones/mediatek-dimensity-8500"
     },
     {
-      "key": "adreno830",
-      "name": "Adreno 830 (Snapdragon 8 Elite)",
-      "renderer": "Adreno (TM) 830",
-      "vendor": "Qualcomm",
-      "vendor_id": "0x5143"
+      "key": "mali_g76_mc4",
+      "name": "Arm Mali-G76 MC4",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Helio G90",
+        "Helio G90T",
+        "Helio G95",
+        "MT6779",
+        "MT6785"
+      ]
     },
     {
-      "key": "adreno840",
-      "name": "Adreno 840 (Snapdragon 8 Elite Gen 5)",
-      "renderer": "Adreno (TM) 840",
-      "vendor": "Qualcomm",
-      "vendor_id": "0x5143"
+      "key": "mali_g76_mp10",
+      "name": "Arm Mali-G76 MP10",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Kirin 980"
+      ]
+    },
+    {
+      "key": "mali_g76_mp16",
+      "name": "Arm Mali-G76 MP16",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Kirin 990",
+        "Kirin 990 5G"
+      ]
+    },
+    {
+      "key": "mali_g76_mp5",
+      "name": "Arm Mali-G76 MP5",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Exynos 880",
+        "Exynos 980"
+      ]
+    },
+    {
+      "key": "mali_g77_mc7",
+      "name": "Arm Mali-G77 MC7",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Dimensity 1000L"
+      ]
+    },
+    {
+      "key": "mali_g77_mc9",
+      "name": "Arm Mali-G77 MC9",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Dimensity 1000",
+        "Dimensity 1100",
+        "Dimensity 1200",
+        "Dimensity 1200 AI",
+        "Dimensity 1300"
+      ]
+    },
+    {
+      "key": "mali_g77_mp11",
+      "name": "Arm Mali-G77 MP11",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Exynos 990"
+      ]
+    },
+    {
+      "key": "mali_g77_mp7",
+      "name": "Arm Mali-G77 MP7",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Kirin 985"
+      ]
+    },
+    {
+      "key": "mali_g78_mp10",
+      "name": "Arm Mali-G78 MP10",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Exynos 1080"
+      ]
+    },
+    {
+      "key": "mali_g78_mp14",
+      "name": "Arm Mali-G78 MP14",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Exynos 2100"
+      ]
+    },
+    {
+      "key": "mali_g78_mp20",
+      "name": "Arm Mali-G78 MP20",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Tensor G1"
+      ]
+    },
+    {
+      "key": "mali_g78_mp24",
+      "name": "Arm Mali-G78 MP24",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Kirin 9000"
+      ]
+    },
+    {
+      "key": "mali_g78_mp22",
+      "name": "Arm Mali-G78-MP22",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Kirin 9000E"
+      ]
+    },
+    {
+      "key": "mali_t604_mp4",
+      "name": "Arm Mali-T604-MP4",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Exynos 5250"
+      ]
+    },
+    {
+      "key": "mali_t624_mp4",
+      "name": "Arm Mali-T624-MP4",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Exynos 5260"
+      ]
+    },
+    {
+      "key": "mali_t628_mp4",
+      "name": "Arm Mali-T628-MP4",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Kirin 935"
+      ]
+    },
+    {
+      "key": "mali_t628_mp6",
+      "name": "Arm Mali-T628-MP6",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Exynos 5420",
+        "Exynos 5422",
+        "Exynos 5430"
+      ]
+    },
+    {
+      "key": "mali_t720_mp1",
+      "name": "Arm Mali-T720-MP1",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Exynos 3475"
+      ]
+    },
+    {
+      "key": "mali_t720_mp2",
+      "name": "Arm Mali-T720-MP2",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "MT6735",
+        "MT6737",
+        "Exynos 7570",
+        "Exynos 7580",
+        "Allwinner H6"
+      ]
+    },
+    {
+      "key": "mali_t720_mp4",
+      "name": "Arm Mali-T720-MP4",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "MT6753"
+      ]
+    },
+    {
+      "key": "mali_t760_mp2",
+      "name": "Arm Mali-T760-MP2",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "MT6752"
+      ]
+    },
+    {
+      "key": "mali_t760_mp4",
+      "name": "Arm Mali-T760-MP4",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Rockchip RK3288"
+      ]
+    },
+    {
+      "key": "mali_t760_mp6",
+      "name": "Arm Mali-T760-MP6",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Exynos 5433"
+      ]
+    },
+    {
+      "key": "mali_t760_mp8",
+      "name": "Arm Mali-T760-MP8",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Exynos 7420"
+      ]
+    },
+    {
+      "key": "mali_t820_mp1",
+      "name": "Arm Mali-T820-MP1",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "SC7731E",
+        "SC9832E",
+        "SC9850"
+      ]
+    },
+    {
+      "key": "mali_t820_mp2",
+      "name": "Arm Mali-T820-MP2",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "SC9853I"
+      ]
+    },
+    {
+      "key": "mali_t820_mp3",
+      "name": "Arm Mali-T820-MP3",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Amlogic S912"
+      ]
+    },
+    {
+      "key": "mali_t830_mp1",
+      "name": "Arm Mali-T830-MP1",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Exynos 7870"
+      ]
+    },
+    {
+      "key": "mali_t830_mp2",
+      "name": "Arm Mali-T830-MP2",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Kirin 650",
+        "Kirin 655",
+        "Kirin 658",
+        "Kirin 659"
+      ]
+    },
+    {
+      "key": "mali_t830_mp3",
+      "name": "Arm Mali-T830-MP3",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Exynos 7880"
+      ]
+    },
+    {
+      "key": "mali_t860_mp2",
+      "name": "Arm Mali-T860-MP2",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Helio P10",
+        "Helio P18",
+        "MT6750",
+        "MT6755"
+      ]
+    },
+    {
+      "key": "mali_t860_mp4",
+      "name": "Arm Mali-T860-MP4",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Rockchip RK3399",
+        "Rockchip RK3399Pro"
+      ]
+    },
+    {
+      "key": "mali_t880_mp12",
+      "name": "Arm Mali-T880-MP12",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Exynos 8890"
+      ]
+    },
+    {
+      "key": "mali_t880_mp2",
+      "name": "Arm Mali-T880-MP2",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Helio P20",
+        "Helio P25",
+        "MT6757"
+      ]
+    },
+    {
+      "key": "mali_t880_mp4",
+      "name": "Arm Mali-T880-MP4",
+      "renderer": null,
+      "vendor": "ARM",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
+      "chipsets": [
+        "Helio X20",
+        "Helio X23",
+        "Helio X25",
+        "Helio X27",
+        "MT6797",
+        "Kirin 950",
+        "Kirin 955"
+      ]
+    },
+    {
+      "key": "xclipse530",
+      "name": "Samsung Xclipse 530",
+      "renderer": null,
+      "vendor": "Samsung",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://semiconductor.samsung.com/processor/mobile-processor/",
+      "chipsets": [
+        "Exynos 1480"
+      ]
+    },
+    {
+      "key": "xclipse540",
+      "name": "Samsung Xclipse 540",
+      "renderer": null,
+      "vendor": "Samsung",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://semiconductor.samsung.com/processor/mobile-processor/",
+      "chipsets": [
+        "Exynos 1580"
+      ]
+    },
+    {
+      "key": "xclipse550",
+      "name": "Samsung Xclipse 550",
+      "renderer": null,
+      "vendor": "Samsung",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://semiconductor.samsung.com/processor/mobile-processor/",
+      "chipsets": [
+        "Exynos 1680"
+      ]
+    },
+    {
+      "key": "xclipse920",
+      "name": "Samsung Xclipse 920",
+      "renderer": null,
+      "vendor": "Samsung",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://semiconductor.samsung.com/processor/mobile-processor/",
+      "chipsets": [
+        "Exynos 2200"
+      ]
+    },
+    {
+      "key": "xclipse940",
+      "name": "Samsung Xclipse 940",
+      "renderer": null,
+      "vendor": "Samsung",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://semiconductor.samsung.com/processor/mobile-processor/",
+      "chipsets": [
+        "Exynos 2400",
+        "Exynos 2400e"
+      ]
+    },
+    {
+      "key": "xclipse950",
+      "name": "Samsung Xclipse 950",
+      "renderer": null,
+      "vendor": "Samsung",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://semiconductor.samsung.com/processor/mobile-processor/",
+      "chipsets": [
+        "Exynos 2500"
+      ]
+    },
+    {
+      "key": "xclipse960",
+      "name": "Samsung Xclipse 960",
+      "renderer": null,
+      "vendor": "Samsung",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "source": "https://semiconductor.samsung.com/processor/mobile-processor/",
+      "chipsets": [
+        "Exynos 2600"
+      ]
+    },
+    {
+      "key": "maleoon910",
+      "name": "Huawei Maleoon 910",
+      "renderer": null,
+      "vendor": "Huawei",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "chipsets": [
+        "Kirin 9000S",
+        "Kirin 9000SL",
+        "Kirin 9010",
+        "Kirin 9010S"
+      ]
+    },
+    {
+      "key": "maleoon920",
+      "name": "Huawei Maleoon 920",
+      "renderer": null,
+      "vendor": "Huawei",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "chipsets": [
+        "Kirin 9020",
+        "Kirin 9020A"
+      ]
+    },
+    {
+      "key": "maleoon935",
+      "name": "Huawei Maleoon 935",
+      "renderer": null,
+      "vendor": "Huawei",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "chipsets": [
+        "Kirin 9030 Pro",
+        "Kirin 9030"
+      ]
+    },
+    {
+      "key": "powervr_g6110",
+      "name": "Imagination PowerVR G6110",
+      "renderer": null,
+      "vendor": "Imagination Technologies",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "chipsets": [
+        "Rockchip RK3368"
+      ]
+    },
+    {
+      "key": "powervr_g6200",
+      "name": "Imagination PowerVR G6200",
+      "renderer": null,
+      "vendor": "Imagination Technologies",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "chipsets": [
+        "Helio X10",
+        "MT6595"
+      ]
+    },
+    {
+      "key": "powervr_ge8100",
+      "name": "Imagination PowerVR GE8100",
+      "renderer": null,
+      "vendor": "Imagination Technologies",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "chipsets": [
+        "MT6739"
+      ]
+    },
+    {
+      "key": "powervr_ge8300",
+      "name": "Imagination PowerVR GE8300",
+      "renderer": null,
+      "vendor": "Imagination Technologies",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "chipsets": [
+        "Helio A10",
+        "Helio A20",
+        "Helio A22",
+        "MT6761",
+        "T310",
+        "Allwinner A133"
+      ]
+    },
+    {
+      "key": "powervr_ge8320",
+      "name": "Imagination PowerVR GE8320",
+      "renderer": null,
+      "vendor": "Imagination Technologies",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "chipsets": [
+        "Helio A25",
+        "Helio P22",
+        "Helio P35",
+        "Helio G25",
+        "Helio G35",
+        "Helio G36",
+        "Helio G37",
+        "Helio G50",
+        "MT6762",
+        "MT6765"
+      ]
+    },
+    {
+      "key": "powervr_ge8322",
+      "name": "Imagination PowerVR GE8322",
+      "renderer": null,
+      "vendor": "Imagination Technologies",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "chipsets": [
+        "SC9863A",
+        "SC9863A1"
+      ]
+    },
+    {
+      "key": "powervr_gm9446",
+      "name": "Imagination PowerVR GM9446",
+      "renderer": null,
+      "vendor": "Imagination Technologies",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "chipsets": [
+        "Helio P90",
+        "Helio P95",
+        "T710"
+      ]
+    },
+    {
+      "key": "powervr_gt7400",
+      "name": "Imagination PowerVR GT7400",
+      "renderer": null,
+      "vendor": "Imagination Technologies",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "chipsets": [
+        "Helio X30",
+        "MT6799"
+      ]
+    },
+    {
+      "key": "powervr_sgx540",
+      "name": "Imagination PowerVR SGX540",
+      "renderer": null,
+      "vendor": "Imagination Technologies",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "chipsets": [
+        "Exynos 3110"
+      ]
+    },
+    {
+      "key": "powervr_sgx544mp2",
+      "name": "Imagination PowerVR SGX544MP2",
+      "renderer": null,
+      "vendor": "Imagination Technologies",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "chipsets": [
+        "Allwinner A31",
+        "Allwinner A83T"
+      ]
+    },
+    {
+      "key": "powervr_sgx544mp3",
+      "name": "Imagination PowerVR SGX544MP3",
+      "renderer": null,
+      "vendor": "Imagination Technologies",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "chipsets": [
+        "Exynos 5410"
+      ]
+    },
+    {
+      "key": "powervr_cxtp_48_1536",
+      "name": "PowerVR C-Series CXTP-48-1536",
+      "renderer": null,
+      "vendor": "Imagination Technologies",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "chipsets": [
+        "Tensor G6"
+      ]
+    },
+    {
+      "key": "powervr_dxt_48_1536",
+      "name": "PowerVR DXT-48-1536",
+      "renderer": null,
+      "vendor": "Imagination Technologies",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "chipsets": [
+        "Tensor G5"
+      ]
+    },
+    {
+      "key": "nvidia_tegra_k1_kepler",
+      "name": "NVIDIA Tegra K1 Kepler",
+      "renderer": null,
+      "vendor": "NVIDIA",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "chipsets": [
+        "NVIDIA Tegra K1"
+      ]
+    },
+    {
+      "key": "nvidia_tegra_x1_maxwell",
+      "name": "NVIDIA Tegra X1 Maxwell",
+      "renderer": null,
+      "vendor": "NVIDIA",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "chipsets": [
+        "NVIDIA Tegra X1"
+      ]
+    },
+    {
+      "key": "nvidia_tegra2_ulpf_geforce",
+      "name": "NVIDIA Tegra2 Ulpf Geforce",
+      "renderer": null,
+      "vendor": "NVIDIA",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "chipsets": [
+        "NVIDIA Tegra 2"
+      ]
+    },
+    {
+      "key": "nvidia_tegra3_geforce",
+      "name": "NVIDIA Tegra3 Geforce",
+      "renderer": null,
+      "vendor": "NVIDIA",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "chipsets": [
+        "NVIDIA Tegra 3"
+      ]
+    },
+    {
+      "key": "nvidia_tegra4_geforce",
+      "name": "NVIDIA Tegra4 Geforce",
+      "renderer": null,
+      "vendor": "NVIDIA",
+      "vendor_id": null,
+      "renderer_status": "unverified",
+      "profile_status": "metadata_only",
+      "chipsets": [
+        "NVIDIA Tegra 4"
+      ]
     }
   ],
-  "updated_at": "2026-10-24",
-  "notes": "renderer=null means an exact OpenGL GL_RENDERER string was not verified; do not apply those entries as GPU spoof presets. A Khronos reference string may vary across device drivers."
+  "updated_at": "2026-12-19",
+  "notes": "renderer=null means GPU model catalog metadata only; it must NOT be used as an exact GL_RENDERER override. GPU model and OpenGL renderer are distinct; actual renderer strings depend on devices and drivers."
 }

@@ -3,24 +3,961 @@
   "license": "Apache-2.0",
   "cpus": [
     {
-      "key": "sd8eliteextremegen6",
-      "name": "Qualcomm Snapdragon 8 Elite Extreme Gen 6",
+      "key": "sd200",
+      "name": "Qualcomm Snapdragon 200",
       "vendor": "Qualcomm",
-      "gpu_key": "adreno850",
+      "gpu_key": "adreno302",
       "cpuinfo": null,
       "cpuinfo_status": "unavailable",
       "profile_status": "metadata_only",
-      "source": "https://www.qualcomm.com/smartphones/products/8-series/snapdragon-8-elite-extreme-gen-6-mobile-platform"
+      "source": "https://www.qualcomm.com/smartphones/product-list"
     },
     {
-      "key": "sd8elitegen6",
-      "name": "Qualcomm Snapdragon 8 Elite Gen 6",
+      "key": "sd205",
+      "name": "Qualcomm Snapdragon 205",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno304",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd208",
+      "name": "Qualcomm Snapdragon 208",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno304",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd210",
+      "name": "Qualcomm Snapdragon 210",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno304",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd212",
+      "name": "Qualcomm Snapdragon 212",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno304",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd215",
+      "name": "Qualcomm Snapdragon 215",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno308",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd400",
+      "name": "Qualcomm Snapdragon 400",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno305",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd410",
+      "name": "Qualcomm Snapdragon 410",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno306",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd412",
+      "name": "Qualcomm Snapdragon 412",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno306",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd415",
+      "name": "Qualcomm Snapdragon 415",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno405",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd425",
+      "name": "Qualcomm Snapdragon 425",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno308",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd427",
+      "name": "Qualcomm Snapdragon 427",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno308",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd429",
+      "name": "Qualcomm Snapdragon 429",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno504",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd430",
+      "name": "Qualcomm Snapdragon 430",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno505",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd435",
+      "name": "Qualcomm Snapdragon 435",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno505",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd439",
+      "name": "Qualcomm Snapdragon 439",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno505",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd450",
+      "name": "Qualcomm Snapdragon 450",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno506",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd460",
+      "name": "Qualcomm Snapdragon 460",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno610",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd480",
+      "name": "Qualcomm Snapdragon 480",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno619",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd4gen1",
+      "name": "Qualcomm Snapdragon 4 Gen 1",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno619",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd4gen2",
+      "name": "Qualcomm Snapdragon 4 Gen 2",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno613",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd4sgen2",
+      "name": "Qualcomm Snapdragon 4s Gen 2",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno611",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd4gen4",
+      "name": "Qualcomm Snapdragon 4 Gen 4",
       "vendor": "Qualcomm",
       "gpu_key": null,
       "cpuinfo": null,
       "cpuinfo_status": "unavailable",
       "profile_status": "metadata_only",
-      "source": "https://www.qualcomm.com/smartphones/products/8-series/snapdragon-8-elite-gen-6-mobile-platform"
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd4gen5",
+      "name": "Qualcomm Snapdragon 4 Gen 5",
+      "vendor": "Qualcomm",
+      "gpu_key": null,
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd600",
+      "name": "Qualcomm Snapdragon 600",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno320",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd602a",
+      "name": "Qualcomm Snapdragon 602A",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno320",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd610",
+      "name": "Qualcomm Snapdragon 610",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno405",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd615",
+      "name": "Qualcomm Snapdragon 615",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno405",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd616",
+      "name": "Qualcomm Snapdragon 616",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno405",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd617",
+      "name": "Qualcomm Snapdragon 617",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno405",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd625",
+      "name": "Qualcomm Snapdragon 625",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno506",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd626",
+      "name": "Qualcomm Snapdragon 626",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno506",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd630",
+      "name": "Qualcomm Snapdragon 630",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno508",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd632",
+      "name": "Qualcomm Snapdragon 632",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno506",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd636",
+      "name": "Qualcomm Snapdragon 636",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno509",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd650",
+      "name": "Qualcomm Snapdragon 650",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno510",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd652",
+      "name": "Qualcomm Snapdragon 652",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno510",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd653",
+      "name": "Qualcomm Snapdragon 653",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno510",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd660",
+      "name": "Qualcomm Snapdragon 660",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno512",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd662",
+      "name": "Qualcomm Snapdragon 662",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno610",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd665",
+      "name": "Qualcomm Snapdragon 665",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno610",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd670",
+      "name": "Qualcomm Snapdragon 670",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno615",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd675",
+      "name": "Qualcomm Snapdragon 675",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno612",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd678",
+      "name": "Qualcomm Snapdragon 678",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno612",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd680",
+      "name": "Qualcomm Snapdragon 680",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno610",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd685",
+      "name": "Qualcomm Snapdragon 685",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno610",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd690",
+      "name": "Qualcomm Snapdragon 690",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno619l",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd695",
+      "name": "Qualcomm Snapdragon 695",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno619",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd6gen1",
+      "name": "Qualcomm Snapdragon 6 Gen 1",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno710",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd6gen3",
+      "name": "Qualcomm Snapdragon 6 Gen 3",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno710",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd6gen4",
+      "name": "Qualcomm Snapdragon 6 Gen 4",
+      "vendor": "Qualcomm",
+      "gpu_key": null,
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd6gen5",
+      "name": "Qualcomm Snapdragon 6 Gen 5",
+      "vendor": "Qualcomm",
+      "gpu_key": null,
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd6sgen3",
+      "name": "Qualcomm Snapdragon 6s Gen 3",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno619",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd6sgen4",
+      "name": "Qualcomm Snapdragon 6s Gen 4",
+      "vendor": "Qualcomm",
+      "gpu_key": null,
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd6s4ggen1",
+      "name": "Qualcomm Snapdragon 6s 4G Gen 1",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno610",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd6s4ggen2",
+      "name": "Qualcomm Snapdragon 6s 4G Gen 2",
+      "vendor": "Qualcomm",
+      "gpu_key": null,
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd710",
+      "name": "Qualcomm Snapdragon 710",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno616",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd712",
+      "name": "Qualcomm Snapdragon 712",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno616",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd720g",
+      "name": "Qualcomm Snapdragon 720G",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno618",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd730",
+      "name": "Qualcomm Snapdragon 730",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno618",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd730g",
+      "name": "Qualcomm Snapdragon 730G",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno618",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd732g",
+      "name": "Qualcomm Snapdragon 732G",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno618",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd750g",
+      "name": "Qualcomm Snapdragon 750G",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno619",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd765",
+      "name": "Qualcomm Snapdragon 765",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno620",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd765g",
+      "name": "Qualcomm Snapdragon 765G",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno620",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd768g",
+      "name": "Qualcomm Snapdragon 768G",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno620",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd778g",
+      "name": "Qualcomm Snapdragon 778G",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno642l",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd780g",
+      "name": "Qualcomm Snapdragon 780G",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno642",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd782g",
+      "name": "Qualcomm Snapdragon 782G",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno642l",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd7gen1",
+      "name": "Qualcomm Snapdragon 7 Gen 1",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno644",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd7gen3",
+      "name": "Qualcomm Snapdragon 7 Gen 3",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno720",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd7gen4",
+      "name": "Qualcomm Snapdragon 7 Gen 4",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno722",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd7sgen2",
+      "name": "Qualcomm Snapdragon 7s Gen 2",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno710",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd7sgen3",
+      "name": "Qualcomm Snapdragon 7s Gen 3",
+      "vendor": "Qualcomm",
+      "gpu_key": null,
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd7sgen4",
+      "name": "Qualcomm Snapdragon 7s Gen 4",
+      "vendor": "Qualcomm",
+      "gpu_key": null,
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd7gen2",
+      "name": "Qualcomm Snapdragon 7+ Gen 2",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno725",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd800",
+      "name": "Qualcomm Snapdragon 800",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno330",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd801",
+      "name": "Qualcomm Snapdragon 801",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno330",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd805",
+      "name": "Qualcomm Snapdragon 805",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno420",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd808",
+      "name": "Qualcomm Snapdragon 808",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno418",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd810",
+      "name": "Qualcomm Snapdragon 810",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno430",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd820",
+      "name": "Qualcomm Snapdragon 820",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno530",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd821",
+      "name": "Qualcomm Snapdragon 821",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno530",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd835",
+      "name": "Qualcomm Snapdragon 835",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno540",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd845",
+      "name": "Qualcomm Snapdragon 845",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno630",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd855",
+      "name": "Qualcomm Snapdragon 855",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno640",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd860",
+      "name": "Qualcomm Snapdragon 860",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno640",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd865",
+      "name": "Qualcomm Snapdragon 865",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno650",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd870",
+      "name": "Qualcomm Snapdragon 870",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno650",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd888",
+      "name": "Qualcomm Snapdragon 888",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno660",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd8gen1",
+      "name": "Qualcomm Snapdragon 8 Gen 1",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno730",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd8gen2",
+      "name": "Qualcomm Snapdragon 8 Gen 2",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno740",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd8gen3",
+      "name": "Qualcomm Snapdragon 8 Gen 3",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno750",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd8sgen3",
+      "name": "Qualcomm Snapdragon 8s Gen 3",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno735",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd8sgen4",
+      "name": "Qualcomm Snapdragon 8s Gen 4",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno825",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/product-list"
+    },
+    {
+      "key": "sd8elite",
+      "name": "Qualcomm Snapdragon 8 Elite",
+      "cpuinfo": "Processor\t: AArch64 Processor rev 4 (aarch64)\nprocessor\t: 0\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32\nCPU implementer\t: 0x51\nCPU architecture: 8\nCPU variant\t: 0xa\nCPU part\t: 0x801\nCPU revision\t: 4\n\nprocessor\t: 1\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32\nCPU implementer\t: 0x51\nCPU architecture: 8\nCPU variant\t: 0xa\nCPU part\t: 0x801\nCPU revision\t: 4\n\nprocessor\t: 2\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32\nCPU implementer\t: 0x51\nCPU architecture: 8\nCPU variant\t: 0xa\nCPU part\t: 0x801\nCPU revision\t: 4\n\nprocessor\t: 3\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32\nCPU implementer\t: 0x51\nCPU architecture: 8\nCPU variant\t: 0xa\nCPU part\t: 0x801\nCPU revision\t: 4\n\nprocessor\t: 4\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32\nCPU implementer\t: 0x51\nCPU architecture: 8\nCPU variant\t: 0xa\nCPU part\t: 0x800\nCPU revision\t: 2\n\nprocessor\t: 5\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32\nCPU implementer\t: 0x51\nCPU architecture: 8\nCPU variant\t: 0xa\nCPU part\t: 0x800\nCPU revision\t: 2\n\nprocessor\t: 6\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32\nCPU implementer\t: 0x51\nCPU architecture: 8\nCPU variant\t: 0xa\nCPU part\t: 0x800\nCPU revision\t: 2\n\nprocessor\t: 7\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32\nCPU implementer\t: 0x51\nCPU architecture: 8\nCPU variant\t: 0xa\nCPU part\t: 0x800\nCPU revision\t: 2\n\nHardware : Qualcomm Technologies, Inc SM8750-AB\n",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno830"
     },
     {
       "key": "sd8elitegen5",
@@ -33,24 +970,1258 @@
       "source": "https://www.qualcomm.com/smartphones/products/8-series/snapdragon-8-elite-gen-5"
     },
     {
-      "key": "dimensity9600pro",
-      "name": "MediaTek Dimensity 9600 Pro",
-      "vendor": "MediaTek",
-      "gpu_key": "mali_g2_ultra_nx",
+      "key": "sd8gen5",
+      "name": "Qualcomm Snapdragon 8 Gen 5",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno829",
       "cpuinfo": null,
       "cpuinfo_status": "unavailable",
       "profile_status": "metadata_only",
-      "source": "https://www.mediatek.com/products/smartphones/mediatek-dimensity-9600-pro"
+      "source": "https://www.qualcomm.com/smartphones/product-list"
     },
     {
-      "key": "dimensity9600m",
-      "name": "MediaTek Dimensity 9600M",
-      "vendor": "MediaTek",
-      "gpu_key": "mali_g1_ultra_mc12",
+      "key": "sd8elitegen6",
+      "name": "Qualcomm Snapdragon 8 Elite Gen 6",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno845",
       "cpuinfo": null,
       "cpuinfo_status": "unavailable",
       "profile_status": "metadata_only",
-      "source": "https://www.mediatek.com/products/smartphones/dimensity-9600m"
+      "source": "https://www.qualcomm.com/smartphones/products/8-series/snapdragon-8-elite-gen-6-mobile-platform"
+    },
+    {
+      "key": "sd8eliteextremegen6",
+      "name": "Qualcomm Snapdragon 8 Elite Extreme Gen 6",
+      "vendor": "Qualcomm",
+      "gpu_key": "adreno850",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.qualcomm.com/smartphones/products/8-series/snapdragon-8-elite-extreme-gen-6-mobile-platform"
+    },
+    {
+      "key": "mt6572",
+      "name": "MediaTek MT6572",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_400_mp1",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "mt6580",
+      "name": "MediaTek MT6580",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_400_mp2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "mt6582",
+      "name": "MediaTek MT6582",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_400_mp2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "mt6592",
+      "name": "MediaTek MT6592",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_450_mp4",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "mt6595",
+      "name": "MediaTek MT6595",
+      "vendor": "MediaTek",
+      "gpu_key": "powervr_g6200",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "mt6735",
+      "name": "MediaTek MT6735",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_t720_mp2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "mt6737",
+      "name": "MediaTek MT6737",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_t720_mp2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "mt6739",
+      "name": "MediaTek MT6739",
+      "vendor": "MediaTek",
+      "gpu_key": "powervr_ge8100",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "mt6750",
+      "name": "MediaTek MT6750",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_t860_mp2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "mt6752",
+      "name": "MediaTek MT6752",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_t760_mp2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "mt6753",
+      "name": "MediaTek MT6753",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_t720_mp4",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "mt6755",
+      "name": "MediaTek MT6755",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_t860_mp2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "mt6757",
+      "name": "MediaTek MT6757",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_t880_mp2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "mt6761",
+      "name": "MediaTek MT6761",
+      "vendor": "MediaTek",
+      "gpu_key": "powervr_ge8300",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "mt6762",
+      "name": "MediaTek MT6762",
+      "vendor": "MediaTek",
+      "gpu_key": "powervr_ge8320",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "mt6763",
+      "name": "MediaTek MT6763",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g71_mp2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "mt6765",
+      "name": "MediaTek MT6765",
+      "vendor": "MediaTek",
+      "gpu_key": "powervr_ge8320",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "mt6768",
+      "name": "MediaTek MT6768",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g52_mp2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "mt6769",
+      "name": "MediaTek MT6769",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g52_mp2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "mt6771",
+      "name": "MediaTek MT6771",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g72_mp3",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "mt6779",
+      "name": "MediaTek MT6779",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g76_mc4",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "mt6785",
+      "name": "MediaTek MT6785",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g76_mc4",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "mt6797",
+      "name": "MediaTek MT6797",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_t880_mp4",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "mt6799",
+      "name": "MediaTek MT6799",
+      "vendor": "MediaTek",
+      "gpu_key": "powervr_gt7400",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "helio_a10",
+      "name": "MediaTek Helio A10",
+      "vendor": "MediaTek",
+      "gpu_key": "powervr_ge8300",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "helio_a20",
+      "name": "MediaTek Helio A20",
+      "vendor": "MediaTek",
+      "gpu_key": "powervr_ge8300",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "helio_a22",
+      "name": "MediaTek Helio A22",
+      "vendor": "MediaTek",
+      "gpu_key": "powervr_ge8300",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "helio_a25",
+      "name": "MediaTek Helio A25",
+      "vendor": "MediaTek",
+      "gpu_key": "powervr_ge8320",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "helio_p10",
+      "name": "MediaTek Helio P10",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_t860_mp2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "helio_p18",
+      "name": "MediaTek Helio P18",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_t860_mp2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "helio_p20",
+      "name": "MediaTek Helio P20",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_t880_mp2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "helio_p22",
+      "name": "MediaTek Helio P22",
+      "vendor": "MediaTek",
+      "gpu_key": "powervr_ge8320",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "helio_p23",
+      "name": "MediaTek Helio P23",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g71_mp2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "helio_p25",
+      "name": "MediaTek Helio P25",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_t880_mp2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "helio_p30",
+      "name": "MediaTek Helio P30",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g71_mp2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "helio_p35",
+      "name": "MediaTek Helio P35",
+      "vendor": "MediaTek",
+      "gpu_key": "powervr_ge8320",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "helio_p60",
+      "name": "MediaTek Helio P60",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g72_mp3",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "helio_p65",
+      "name": "MediaTek Helio P65",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g52_mp2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "helio_p70",
+      "name": "MediaTek Helio P70",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g72_mp3",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "helio_p90",
+      "name": "MediaTek Helio P90",
+      "vendor": "MediaTek",
+      "gpu_key": "powervr_gm9446",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "helio_p95",
+      "name": "MediaTek Helio P95",
+      "vendor": "MediaTek",
+      "gpu_key": "powervr_gm9446",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "helio_g25",
+      "name": "MediaTek Helio G25",
+      "vendor": "MediaTek",
+      "gpu_key": "powervr_ge8320",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "helio_g35",
+      "name": "MediaTek Helio G35",
+      "vendor": "MediaTek",
+      "gpu_key": "powervr_ge8320",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "helio_g36",
+      "name": "MediaTek Helio G36",
+      "vendor": "MediaTek",
+      "gpu_key": "powervr_ge8320",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "helio_g37",
+      "name": "MediaTek Helio G37",
+      "vendor": "MediaTek",
+      "gpu_key": "powervr_ge8320",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "helio_g50",
+      "name": "MediaTek Helio G50",
+      "vendor": "MediaTek",
+      "gpu_key": "powervr_ge8320",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "helio_g70",
+      "name": "MediaTek Helio G70",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g52_mp2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "helio_g80",
+      "name": "MediaTek Helio G80",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g52_mp2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "helio_g85",
+      "name": "MediaTek Helio G85",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g52_mp2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "helio_g88",
+      "name": "MediaTek Helio G88",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g52_mc2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "helio_g91",
+      "name": "MediaTek Helio G91",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g52_mc2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "helio_g92",
+      "name": "MediaTek Helio G92",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g52_mc2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "helio_g99",
+      "name": "MediaTek Helio G99+",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g57_mc2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "helio_g90",
+      "name": "MediaTek Helio G90",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g76_mc4",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "helio_g90t",
+      "name": "MediaTek Helio G90T",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g76_mc4",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "helio_g95",
+      "name": "MediaTek Helio G95",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g76_mc4",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "helio_g96",
+      "name": "MediaTek Helio G96",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g57_mc2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "helio_g99ultra",
+      "name": "MediaTek Helio G99 Ultra",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g57_mc2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "helio_g100",
+      "name": "MediaTek Helio G100",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g57_mc2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "helio_g100ultra",
+      "name": "MediaTek Helio G100 Ultra",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g57_mc2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "helio_g200",
+      "name": "MediaTek Helio G200",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g57_mc2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "helio_x10",
+      "name": "MediaTek Helio X10",
+      "vendor": "MediaTek",
+      "gpu_key": "powervr_g6200",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "helio_x20",
+      "name": "MediaTek Helio X20",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_t880_mp4",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "helio_x23",
+      "name": "MediaTek Helio X23",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_t880_mp4",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "helio_x25",
+      "name": "MediaTek Helio X25",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_t880_mp4",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "helio_x27",
+      "name": "MediaTek Helio X27",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_t880_mp4",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "helio_x30",
+      "name": "MediaTek Helio X30",
+      "vendor": "MediaTek",
+      "gpu_key": "powervr_gt7400",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "dimensity600",
+      "name": "MediaTek Dimensity 600",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g57_mc3",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "dimensity6020",
+      "name": "MediaTek Dimensity 6020",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g57_mc2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "dimensity6080",
+      "name": "MediaTek Dimensity 6080",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g57_mc2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "dimensity6100",
+      "name": "MediaTek Dimensity 6100+",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g57_mc2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "dimensity6300",
+      "name": "MediaTek Dimensity 6300",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g57_mc2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "dimensity6400",
+      "name": "MediaTek Dimensity 6400",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g57_mc2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "dimensity6500",
+      "name": "MediaTek Dimensity 6500",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g57_mc2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "dimensity700",
+      "name": "MediaTek Dimensity 700",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g57_mc2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "dimensity720",
+      "name": "MediaTek Dimensity 720",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g57_mc3",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "dimensity800",
+      "name": "MediaTek Dimensity 800",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g57_mc4",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "dimensity810",
+      "name": "MediaTek Dimensity 810",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g57_mc2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "dimensity820",
+      "name": "MediaTek Dimensity 820",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g57_mc5",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "dimensity900",
+      "name": "MediaTek Dimensity 900",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g68_mc4",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "dimensity920",
+      "name": "MediaTek Dimensity 920",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g68_mc4",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "dimensity930",
+      "name": "MediaTek Dimensity 930",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g68_mc4",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "dimensity1000",
+      "name": "MediaTek Dimensity 1000",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g77_mc9",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "dimensity1000l",
+      "name": "MediaTek Dimensity 1000L",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g77_mc7",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "dimensity1050",
+      "name": "MediaTek Dimensity 1050",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g610_mc3",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "dimensity1080",
+      "name": "MediaTek Dimensity 1080",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g68_mc4",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "dimensity1100",
+      "name": "MediaTek Dimensity 1100",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g77_mc9",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "dimensity1200",
+      "name": "MediaTek Dimensity 1200",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g77_mc9",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "dimensity1200ai",
+      "name": "MediaTek Dimensity 1200 AI",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g77_mc9",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "dimensity1300",
+      "name": "MediaTek Dimensity 1300",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g77_mc9",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "dimensity7000",
+      "name": "MediaTek Dimensity 7000",
+      "vendor": "MediaTek",
+      "gpu_key": null,
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "dimensity7020",
+      "name": "MediaTek Dimensity 7020",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g57_mc2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "dimensity7025",
+      "name": "MediaTek Dimensity 7025",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g57_mc2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "dimensity7030",
+      "name": "MediaTek Dimensity 7030",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g610_mc3",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "dimensity7050",
+      "name": "MediaTek Dimensity 7050",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g68_mc4",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "dimensity7200",
+      "name": "MediaTek Dimensity 7200",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g610_mc4",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "dimensity7200ultra",
+      "name": "MediaTek Dimensity 7200 Ultra",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g610_mc4",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "dimensity7300",
+      "name": "MediaTek Dimensity 7300",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g615_mc6",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "dimensity7300x",
+      "name": "MediaTek Dimensity 7300X",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g615_mc6",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "dimensity7350",
+      "name": "MediaTek Dimensity 7350",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g610_mc4",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "dimensity7360",
+      "name": "MediaTek Dimensity 7360",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g615_mc2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "dimensity7400",
+      "name": "MediaTek Dimensity 7400",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g615_mc6",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "dimensity7400x",
+      "name": "MediaTek Dimensity 7400X",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g615_mc6",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "dimensity8000",
+      "name": "MediaTek Dimensity 8000",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g610_mc6",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "dimensity8100",
+      "name": "MediaTek Dimensity 8100",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g610_mc6",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "dimensity8100max",
+      "name": "MediaTek Dimensity 8100 MAX",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g610_mc6",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "dimensity8200",
+      "name": "MediaTek Dimensity 8200",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g610_mc6",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "dimensity8200ultra",
+      "name": "MediaTek Dimensity 8200 Ultra",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g610_mc6",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "dimensity8250",
+      "name": "MediaTek Dimensity 8250",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g610_mc6",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "dimensity8300",
+      "name": "MediaTek Dimensity 8300",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g615_mc6",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "dimensity8300ultra",
+      "name": "MediaTek Dimensity 8300 Ultra",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g615_mc6",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "dimensity8350",
+      "name": "MediaTek Dimensity 8350",
+      "cpuinfo": "processor\t: 0\nBogoMIPS\t: 26.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 svesm4 flagm2 frint svei8mm svebf16 i8mm bf16 bti\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd46\nCPU revision\t: 1\n\nprocessor\t: 1\nBogoMIPS\t: 26.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 svesm4 flagm2 frint svei8mm svebf16 i8mm bf16 bti\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd46\nCPU revision\t: 1\n\nprocessor\t: 2\nBogoMIPS\t: 26.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 svesm4 flagm2 frint svei8mm svebf16 i8mm bf16 bti\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd46\nCPU revision\t: 1\n\nprocessor\t: 3\nBogoMIPS\t: 26.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 svesm4 flagm2 frint svei8mm svebf16 i8mm bf16 bti\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd46\nCPU revision\t: 1\n\nprocessor\t: 4\nBogoMIPS\t: 26.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 svesm4 flagm2 frint svei8mm svebf16 i8mm bf16 bti\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd4d\nCPU revision\t: 0\n\nprocessor\t: 5\nBogoMIPS\t: 26.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 svesm4 flagm2 frint svei8mm svebf16 i8mm bf16 bti\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd4d\nCPU revision\t: 0\n\nprocessor\t: 6\nBogoMIPS\t: 26.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 svesm4 flagm2 frint svei8mm svebf16 i8mm bf16 bti\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd4d\nCPU revision\t: 0\n\nprocessor\t: 7\nBogoMIPS\t: 26.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 svesm4 flagm2 frint svei8mm svebf16 i8mm bf16 bti\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd4d\nCPU revision\t: 0\n\nHardware        : MediaTek Dimensity 8350",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g615_mc6"
+    },
+    {
+      "key": "dimensity8350ultimate",
+      "name": "MediaTek Dimensity 8350 Ultimate",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g615_mc6",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "dimensity8400",
+      "name": "MediaTek Dimensity 8400",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g720_mc7",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "dimensity8400ultra",
+      "name": "MediaTek Dimensity 8400 Ultra",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g720_mc7",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "dimensity8450",
+      "name": "MediaTek Dimensity 8450",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g720_mc7",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "dimensity8500",
+      "name": "MediaTek Dimensity 8500",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g720_mc8",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones/mediatek-dimensity-8500"
+    },
+    {
+      "key": "dimensity9000",
+      "name": "MediaTek Dimensity 9000",
+      "vendor": "MediaTek",
+      "gpu_key": "mali_g710_mc10",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "dimensity9200",
+      "name": "MediaTek Dimensity 9200",
+      "vendor": "MediaTek",
+      "gpu_key": "immortalis_g715_mc11",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "dimensity9300",
+      "name": "MediaTek Dimensity 9300",
+      "vendor": "MediaTek",
+      "gpu_key": "immortalis_g720_mc12",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "dimensity9400",
+      "name": "MediaTek Dimensity 9400",
+      "vendor": "MediaTek",
+      "gpu_key": "immortalis_g925_mc12",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones/mediatek-dimensity-9400"
+    },
+    {
+      "key": "dimensity9400plus",
+      "name": "MediaTek Dimensity 9400+",
+      "cpuinfo": "processor\t: 0\nBogoMIPS\t: 26.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 svesm4 flagm2 frint svei8mm svebf16 i8mm bf16 dgh bti ecv afp wfxt\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd81\nCPU revision\t: 1\n\nprocessor\t: 1\nBogoMIPS\t: 26.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 svesm4 flagm2 frint svei8mm svebf16 i8mm bf16 dgh bti ecv afp wfxt\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd81\nCPU revision\t: 1\n\nprocessor\t: 2\nBogoMIPS\t: 26.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 svesm4 flagm2 frint svei8mm svebf16 i8mm bf16 dgh bti ecv afp wfxt\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd81\nCPU revision\t: 1\n\nprocessor\t: 3\nBogoMIPS\t: 26.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 svesm4 flagm2 frint svei8mm svebf16 i8mm bf16 dgh bti ecv afp wfxt\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd81\nCPU revision\t: 1\n\nprocessor\t: 4\nBogoMIPS\t: 26.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 svesm4 flagm2 frint svei8mm svebf16 i8mm bf16 dgh bti ecv afp wfxt\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd82\nCPU revision\t: 1\n\nprocessor\t: 5\nBogoMIPS\t: 26.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 svesm4 flagm2 frint svei8mm svebf16 i8mm bf16 dgh bti ecv afp wfxt\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd82\nCPU revision\t: 1\n\nprocessor\t: 6\nBogoMIPS\t: 26.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 svesm4 flagm2 frint svei8mm svebf16 i8mm bf16 dgh bti ecv afp wfxt\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd82\nCPU revision\t: 1\n\nprocessor\t: 7\nBogoMIPS\t: 26.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 svesm4 flagm2 frint svei8mm svebf16 i8mm bf16 dgh bti ecv afp wfxt\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd85\nCPU revision\t: 1\n\n",
+      "vendor": "MediaTek",
+      "gpu_key": "immortalis_g925_mc12"
+    },
+    {
+      "key": "dimensity9400e",
+      "name": "MediaTek Dimensity 9400e",
+      "vendor": "MediaTek",
+      "gpu_key": "immortalis_g720_mc12",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.mediatek.com/products/smartphones/mediatek-dimensity-9400e"
     },
     {
       "key": "dimensity9500",
@@ -73,91 +2244,1711 @@
       "source": "https://www.mediatek.com/products/smartphones/mediatek-dimensity-9500s"
     },
     {
-      "key": "dimensity9400",
-      "name": "MediaTek Dimensity 9400",
+      "key": "dimensity9600m",
+      "name": "MediaTek Dimensity 9600M",
       "vendor": "MediaTek",
-      "gpu_key": "immortalis_g925_mc12",
+      "gpu_key": "mali_g1_ultra_mc12",
       "cpuinfo": null,
       "cpuinfo_status": "unavailable",
       "profile_status": "metadata_only",
-      "source": "https://www.mediatek.com/products/smartphones/mediatek-dimensity-9400"
+      "source": "https://www.mediatek.com/products/smartphones/dimensity-9600m"
     },
     {
-      "key": "dimensity9400e",
-      "name": "MediaTek Dimensity 9400e",
+      "key": "dimensity9600pro",
+      "name": "MediaTek Dimensity 9600 Pro",
       "vendor": "MediaTek",
-      "gpu_key": "immortalis_g720_mc12",
+      "gpu_key": "mali_g2_ultra_nx",
       "cpuinfo": null,
       "cpuinfo_status": "unavailable",
       "profile_status": "metadata_only",
-      "source": "https://www.mediatek.com/products/smartphones/mediatek-dimensity-9400e"
+      "source": "https://www.mediatek.com/products/smartphones/mediatek-dimensity-9600-pro"
     },
     {
-      "key": "dimensity8500",
-      "name": "MediaTek Dimensity 8500",
-      "vendor": "MediaTek",
-      "gpu_key": "mali_g720_mc8",
+      "key": "exynos3110",
+      "name": "Samsung Exynos 3110",
+      "vendor": "Samsung",
+      "gpu_key": "powervr_sgx540",
       "cpuinfo": null,
       "cpuinfo_status": "unavailable",
       "profile_status": "metadata_only",
-      "source": "https://www.mediatek.com/products/smartphones/mediatek-dimensity-8500"
+      "source": "https://semiconductor.samsung.com/processor/mobile-processor/"
     },
     {
-      "key": "sd8elite",
-      "name": "Qualcomm Snapdragon 8 Elite",
-      "cpuinfo": "Processor\t: AArch64 Processor rev 4 (aarch64)\nprocessor\t: 0\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32\nCPU implementer\t: 0x51\nCPU architecture: 8\nCPU variant\t: 0xa\nCPU part\t: 0x801\nCPU revision\t: 4\n\nprocessor\t: 1\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32\nCPU implementer\t: 0x51\nCPU architecture: 8\nCPU variant\t: 0xa\nCPU part\t: 0x801\nCPU revision\t: 4\n\nprocessor\t: 2\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32\nCPU implementer\t: 0x51\nCPU architecture: 8\nCPU variant\t: 0xa\nCPU part\t: 0x801\nCPU revision\t: 4\n\nprocessor\t: 3\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32\nCPU implementer\t: 0x51\nCPU architecture: 8\nCPU variant\t: 0xa\nCPU part\t: 0x801\nCPU revision\t: 4\n\nprocessor\t: 4\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32\nCPU implementer\t: 0x51\nCPU architecture: 8\nCPU variant\t: 0xa\nCPU part\t: 0x800\nCPU revision\t: 2\n\nprocessor\t: 5\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32\nCPU implementer\t: 0x51\nCPU architecture: 8\nCPU variant\t: 0xa\nCPU part\t: 0x800\nCPU revision\t: 2\n\nprocessor\t: 6\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32\nCPU implementer\t: 0x51\nCPU architecture: 8\nCPU variant\t: 0xa\nCPU part\t: 0x800\nCPU revision\t: 2\n\nprocessor\t: 7\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32\nCPU implementer\t: 0x51\nCPU architecture: 8\nCPU variant\t: 0xa\nCPU part\t: 0x800\nCPU revision\t: 2\n\nHardware : Qualcomm Technologies, Inc SM8750-AB\n"
+      "key": "exynos3250",
+      "name": "Samsung Exynos 3250",
+      "vendor": "Samsung",
+      "gpu_key": "mali_400_mp2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://semiconductor.samsung.com/processor/mobile-processor/"
+    },
+    {
+      "key": "exynos3470",
+      "name": "Samsung Exynos 3470",
+      "vendor": "Samsung",
+      "gpu_key": "mali_400_mp4",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://semiconductor.samsung.com/processor/mobile-processor/"
+    },
+    {
+      "key": "exynos3475",
+      "name": "Samsung Exynos 3475",
+      "vendor": "Samsung",
+      "gpu_key": "mali_t720_mp1",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://semiconductor.samsung.com/processor/mobile-processor/"
+    },
+    {
+      "key": "exynos4210",
+      "name": "Samsung Exynos 4210",
+      "vendor": "Samsung",
+      "gpu_key": "mali_400_mp4",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://semiconductor.samsung.com/processor/mobile-processor/"
+    },
+    {
+      "key": "exynos4212",
+      "name": "Samsung Exynos 4212",
+      "vendor": "Samsung",
+      "gpu_key": "mali_400_mp4",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://semiconductor.samsung.com/processor/mobile-processor/"
+    },
+    {
+      "key": "exynos4412",
+      "name": "Samsung Exynos 4412",
+      "vendor": "Samsung",
+      "gpu_key": "mali_400_mp4",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://semiconductor.samsung.com/processor/mobile-processor/"
+    },
+    {
+      "key": "exynos5250",
+      "name": "Samsung Exynos 5250",
+      "vendor": "Samsung",
+      "gpu_key": "mali_t604_mp4",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://semiconductor.samsung.com/processor/mobile-processor/"
+    },
+    {
+      "key": "exynos5260",
+      "name": "Samsung Exynos 5260",
+      "vendor": "Samsung",
+      "gpu_key": "mali_t624_mp4",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://semiconductor.samsung.com/processor/mobile-processor/"
+    },
+    {
+      "key": "exynos5410",
+      "name": "Samsung Exynos 5410",
+      "vendor": "Samsung",
+      "gpu_key": "powervr_sgx544mp3",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://semiconductor.samsung.com/processor/mobile-processor/"
+    },
+    {
+      "key": "exynos5420",
+      "name": "Samsung Exynos 5420",
+      "vendor": "Samsung",
+      "gpu_key": "mali_t628_mp6",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://semiconductor.samsung.com/processor/mobile-processor/"
+    },
+    {
+      "key": "exynos5422",
+      "name": "Samsung Exynos 5422",
+      "vendor": "Samsung",
+      "gpu_key": "mali_t628_mp6",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://semiconductor.samsung.com/processor/mobile-processor/"
+    },
+    {
+      "key": "exynos5430",
+      "name": "Samsung Exynos 5430",
+      "vendor": "Samsung",
+      "gpu_key": "mali_t628_mp6",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://semiconductor.samsung.com/processor/mobile-processor/"
+    },
+    {
+      "key": "exynos5433",
+      "name": "Samsung Exynos 5433",
+      "vendor": "Samsung",
+      "gpu_key": "mali_t760_mp6",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://semiconductor.samsung.com/processor/mobile-processor/"
+    },
+    {
+      "key": "exynos7420",
+      "name": "Samsung Exynos 7420",
+      "vendor": "Samsung",
+      "gpu_key": "mali_t760_mp8",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://semiconductor.samsung.com/processor/mobile-processor/"
+    },
+    {
+      "key": "exynos7570",
+      "name": "Samsung Exynos 7570",
+      "vendor": "Samsung",
+      "gpu_key": "mali_t720_mp2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://semiconductor.samsung.com/processor/mobile-processor/"
+    },
+    {
+      "key": "exynos7580",
+      "name": "Samsung Exynos 7580",
+      "vendor": "Samsung",
+      "gpu_key": "mali_t720_mp2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://semiconductor.samsung.com/processor/mobile-processor/"
+    },
+    {
+      "key": "exynos7870",
+      "name": "Samsung Exynos 7870",
+      "vendor": "Samsung",
+      "gpu_key": "mali_t830_mp1",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://semiconductor.samsung.com/processor/mobile-processor/"
+    },
+    {
+      "key": "exynos7872",
+      "name": "Samsung Exynos 7872",
+      "vendor": "Samsung",
+      "gpu_key": "mali_g71_mp1",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://semiconductor.samsung.com/processor/mobile-processor/"
+    },
+    {
+      "key": "exynos7880",
+      "name": "Samsung Exynos 7880",
+      "vendor": "Samsung",
+      "gpu_key": "mali_t830_mp3",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://semiconductor.samsung.com/processor/mobile-processor/"
+    },
+    {
+      "key": "exynos7884",
+      "name": "Samsung Exynos 7884",
+      "vendor": "Samsung",
+      "gpu_key": "mali_g71_mp2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://semiconductor.samsung.com/processor/mobile-processor/"
+    },
+    {
+      "key": "exynos7884b",
+      "name": "Samsung Exynos 7884B",
+      "vendor": "Samsung",
+      "gpu_key": "mali_g71_mp2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://semiconductor.samsung.com/processor/mobile-processor/"
+    },
+    {
+      "key": "exynos7885",
+      "name": "Samsung Exynos 7885",
+      "vendor": "Samsung",
+      "gpu_key": "mali_g71_mp2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://semiconductor.samsung.com/processor/mobile-processor/"
+    },
+    {
+      "key": "exynos7904",
+      "name": "Samsung Exynos 7904",
+      "vendor": "Samsung",
+      "gpu_key": "mali_g71_mp2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://semiconductor.samsung.com/processor/mobile-processor/"
+    },
+    {
+      "key": "exynos850",
+      "name": "Samsung Exynos 850",
+      "vendor": "Samsung",
+      "gpu_key": "mali_g52_mp1",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://semiconductor.samsung.com/processor/mobile-processor/"
+    },
+    {
+      "key": "exynos880",
+      "name": "Samsung Exynos 880",
+      "vendor": "Samsung",
+      "gpu_key": "mali_g76_mp5",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://semiconductor.samsung.com/processor/mobile-processor/"
+    },
+    {
+      "key": "exynos8890",
+      "name": "Samsung Exynos 8890",
+      "vendor": "Samsung",
+      "gpu_key": "mali_t880_mp12",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://semiconductor.samsung.com/processor/mobile-processor/"
+    },
+    {
+      "key": "exynos8895",
+      "name": "Samsung Exynos 8895",
+      "vendor": "Samsung",
+      "gpu_key": "mali_g71_mp20",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://semiconductor.samsung.com/processor/mobile-processor/"
+    },
+    {
+      "key": "exynos9609",
+      "name": "Samsung Exynos 9609",
+      "vendor": "Samsung",
+      "gpu_key": "mali_g72_mp3",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://semiconductor.samsung.com/processor/mobile-processor/"
+    },
+    {
+      "key": "exynos9610",
+      "name": "Samsung Exynos 9610",
+      "vendor": "Samsung",
+      "gpu_key": "mali_g72_mp3",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://semiconductor.samsung.com/processor/mobile-processor/"
+    },
+    {
+      "key": "exynos9611",
+      "name": "Samsung Exynos 9611",
+      "vendor": "Samsung",
+      "gpu_key": "mali_g72_mp3",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://semiconductor.samsung.com/processor/mobile-processor/"
+    },
+    {
+      "key": "exynos980",
+      "name": "Samsung Exynos 980",
+      "vendor": "Samsung",
+      "gpu_key": "mali_g76_mp5",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://semiconductor.samsung.com/processor/mobile-processor/"
+    },
+    {
+      "key": "exynos990",
+      "name": "Samsung Exynos 990",
+      "vendor": "Samsung",
+      "gpu_key": "mali_g77_mp11",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://semiconductor.samsung.com/processor/mobile-processor/"
+    },
+    {
+      "key": "exynos1080",
+      "name": "Samsung Exynos 1080",
+      "vendor": "Samsung",
+      "gpu_key": "mali_g78_mp10",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://semiconductor.samsung.com/processor/mobile-processor/"
+    },
+    {
+      "key": "exynos1280",
+      "name": "Samsung Exynos 1280",
+      "vendor": "Samsung",
+      "gpu_key": "mali_g68_mp4",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://semiconductor.samsung.com/processor/mobile-processor/"
+    },
+    {
+      "key": "exynos1330",
+      "name": "Samsung Exynos 1330",
+      "vendor": "Samsung",
+      "gpu_key": "mali_g68_mc2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://semiconductor.samsung.com/processor/mobile-processor/"
+    },
+    {
+      "key": "exynos1380",
+      "name": "Samsung Exynos 1380",
+      "vendor": "Samsung",
+      "gpu_key": "mali_g68_mp5",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://semiconductor.samsung.com/processor/mobile-processor/"
+    },
+    {
+      "key": "exynos1480",
+      "name": "Samsung Exynos 1480",
+      "vendor": "Samsung",
+      "gpu_key": "xclipse530",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://semiconductor.samsung.com/processor/mobile-processor/"
+    },
+    {
+      "key": "exynos1580",
+      "name": "Samsung Exynos 1580",
+      "vendor": "Samsung",
+      "gpu_key": "xclipse540",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://semiconductor.samsung.com/processor/mobile-processor/"
+    },
+    {
+      "key": "exynos1680",
+      "name": "Samsung Exynos 1680",
+      "vendor": "Samsung",
+      "gpu_key": "xclipse550",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://semiconductor.samsung.com/processor/mobile-processor/"
+    },
+    {
+      "key": "exynos2100",
+      "name": "Samsung Exynos 2100",
+      "vendor": "Samsung",
+      "gpu_key": "mali_g78_mp14",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://semiconductor.samsung.com/processor/mobile-processor/"
+    },
+    {
+      "key": "exynos2200",
+      "name": "Samsung Exynos 2200",
+      "vendor": "Samsung",
+      "gpu_key": "xclipse920",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://semiconductor.samsung.com/processor/mobile-processor/"
+    },
+    {
+      "key": "exynos2400",
+      "name": "Samsung Exynos 2400",
+      "vendor": "Samsung",
+      "gpu_key": "xclipse940",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://semiconductor.samsung.com/processor/mobile-processor/"
+    },
+    {
+      "key": "exynos2400e",
+      "name": "Samsung Exynos 2400e",
+      "vendor": "Samsung",
+      "gpu_key": "xclipse940",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://semiconductor.samsung.com/processor/mobile-processor/"
+    },
+    {
+      "key": "exynos2500",
+      "name": "Samsung Exynos 2500",
+      "vendor": "Samsung",
+      "gpu_key": "xclipse950",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://semiconductor.samsung.com/processor/mobile-processor/"
+    },
+    {
+      "key": "exynos2600",
+      "name": "Samsung Exynos 2600",
+      "vendor": "Samsung",
+      "gpu_key": "xclipse960",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://semiconductor.samsung.com/processor/mobile-processor/"
+    },
+    {
+      "key": "kirin620",
+      "name": "HiSilicon Kirin 620",
+      "vendor": "HiSilicon",
+      "gpu_key": "mali_450_mp4",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://consumer.huawei.com/"
+    },
+    {
+      "key": "kirin650",
+      "name": "HiSilicon Kirin 650",
+      "vendor": "HiSilicon",
+      "gpu_key": "mali_t830_mp2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://consumer.huawei.com/"
+    },
+    {
+      "key": "kirin655",
+      "name": "HiSilicon Kirin 655",
+      "vendor": "HiSilicon",
+      "gpu_key": "mali_t830_mp2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://consumer.huawei.com/"
+    },
+    {
+      "key": "kirin658",
+      "name": "HiSilicon Kirin 658",
+      "vendor": "HiSilicon",
+      "gpu_key": "mali_t830_mp2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://consumer.huawei.com/"
+    },
+    {
+      "key": "kirin659",
+      "name": "HiSilicon Kirin 659",
+      "vendor": "HiSilicon",
+      "gpu_key": "mali_t830_mp2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://consumer.huawei.com/"
+    },
+    {
+      "key": "kirin710",
+      "name": "HiSilicon Kirin 710",
+      "vendor": "HiSilicon",
+      "gpu_key": "mali_g51_mp4",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://consumer.huawei.com/"
+    },
+    {
+      "key": "kirin710a",
+      "name": "HiSilicon Kirin 710A",
+      "vendor": "HiSilicon",
+      "gpu_key": "mali_g51_mp4",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://consumer.huawei.com/"
+    },
+    {
+      "key": "kirin710f",
+      "name": "HiSilicon Kirin 710F",
+      "vendor": "HiSilicon",
+      "gpu_key": "mali_g51_mp4",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://consumer.huawei.com/"
+    },
+    {
+      "key": "kirin810",
+      "name": "HiSilicon Kirin 810",
+      "vendor": "HiSilicon",
+      "gpu_key": "mali_g52_mp6",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://consumer.huawei.com/"
+    },
+    {
+      "key": "kirin820",
+      "name": "HiSilicon Kirin 820",
+      "vendor": "HiSilicon",
+      "gpu_key": "mali_g57_mp6",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://consumer.huawei.com/"
+    },
+    {
+      "key": "kirin930",
+      "name": "HiSilicon Kirin 930",
+      "vendor": "HiSilicon",
+      "gpu_key": "mali_450_mp4",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://consumer.huawei.com/"
+    },
+    {
+      "key": "kirin935",
+      "name": "HiSilicon Kirin 935",
+      "vendor": "HiSilicon",
+      "gpu_key": "mali_t628_mp4",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://consumer.huawei.com/"
+    },
+    {
+      "key": "kirin950",
+      "name": "HiSilicon Kirin 950",
+      "vendor": "HiSilicon",
+      "gpu_key": "mali_t880_mp4",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://consumer.huawei.com/"
+    },
+    {
+      "key": "kirin955",
+      "name": "HiSilicon Kirin 955",
+      "vendor": "HiSilicon",
+      "gpu_key": "mali_t880_mp4",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://consumer.huawei.com/"
+    },
+    {
+      "key": "kirin960",
+      "name": "HiSilicon Kirin 960",
+      "vendor": "HiSilicon",
+      "gpu_key": "mali_g71_mp8",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://consumer.huawei.com/"
+    },
+    {
+      "key": "kirin970",
+      "name": "HiSilicon Kirin 970",
+      "vendor": "HiSilicon",
+      "gpu_key": "mali_g72_mp12",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://consumer.huawei.com/"
+    },
+    {
+      "key": "kirin980",
+      "name": "HiSilicon Kirin 980",
+      "vendor": "HiSilicon",
+      "gpu_key": "mali_g76_mp10",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://consumer.huawei.com/"
+    },
+    {
+      "key": "kirin985",
+      "name": "HiSilicon Kirin 985",
+      "vendor": "HiSilicon",
+      "gpu_key": "mali_g77_mp7",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://consumer.huawei.com/"
+    },
+    {
+      "key": "kirin990",
+      "name": "HiSilicon Kirin 990",
+      "vendor": "HiSilicon",
+      "gpu_key": "mali_g76_mp16",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://consumer.huawei.com/"
+    },
+    {
+      "key": "kirin9905g",
+      "name": "HiSilicon Kirin 990 5G",
+      "vendor": "HiSilicon",
+      "gpu_key": "mali_g76_mp16",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://consumer.huawei.com/"
+    },
+    {
+      "key": "kirin8000",
+      "name": "HiSilicon Kirin 8000",
+      "vendor": "HiSilicon",
+      "gpu_key": null,
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://consumer.huawei.com/"
+    },
+    {
+      "key": "kirin8000a",
+      "name": "HiSilicon Kirin 8000A",
+      "vendor": "HiSilicon",
+      "gpu_key": null,
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://consumer.huawei.com/"
+    },
+    {
+      "key": "kirin8000s",
+      "name": "HiSilicon Kirin 8000S",
+      "vendor": "HiSilicon",
+      "gpu_key": null,
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://consumer.huawei.com/"
     },
     {
       "key": "9000",
       "name": "HiSilicon Kirin 9000",
-      "cpuinfo": "Processor       : AArch64 Processor rev 0 (aarch64)\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x2\nCPU part        : 0xd0d\nCPU revision    : 0\n\nprocessor       : 0\nBogoMIPS        : 52.00\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x2\nCPU part        : 0xd0d\nCPU revision    : 0\n\nprocessor       : 1\nBogoMIPS        : 52.00\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x2\nCPU part        : 0xd0d\nCPU revision    : 0\n\nprocessor       : 2\nBogoMIPS        : 52.00\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x2\nCPU part        : 0xd0d\nCPU revision    : 0\n\nprocessor       : 3\nBogoMIPS        : 52.00\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x2\nCPU part        : 0xd0d\nCPU revision    : 0\n\nprocessor       : 4\nBogoMIPS        : 52.00\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd05\nCPU revision    : 0\n\nprocessor       : 5\nBogoMIPS        : 52.00\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd05\nCPU revision    : 0\n\nprocessor       : 6\nBogoMIPS        : 52.00\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd05\nCPU revision    : 0\n\nprocessor       : 7\nBogoMIPS        : 52.00\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd05\nCPU revision    : 0\n\nHardware        : HiSilicon Kirin 9000\n"
+      "cpuinfo": "Processor       : AArch64 Processor rev 0 (aarch64)\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x2\nCPU part        : 0xd0d\nCPU revision    : 0\n\nprocessor       : 0\nBogoMIPS        : 52.00\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x2\nCPU part        : 0xd0d\nCPU revision    : 0\n\nprocessor       : 1\nBogoMIPS        : 52.00\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x2\nCPU part        : 0xd0d\nCPU revision    : 0\n\nprocessor       : 2\nBogoMIPS        : 52.00\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x2\nCPU part        : 0xd0d\nCPU revision    : 0\n\nprocessor       : 3\nBogoMIPS        : 52.00\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x2\nCPU part        : 0xd0d\nCPU revision    : 0\n\nprocessor       : 4\nBogoMIPS        : 52.00\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd05\nCPU revision    : 0\n\nprocessor       : 5\nBogoMIPS        : 52.00\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd05\nCPU revision    : 0\n\nprocessor       : 6\nBogoMIPS        : 52.00\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd05\nCPU revision    : 0\n\nprocessor       : 7\nBogoMIPS        : 52.00\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd05\nCPU revision    : 0\n\nHardware        : HiSilicon Kirin 9000\n",
+      "vendor": "HiSilicon",
+      "gpu_key": "mali_g78_mp24"
+    },
+    {
+      "key": "kirin9000e",
+      "name": "HiSilicon Kirin 9000E",
+      "vendor": "HiSilicon",
+      "gpu_key": "mali_g78_mp22",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://consumer.huawei.com/"
     },
     {
       "key": "9000s",
       "name": "HiSilicon Kirin 9000S",
-      "cpuinfo": "Processor       : AArch64 Processor rev 0 (aarch64)\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd0c\nCPU revision    : 0\n\nprocessor       : 0\nBogoMIPS        : 26.00\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd0c\nCPU revision    : 0\n\nprocessor       : 1\nBogoMIPS        : 26.00\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x2\nCPU part        : 0xd0a\nCPU revision    : 0\n\nprocessor       : 2\nBogoMIPS        : 26.00\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x2\nCPU part        : 0xd0a\nCPU revision    : 0\n\nprocessor       : 3\nBogoMIPS        : 26.00\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x2\nCPU part        : 0xd0a\nCPU revision    : 0\n\nprocessor       : 4\nBogoMIPS        : 26.00\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x3\nCPU part        : 0xd0b\nCPU revision    : 0\n\nprocessor       : 5\nBogoMIPS        : 26.00\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x3\nCPU part        : 0xd0b\nCPU revision    : 0\n\nprocessor       : 6\nBogoMIPS        : 26.00\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x3\nCPU part        : 0xd0b\nCPU revision    : 0\n\nprocessor       : 7\nBogoMIPS        : 26.00\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x3\nCPU part        : 0xd0b\nCPU revision    : 0\n\nHardware        : HiSilicon Kirin 9000S\n"
+      "cpuinfo": "Processor       : AArch64 Processor rev 0 (aarch64)\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd0c\nCPU revision    : 0\n\nprocessor       : 0\nBogoMIPS        : 26.00\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd0c\nCPU revision    : 0\n\nprocessor       : 1\nBogoMIPS        : 26.00\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x2\nCPU part        : 0xd0a\nCPU revision    : 0\n\nprocessor       : 2\nBogoMIPS        : 26.00\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x2\nCPU part        : 0xd0a\nCPU revision    : 0\n\nprocessor       : 3\nBogoMIPS        : 26.00\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x2\nCPU part        : 0xd0a\nCPU revision    : 0\n\nprocessor       : 4\nBogoMIPS        : 26.00\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x3\nCPU part        : 0xd0b\nCPU revision    : 0\n\nprocessor       : 5\nBogoMIPS        : 26.00\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x3\nCPU part        : 0xd0b\nCPU revision    : 0\n\nprocessor       : 6\nBogoMIPS        : 26.00\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x3\nCPU part        : 0xd0b\nCPU revision    : 0\n\nprocessor       : 7\nBogoMIPS        : 26.00\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x3\nCPU part        : 0xd0b\nCPU revision    : 0\n\nHardware        : HiSilicon Kirin 9000S\n",
+      "vendor": "HiSilicon",
+      "gpu_key": "maleoon910"
+    },
+    {
+      "key": "kirin9000sl",
+      "name": "HiSilicon Kirin 9000SL",
+      "vendor": "HiSilicon",
+      "gpu_key": "maleoon910",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://consumer.huawei.com/"
+    },
+    {
+      "key": "kirin9010",
+      "name": "HiSilicon Kirin 9010",
+      "vendor": "HiSilicon",
+      "gpu_key": "maleoon910",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://consumer.huawei.com/"
+    },
+    {
+      "key": "kirin9010s",
+      "name": "HiSilicon Kirin 9010S",
+      "vendor": "HiSilicon",
+      "gpu_key": "maleoon910",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://consumer.huawei.com/"
     },
     {
       "key": "9020",
       "name": "HiSilicon Kirin 9020",
-      "cpuinfo": "Processor       : AArch64 Processor rev 0 (aarch64)\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd0e\nCPU revision    : 0\n\nprocessor       : 0\nBogoMIPS        : 26.00\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd0e\nCPU revision    : 0\n\nprocessor       : 1\nBogoMIPS        : 26.00\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x2\nCPU part        : 0xd0f\nCPU revision    : 0\n\nprocessor       : 2\nBogoMIPS        : 26.00\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x2\nCPU part        : 0xd0f\nCPU revision    : 0\n\nprocessor       : 3\nBogoMIPS        : 26.00\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x2\nCPU part        : 0xd0f\nCPU revision    : 0\n\nprocessor       : 4\nBogoMIPS        : 26.00\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x3\nCPU part        : 0xd10\nCPU revision    : 0\n\nprocessor       : 5\nBogoMIPS        : 26.00\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x3\nCPU part        : 0xd10\nCPU revision    : 0\n\nprocessor       : 6\nBogoMIPS        : 26.00\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x3\nCPU part        : 0xd10\nCPU revision    : 0\n\nprocessor       : 7\nBogoMIPS        : 26.00\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x3\nCPU part        : 0xd10\nCPU revision    : 0\n\nHardware        : HiSilicon Kirin 9020\n"
+      "cpuinfo": "Processor       : AArch64 Processor rev 0 (aarch64)\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd0e\nCPU revision    : 0\n\nprocessor       : 0\nBogoMIPS        : 26.00\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd0e\nCPU revision    : 0\n\nprocessor       : 1\nBogoMIPS        : 26.00\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x2\nCPU part        : 0xd0f\nCPU revision    : 0\n\nprocessor       : 2\nBogoMIPS        : 26.00\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x2\nCPU part        : 0xd0f\nCPU revision    : 0\n\nprocessor       : 3\nBogoMIPS        : 26.00\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x2\nCPU part        : 0xd0f\nCPU revision    : 0\n\nprocessor       : 4\nBogoMIPS        : 26.00\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x3\nCPU part        : 0xd10\nCPU revision    : 0\n\nprocessor       : 5\nBogoMIPS        : 26.00\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x3\nCPU part        : 0xd10\nCPU revision    : 0\n\nprocessor       : 6\nBogoMIPS        : 26.00\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x3\nCPU part        : 0xd10\nCPU revision    : 0\n\nprocessor       : 7\nBogoMIPS        : 26.00\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x3\nCPU part        : 0xd10\nCPU revision    : 0\n\nHardware        : HiSilicon Kirin 9020\n",
+      "vendor": "HiSilicon",
+      "gpu_key": "maleoon920"
     },
     {
       "key": "9020a",
       "name": "HiSilicon Kirin 9020A",
-      "cpuinfo": "Processor       : AArch64 Processor rev 1 (aarch64)\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd05\nCPU revision    : 1\n\nprocessor       : 0\nBogoMIPS        : 52.00\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd05\nCPU revision    : 1\n\nprocessor       : 1\nBogoMIPS        : 52.00\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd46\nCPU revision    : 1\n\nprocessor       : 2\nBogoMIPS        : 52.00\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd46\nCPU revision    : 1\n\nprocessor       : 3\nBogoMIPS        : 52.00\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd46\nCPU revision    : 1\n\nprocessor       : 4\nBogoMIPS        : 52.00\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x2\nCPU part        : 0xd23\nCPU revision    : 1\n\nprocessor       : 5\nBogoMIPS        : 52.00\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x2\nCPU part        : 0xd23\nCPU revision    : 1\n\nprocessor       : 6\nBogoMIPS        : 52.00\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x2\nCPU part        : 0xd23\nCPU revision    : 1\n\nprocessor       : 7\nBogoMIPS        : 52.00\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x2\nCPU part        : 0xd23\nCPU revision    : 1\n\nHardware        : HiSilicon Kirin 9020A\n"
+      "cpuinfo": "Processor       : AArch64 Processor rev 1 (aarch64)\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd05\nCPU revision    : 1\n\nprocessor       : 0\nBogoMIPS        : 52.00\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd05\nCPU revision    : 1\n\nprocessor       : 1\nBogoMIPS        : 52.00\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd46\nCPU revision    : 1\n\nprocessor       : 2\nBogoMIPS        : 52.00\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd46\nCPU revision    : 1\n\nprocessor       : 3\nBogoMIPS        : 52.00\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd46\nCPU revision    : 1\n\nprocessor       : 4\nBogoMIPS        : 52.00\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x2\nCPU part        : 0xd23\nCPU revision    : 1\n\nprocessor       : 5\nBogoMIPS        : 52.00\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x2\nCPU part        : 0xd23\nCPU revision    : 1\n\nprocessor       : 6\nBogoMIPS        : 52.00\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x2\nCPU part        : 0xd23\nCPU revision    : 1\n\nprocessor       : 7\nBogoMIPS        : 52.00\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x2\nCPU part        : 0xd23\nCPU revision    : 1\n\nHardware        : HiSilicon Kirin 9020A\n",
+      "vendor": "HiSilicon",
+      "gpu_key": "maleoon920"
+    },
+    {
+      "key": "kirin9030",
+      "name": "HiSilicon Kirin 9030",
+      "vendor": "HiSilicon",
+      "gpu_key": "maleoon935",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://consumer.huawei.com/"
     },
     {
       "key": "9030pro",
       "name": "HiSilicon Kirin 9030 Pro",
-      "cpuinfo": "Processor       : AArch64 Processor rev 0 (aarch64)\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit ilrcpc flagm ssbs sb pacg dcpodp flagm2 frint svei8mm i8mm bti\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd06\nCPU revision    : 0\n\nprocessor       : 0\nBogoMIPS        : 38.40\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd06\nCPU revision    : 0\n\nprocessor       : 1\nBogoMIPS        : 38.40\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd47\nCPU revision    : 0\n\nprocessor       : 2\nBogoMIPS        : 38.40\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd47\nCPU revision    : 0\n\nprocessor       : 3\nBogoMIPS        : 38.40\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd47\nCPU revision    : 0\n\nprocessor       : 4\nBogoMIPS        : 38.40\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd47\nCPU revision    : 0\n\nprocessor       : 5\nBogoMIPS        : 38.40\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd46\nCPU revision    : 0\n\nprocessor       : 6\nBogoMIPS        : 38.40\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd46\nCPU revision    : 0\n\nprocessor       : 7\nBogoMIPS        : 38.40\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd46\nCPU revision    : 0\n\nprocessor       : 8\nBogoMIPS        : 38.40\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd46\nCPU revision    : 0\n\nHardware        : HiSilicon Kirin 9030 Pro\n"
-    },
-    {
-      "key": "xuanjie_o1",
-      "name": "Xiaomi Xring O1",
-      "cpuinfo": "Processor       : AArch64 Processor rev 0 (aarch64)\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid sve sve2\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd4d\nCPU revision    : 0\n\nprocessor       : 0\nBogoMIPS        : 78.00\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd4d\nCPU revision    : 0\n\nprocessor       : 1\nBogoMIPS        : 78.00\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd4d\nCPU revision    : 0\n\nprocessor       : 2\nBogoMIPS        : 78.00\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd4e\nCPU revision    : 0\n\nprocessor       : 3\nBogoMIPS        : 78.00\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd4e\nCPU revision    : 0\n\nprocessor       : 4\nBogoMIPS        : 78.00\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd4e\nCPU revision    : 0\n\nprocessor       : 5\nBogoMIPS        : 78.00\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd4e\nCPU revision    : 0\n\nprocessor       : 6\nBogoMIPS        : 78.00\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd4f\nCPU revision    : 0\n\nprocessor       : 7\nBogoMIPS        : 78.00\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd4f\nCPU revision    : 0\n\nprocessor       : 8\nBogoMIPS        : 78.00\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd46\nCPU revision    : 0\n\nprocessor       : 9\nBogoMIPS        : 78.00\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd46\nCPU revision    : 0\n\nHardware        : Xiaomi Xring O1\n"
-    },
-    {
-      "key": "xuanjie_o3",
-      "name": "Xiaomi Xring O3",
-      "cpuinfo": "Processor       : AArch64 Processor rev 0 (aarch64)\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve sve2 flagm ssbs sb bti\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd4d\nCPU revision    : 0\n\nprocessor       : 0\nBogoMIPS        : 52.00\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd4d\nCPU revision    : 0\n\nprocessor       : 1\nBogoMIPS        : 52.00\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd4e\nCPU revision    : 0\n\nprocessor       : 2\nBogoMIPS        : 52.00\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd4e\nCPU revision    : 0\n\nprocessor       : 3\nBogoMIPS        : 52.00\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd4e\nCPU revision    : 0\n\nprocessor       : 4\nBogoMIPS        : 52.00\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd46\nCPU revision    : 0\n\nprocessor       : 5\nBogoMIPS        : 52.00\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd46\nCPU revision    : 0\n\nprocessor       : 6\nBogoMIPS        : 52.00\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd46\nCPU revision    : 0\n\nprocessor       : 7\nBogoMIPS        : 52.00\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd46\nCPU revision    : 0\n\nHardware        : Xiaomi Xring O3\n"
+      "cpuinfo": "Processor       : AArch64 Processor rev 0 (aarch64)\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit ilrcpc flagm ssbs sb pacg dcpodp flagm2 frint svei8mm i8mm bti\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd06\nCPU revision    : 0\n\nprocessor       : 0\nBogoMIPS        : 38.40\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd06\nCPU revision    : 0\n\nprocessor       : 1\nBogoMIPS        : 38.40\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd47\nCPU revision    : 0\n\nprocessor       : 2\nBogoMIPS        : 38.40\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd47\nCPU revision    : 0\n\nprocessor       : 3\nBogoMIPS        : 38.40\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd47\nCPU revision    : 0\n\nprocessor       : 4\nBogoMIPS        : 38.40\nCPU implementer : 0x48\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd47\nCPU revision    : 0\n\nprocessor       : 5\nBogoMIPS        : 38.40\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd46\nCPU revision    : 0\n\nprocessor       : 6\nBogoMIPS        : 38.40\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd46\nCPU revision    : 0\n\nprocessor       : 7\nBogoMIPS        : 38.40\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd46\nCPU revision    : 0\n\nprocessor       : 8\nBogoMIPS        : 38.40\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd46\nCPU revision    : 0\n\nHardware        : HiSilicon Kirin 9030 Pro\n",
+      "vendor": "HiSilicon",
+      "gpu_key": "maleoon935"
     },
     {
       "key": "9030s",
       "name": "HiSilicon Kirin 9030S",
-      "cpuinfo": "Processor\t: AArch64 Processor rev 0 (aarch64)\nprocessor\t: 0\nBogoMIPS\t: 2000.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm ssbs sb paca pacg dcpodp flagm2 frint svei8mm svebf16 i8mm bf16 dgh bti\nCPU implementer\t: 0x48\nCPU architecture: 8\nCPU variant\t: 0x2\nCPU part\t: 0xd24\nCPU revision\t: 0\nCPU physical\t: 0\n\nprocessor\t: 1\nBogoMIPS\t: 2000.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm ssbs sb paca pacg dcpodp flagm2 frint svei8mm svebf16 i8mm bf16 dgh bti\nCPU implementer\t: 0x48\nCPU architecture: 8\nCPU variant\t: 0x2\nCPU part\t: 0xd24\nCPU revision\t: 0\nCPU physical\t: 1\n\nprocessor\t: 2\nBogoMIPS\t: 2000.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm ssbs sb paca pacg dcpodp flagm2 frint svei8mm svebf16 i8mm bf16 dgh bti\nCPU implementer\t: 0x48\nCPU architecture: 8\nCPU variant\t: 0x2\nCPU part\t: 0xd24\nCPU revision\t: 0\nCPU physical\t: 2\n\nprocessor\t: 3\nBogoMIPS\t: 2000.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm ssbs sb paca pacg dcpodp flagm2 frint svei8mm svebf16 i8mm bf16 dgh bti\nCPU implementer\t: 0x48\nCPU architecture: 8\nCPU variant\t: 0x2\nCPU part\t: 0xd24\nCPU revision\t: 0\nCPU physical\t: 3\n\nprocessor\t: 4\nBogoMIPS\t: 2000.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm ssbs sb paca pacg dcpodp flagm2 frint svei8mm svebf16 i8mm bf16 dgh bti\nCPU implementer\t: 0x48\nCPU architecture: 8\nCPU variant\t: 0x2\nCPU part\t: 0xd47\nCPU revision\t: 0\nCPU physical\t: 4\n\nprocessor\t: 5\nBogoMIPS\t: 2000.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm ssbs sb paca pacg dcpodp flagm2 frint svei8mm svebf16 i8mm bf16 dgh bti\nCPU implementer\t: 0x48\nCPU architecture: 8\nCPU variant\t: 0x2\nCPU part\t: 0xd47\nCPU revision\t: 0\nCPU physical\t: 5\n\nprocessor\t: 6\nBogoMIPS\t: 2000.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm ssbs sb paca pacg dcpodp flagm2 frint svei8mm svebf16 i8mm bf16 dgh bti\nCPU implementer\t: 0x48\nCPU architecture: 8\nCPU variant\t: 0x2\nCPU part\t: 0xd47\nCPU revision\t: 0\nCPU physical\t: 6\n\nprocessor\t: 7\nBogoMIPS\t: 2000.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm ssbs sb paca pacg dcpodp flagm2 frint svei8mm svebf16 i8mm bf16 dgh bti\nCPU implementer\t: 0x48\nCPU architecture: 8\nCPU variant\t: 0x2\nCPU part\t: 0xd06\nCPU revision\t: 0\nCPU physical\t: 7\n\nHardware\t: HUAWEI Kirin9030S\n"
+      "cpuinfo": "Processor\t: AArch64 Processor rev 0 (aarch64)\nprocessor\t: 0\nBogoMIPS\t: 2000.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm ssbs sb paca pacg dcpodp flagm2 frint svei8mm svebf16 i8mm bf16 dgh bti\nCPU implementer\t: 0x48\nCPU architecture: 8\nCPU variant\t: 0x2\nCPU part\t: 0xd24\nCPU revision\t: 0\nCPU physical\t: 0\n\nprocessor\t: 1\nBogoMIPS\t: 2000.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm ssbs sb paca pacg dcpodp flagm2 frint svei8mm svebf16 i8mm bf16 dgh bti\nCPU implementer\t: 0x48\nCPU architecture: 8\nCPU variant\t: 0x2\nCPU part\t: 0xd24\nCPU revision\t: 0\nCPU physical\t: 1\n\nprocessor\t: 2\nBogoMIPS\t: 2000.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm ssbs sb paca pacg dcpodp flagm2 frint svei8mm svebf16 i8mm bf16 dgh bti\nCPU implementer\t: 0x48\nCPU architecture: 8\nCPU variant\t: 0x2\nCPU part\t: 0xd24\nCPU revision\t: 0\nCPU physical\t: 2\n\nprocessor\t: 3\nBogoMIPS\t: 2000.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm ssbs sb paca pacg dcpodp flagm2 frint svei8mm svebf16 i8mm bf16 dgh bti\nCPU implementer\t: 0x48\nCPU architecture: 8\nCPU variant\t: 0x2\nCPU part\t: 0xd24\nCPU revision\t: 0\nCPU physical\t: 3\n\nprocessor\t: 4\nBogoMIPS\t: 2000.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm ssbs sb paca pacg dcpodp flagm2 frint svei8mm svebf16 i8mm bf16 dgh bti\nCPU implementer\t: 0x48\nCPU architecture: 8\nCPU variant\t: 0x2\nCPU part\t: 0xd47\nCPU revision\t: 0\nCPU physical\t: 4\n\nprocessor\t: 5\nBogoMIPS\t: 2000.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm ssbs sb paca pacg dcpodp flagm2 frint svei8mm svebf16 i8mm bf16 dgh bti\nCPU implementer\t: 0x48\nCPU architecture: 8\nCPU variant\t: 0x2\nCPU part\t: 0xd47\nCPU revision\t: 0\nCPU physical\t: 5\n\nprocessor\t: 6\nBogoMIPS\t: 2000.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm ssbs sb paca pacg dcpodp flagm2 frint svei8mm svebf16 i8mm bf16 dgh bti\nCPU implementer\t: 0x48\nCPU architecture: 8\nCPU variant\t: 0x2\nCPU part\t: 0xd47\nCPU revision\t: 0\nCPU physical\t: 6\n\nprocessor\t: 7\nBogoMIPS\t: 2000.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm ssbs sb paca pacg dcpodp flagm2 frint svei8mm svebf16 i8mm bf16 dgh bti\nCPU implementer\t: 0x48\nCPU architecture: 8\nCPU variant\t: 0x2\nCPU part\t: 0xd06\nCPU revision\t: 0\nCPU physical\t: 7\n\nHardware\t: HUAWEI Kirin9030S\n",
+      "vendor": "HiSilicon"
     },
     {
-      "key": "dimensity8350",
-      "name": "MediaTek Dimensity 8350",
-      "cpuinfo": "processor\t: 0\nBogoMIPS\t: 26.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 svesm4 flagm2 frint svei8mm svebf16 i8mm bf16 bti\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd46\nCPU revision\t: 1\n\nprocessor\t: 1\nBogoMIPS\t: 26.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 svesm4 flagm2 frint svei8mm svebf16 i8mm bf16 bti\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd46\nCPU revision\t: 1\n\nprocessor\t: 2\nBogoMIPS\t: 26.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 svesm4 flagm2 frint svei8mm svebf16 i8mm bf16 bti\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd46\nCPU revision\t: 1\n\nprocessor\t: 3\nBogoMIPS\t: 26.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 svesm4 flagm2 frint svei8mm svebf16 i8mm bf16 bti\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd46\nCPU revision\t: 1\n\nprocessor\t: 4\nBogoMIPS\t: 26.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 svesm4 flagm2 frint svei8mm svebf16 i8mm bf16 bti\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd4d\nCPU revision\t: 0\n\nprocessor\t: 5\nBogoMIPS\t: 26.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 svesm4 flagm2 frint svei8mm svebf16 i8mm bf16 bti\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd4d\nCPU revision\t: 0\n\nprocessor\t: 6\nBogoMIPS\t: 26.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 svesm4 flagm2 frint svei8mm svebf16 i8mm bf16 bti\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd4d\nCPU revision\t: 0\n\nprocessor\t: 7\nBogoMIPS\t: 26.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 svesm4 flagm2 frint svei8mm svebf16 i8mm bf16 bti\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd4d\nCPU revision\t: 0\n\nHardware        : MediaTek Dimensity 8350"
+      "key": "tensor_g1",
+      "name": "Google Tensor G1",
+      "vendor": "Google",
+      "gpu_key": "mali_g78_mp20",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://blog.google/products-and-platforms/devices/pixel/"
     },
     {
-      "key": "dimensity9400plus",
-      "name": "MediaTek Dimensity 9400+",
-      "cpuinfo": "processor\t: 0\nBogoMIPS\t: 26.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 svesm4 flagm2 frint svei8mm svebf16 i8mm bf16 dgh bti ecv afp wfxt\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd81\nCPU revision\t: 1\n\nprocessor\t: 1\nBogoMIPS\t: 26.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 svesm4 flagm2 frint svei8mm svebf16 i8mm bf16 dgh bti ecv afp wfxt\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd81\nCPU revision\t: 1\n\nprocessor\t: 2\nBogoMIPS\t: 26.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 svesm4 flagm2 frint svei8mm svebf16 i8mm bf16 dgh bti ecv afp wfxt\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd81\nCPU revision\t: 1\n\nprocessor\t: 3\nBogoMIPS\t: 26.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 svesm4 flagm2 frint svei8mm svebf16 i8mm bf16 dgh bti ecv afp wfxt\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd81\nCPU revision\t: 1\n\nprocessor\t: 4\nBogoMIPS\t: 26.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 svesm4 flagm2 frint svei8mm svebf16 i8mm bf16 dgh bti ecv afp wfxt\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd82\nCPU revision\t: 1\n\nprocessor\t: 5\nBogoMIPS\t: 26.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 svesm4 flagm2 frint svei8mm svebf16 i8mm bf16 dgh bti ecv afp wfxt\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd82\nCPU revision\t: 1\n\nprocessor\t: 6\nBogoMIPS\t: 26.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 svesm4 flagm2 frint svei8mm svebf16 i8mm bf16 dgh bti ecv afp wfxt\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd82\nCPU revision\t: 1\n\nprocessor\t: 7\nBogoMIPS\t: 26.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 svesm4 flagm2 frint svei8mm svebf16 i8mm bf16 dgh bti ecv afp wfxt\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd85\nCPU revision\t: 1\n\n"
+      "key": "tensor_g2",
+      "name": "Google Tensor G2",
+      "vendor": "Google",
+      "gpu_key": "mali_g710_mp7",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://blog.google/products-and-platforms/devices/pixel/"
+    },
+    {
+      "key": "tensor_g3",
+      "name": "Google Tensor G3",
+      "vendor": "Google",
+      "gpu_key": "mali_g715_mc7",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://blog.google/products-and-platforms/devices/pixel/"
+    },
+    {
+      "key": "tensor_g4",
+      "name": "Google Tensor G4",
+      "vendor": "Google",
+      "gpu_key": "mali_g715_mc7",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://blog.google/products-and-platforms/devices/pixel/"
+    },
+    {
+      "key": "tensor_g5",
+      "name": "Google Tensor G5",
+      "vendor": "Google",
+      "gpu_key": "powervr_dxt_48_1536",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://blog.google/products-and-platforms/devices/pixel/"
+    },
+    {
+      "key": "tensor_g6",
+      "name": "Google Tensor G6",
+      "vendor": "Google",
+      "gpu_key": "powervr_cxtp_48_1536",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://blog.google/products-and-platforms/devices/pixel/"
+    },
+    {
+      "key": "xuanjie_o1",
+      "name": "Xiaomi Xring O1",
+      "cpuinfo": "Processor       : AArch64 Processor rev 0 (aarch64)\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid sve sve2\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd4d\nCPU revision    : 0\n\nprocessor       : 0\nBogoMIPS        : 78.00\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd4d\nCPU revision    : 0\n\nprocessor       : 1\nBogoMIPS        : 78.00\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd4d\nCPU revision    : 0\n\nprocessor       : 2\nBogoMIPS        : 78.00\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd4e\nCPU revision    : 0\n\nprocessor       : 3\nBogoMIPS        : 78.00\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd4e\nCPU revision    : 0\n\nprocessor       : 4\nBogoMIPS        : 78.00\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd4e\nCPU revision    : 0\n\nprocessor       : 5\nBogoMIPS        : 78.00\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd4e\nCPU revision    : 0\n\nprocessor       : 6\nBogoMIPS        : 78.00\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd4f\nCPU revision    : 0\n\nprocessor       : 7\nBogoMIPS        : 78.00\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd4f\nCPU revision    : 0\n\nprocessor       : 8\nBogoMIPS        : 78.00\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd46\nCPU revision    : 0\n\nprocessor       : 9\nBogoMIPS        : 78.00\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd46\nCPU revision    : 0\n\nHardware        : Xiaomi Xring O1\n",
+      "vendor": "Xiaomi",
+      "gpu_key": "immortalis_g925_mc16"
+    },
+    {
+      "key": "xuanjie_o3",
+      "name": "Xiaomi Xring O3",
+      "cpuinfo": "Processor       : AArch64 Processor rev 0 (aarch64)\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve sve2 flagm ssbs sb bti\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd4d\nCPU revision    : 0\n\nprocessor       : 0\nBogoMIPS        : 52.00\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd4d\nCPU revision    : 0\n\nprocessor       : 1\nBogoMIPS        : 52.00\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd4e\nCPU revision    : 0\n\nprocessor       : 2\nBogoMIPS        : 52.00\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd4e\nCPU revision    : 0\n\nprocessor       : 3\nBogoMIPS        : 52.00\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd4e\nCPU revision    : 0\n\nprocessor       : 4\nBogoMIPS        : 52.00\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd46\nCPU revision    : 0\n\nprocessor       : 5\nBogoMIPS        : 52.00\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd46\nCPU revision    : 0\n\nprocessor       : 6\nBogoMIPS        : 52.00\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd46\nCPU revision    : 0\n\nprocessor       : 7\nBogoMIPS        : 52.00\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd46\nCPU revision    : 0\n\nHardware        : Xiaomi Xring O3\n",
+      "vendor": "Xiaomi",
+      "gpu_key": "mali_g2_ultra_nx_mc16"
+    },
+    {
+      "key": "unisocsc7731",
+      "name": "UNISOC SC7731",
+      "vendor": "UNISOC",
+      "gpu_key": "mali_400_mp2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.unisoc.com/en/product/SmartPhone"
+    },
+    {
+      "key": "unisocsc7731e",
+      "name": "UNISOC SC7731E",
+      "vendor": "UNISOC",
+      "gpu_key": "mali_t820_mp1",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.unisoc.com/en/product/SmartPhone"
+    },
+    {
+      "key": "unisocsc9830",
+      "name": "UNISOC SC9830",
+      "vendor": "UNISOC",
+      "gpu_key": "mali_400_mp2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.unisoc.com/en/product/SmartPhone"
+    },
+    {
+      "key": "unisocsc9832",
+      "name": "UNISOC SC9832",
+      "vendor": "UNISOC",
+      "gpu_key": "mali_400_mp2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.unisoc.com/en/product/SmartPhone"
+    },
+    {
+      "key": "unisocsc9832e",
+      "name": "UNISOC SC9832E",
+      "vendor": "UNISOC",
+      "gpu_key": "mali_t820_mp1",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.unisoc.com/en/product/SmartPhone"
+    },
+    {
+      "key": "unisocsc9850",
+      "name": "UNISOC SC9850",
+      "vendor": "UNISOC",
+      "gpu_key": "mali_t820_mp1",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.unisoc.com/en/product/SmartPhone"
+    },
+    {
+      "key": "unisocsc9853i",
+      "name": "UNISOC SC9853I",
+      "vendor": "UNISOC",
+      "gpu_key": "mali_t820_mp2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.unisoc.com/en/product/SmartPhone"
+    },
+    {
+      "key": "unisocsc9863a",
+      "name": "UNISOC SC9863A",
+      "vendor": "UNISOC",
+      "gpu_key": "powervr_ge8322",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.unisoc.com/en/product/SmartPhone"
+    },
+    {
+      "key": "unisocsc9863a1",
+      "name": "UNISOC SC9863A1",
+      "vendor": "UNISOC",
+      "gpu_key": "powervr_ge8322",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.unisoc.com/en/product/SmartPhone"
+    },
+    {
+      "key": "unisoct310",
+      "name": "UNISOC T310",
+      "vendor": "UNISOC",
+      "gpu_key": "powervr_ge8300",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.unisoc.com/en/product/SmartPhone"
+    },
+    {
+      "key": "unisoct606",
+      "name": "UNISOC T606",
+      "vendor": "UNISOC",
+      "gpu_key": "mali_g57_mp1",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.unisoc.com/en/product/SmartPhone"
+    },
+    {
+      "key": "unisoct610",
+      "name": "UNISOC T610",
+      "vendor": "UNISOC",
+      "gpu_key": "mali_g52_mp2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.unisoc.com/en/product/SmartPhone"
+    },
+    {
+      "key": "unisoct612",
+      "name": "UNISOC T612",
+      "vendor": "UNISOC",
+      "gpu_key": "mali_g57_mp1",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.unisoc.com/en/product/SmartPhone"
+    },
+    {
+      "key": "unisoct615",
+      "name": "UNISOC T615",
+      "vendor": "UNISOC",
+      "gpu_key": "mali_g57_mp1",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.unisoc.com/en/product/SmartPhone"
+    },
+    {
+      "key": "unisoct616",
+      "name": "UNISOC T616",
+      "vendor": "UNISOC",
+      "gpu_key": "mali_g57_mp1",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.unisoc.com/en/product/SmartPhone"
+    },
+    {
+      "key": "unisoct618",
+      "name": "UNISOC T618",
+      "vendor": "UNISOC",
+      "gpu_key": "mali_g52_mp2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.unisoc.com/en/product/SmartPhone"
+    },
+    {
+      "key": "unisoct620",
+      "name": "UNISOC T620",
+      "vendor": "UNISOC",
+      "gpu_key": "mali_g57_mp1",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.unisoc.com/en/product/SmartPhone"
+    },
+    {
+      "key": "unisoct710",
+      "name": "UNISOC T710",
+      "vendor": "UNISOC",
+      "gpu_key": "powervr_gm9446",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.unisoc.com/en/product/SmartPhone"
+    },
+    {
+      "key": "unisoct7200",
+      "name": "UNISOC T7200",
+      "vendor": "UNISOC",
+      "gpu_key": "mali_g57_mc2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.unisoc.com/en/product/SmartPhone"
+    },
+    {
+      "key": "unisoct7250",
+      "name": "UNISOC T7250",
+      "vendor": "UNISOC",
+      "gpu_key": "mali_g57_mc2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.unisoc.com/en/product/SmartPhone"
+    },
+    {
+      "key": "unisoct750",
+      "name": "UNISOC T750",
+      "vendor": "UNISOC",
+      "gpu_key": "mali_g57_mp4",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.unisoc.com/en/product/SmartPhone"
+    },
+    {
+      "key": "unisoct760",
+      "name": "UNISOC T760",
+      "vendor": "UNISOC",
+      "gpu_key": "mali_g57_mp4",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.unisoc.com/en/product/SmartPhone"
+    },
+    {
+      "key": "unisoct770",
+      "name": "UNISOC T770",
+      "vendor": "UNISOC",
+      "gpu_key": "mali_g57_mc4",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.unisoc.com/en/product/SmartPhone"
+    },
+    {
+      "key": "unisoct800",
+      "name": "UNISOC T800",
+      "vendor": "UNISOC",
+      "gpu_key": "mali_g57_mp4",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.unisoc.com/en/product/SmartPhone"
+    },
+    {
+      "key": "unisoct8100",
+      "name": "UNISOC T8100",
+      "vendor": "UNISOC",
+      "gpu_key": "mali_g57_mc4",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.unisoc.com/en/product/SmartPhone"
+    },
+    {
+      "key": "unisoct820",
+      "name": "UNISOC T820",
+      "vendor": "UNISOC",
+      "gpu_key": "mali_g57_mc4",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.unisoc.com/en/product/SmartPhone"
+    },
+    {
+      "key": "unisoct8200",
+      "name": "UNISOC T8200",
+      "vendor": "UNISOC",
+      "gpu_key": "mali_g57_mc2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.unisoc.com/en/product/SmartPhone"
+    },
+    {
+      "key": "unisoct8300",
+      "name": "UNISOC T8300",
+      "vendor": "UNISOC",
+      "gpu_key": "mali_g57_mc2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.unisoc.com/en/product/SmartPhone"
+    },
+    {
+      "key": "unisoct9100",
+      "name": "UNISOC T9100",
+      "vendor": "UNISOC",
+      "gpu_key": "mali_g57_mc4",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.unisoc.com/en/product/SmartPhone"
+    },
+    {
+      "key": "unisoct9300",
+      "name": "UNISOC T9300",
+      "vendor": "UNISOC",
+      "gpu_key": "mali_g57_mc2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.unisoc.com/en/product/SmartPhone"
+    },
+    {
+      "key": "rockchip_rk2918",
+      "name": "Rockchip RK2918",
+      "vendor": "Rockchip",
+      "gpu_key": null,
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.rock-chips.com/"
+    },
+    {
+      "key": "rockchip_rk3066",
+      "name": "Rockchip RK3066",
+      "vendor": "Rockchip",
+      "gpu_key": "mali_400_mp4",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.rock-chips.com/"
+    },
+    {
+      "key": "rockchip_rk3188",
+      "name": "Rockchip RK3188",
+      "vendor": "Rockchip",
+      "gpu_key": "mali_400_mp4",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.rock-chips.com/"
+    },
+    {
+      "key": "rockchip_rk3228",
+      "name": "Rockchip RK3228",
+      "vendor": "Rockchip",
+      "gpu_key": "mali_400_mp2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.rock-chips.com/"
+    },
+    {
+      "key": "rockchip_rk3288",
+      "name": "Rockchip RK3288",
+      "vendor": "Rockchip",
+      "gpu_key": "mali_t760_mp4",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.rock-chips.com/"
+    },
+    {
+      "key": "rockchip_rk3326",
+      "name": "Rockchip RK3326",
+      "vendor": "Rockchip",
+      "gpu_key": "mali_g31_mp2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.rock-chips.com/"
+    },
+    {
+      "key": "rockchip_rk3328",
+      "name": "Rockchip RK3328",
+      "vendor": "Rockchip",
+      "gpu_key": "mali_450_mp4",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.rock-chips.com/"
+    },
+    {
+      "key": "rockchip_rk3368",
+      "name": "Rockchip RK3368",
+      "vendor": "Rockchip",
+      "gpu_key": "powervr_g6110",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.rock-chips.com/"
+    },
+    {
+      "key": "rockchip_rk3399",
+      "name": "Rockchip RK3399",
+      "vendor": "Rockchip",
+      "gpu_key": "mali_t860_mp4",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.rock-chips.com/"
+    },
+    {
+      "key": "rockchip_rk3399pro",
+      "name": "Rockchip RK3399Pro",
+      "vendor": "Rockchip",
+      "gpu_key": "mali_t860_mp4",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.rock-chips.com/"
+    },
+    {
+      "key": "rockchip_rk3528",
+      "name": "Rockchip RK3528",
+      "vendor": "Rockchip",
+      "gpu_key": "mali_450_mp2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.rock-chips.com/"
+    },
+    {
+      "key": "rockchip_rk3566",
+      "name": "Rockchip RK3566",
+      "vendor": "Rockchip",
+      "gpu_key": "mali_g52_mp2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.rock-chips.com/"
+    },
+    {
+      "key": "rockchip_rk3568",
+      "name": "Rockchip RK3568",
+      "vendor": "Rockchip",
+      "gpu_key": "mali_g52_mp2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.rock-chips.com/"
+    },
+    {
+      "key": "rockchip_rk3576",
+      "name": "Rockchip RK3576",
+      "vendor": "Rockchip",
+      "gpu_key": "mali_g52_mc3",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.rock-chips.com/"
+    },
+    {
+      "key": "rockchip_rk3588",
+      "name": "Rockchip RK3588",
+      "vendor": "Rockchip",
+      "gpu_key": "mali_g610_mc4",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.rock-chips.com/"
+    },
+    {
+      "key": "rockchip_rk3588s",
+      "name": "Rockchip RK3588S",
+      "vendor": "Rockchip",
+      "gpu_key": "mali_g610_mc4",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.rock-chips.com/"
+    },
+    {
+      "key": "rockchip_rk3562",
+      "name": "Rockchip RK3562",
+      "vendor": "Rockchip",
+      "gpu_key": "mali_g52_mc2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.rock-chips.com/"
+    },
+    {
+      "key": "allwinner_a10",
+      "name": "Allwinner A10",
+      "vendor": "Allwinner",
+      "gpu_key": "mali_400_mp1",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.allwinnertech.com/"
+    },
+    {
+      "key": "allwinner_a13",
+      "name": "Allwinner A13",
+      "vendor": "Allwinner",
+      "gpu_key": "mali_400_mp1",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.allwinnertech.com/"
+    },
+    {
+      "key": "allwinner_a20",
+      "name": "Allwinner A20",
+      "vendor": "Allwinner",
+      "gpu_key": "mali_400_mp2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.allwinnertech.com/"
+    },
+    {
+      "key": "allwinner_a23",
+      "name": "Allwinner A23",
+      "vendor": "Allwinner",
+      "gpu_key": "mali_400_mp2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.allwinnertech.com/"
+    },
+    {
+      "key": "allwinner_a31",
+      "name": "Allwinner A31",
+      "vendor": "Allwinner",
+      "gpu_key": "powervr_sgx544mp2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.allwinnertech.com/"
+    },
+    {
+      "key": "allwinner_a33",
+      "name": "Allwinner A33",
+      "vendor": "Allwinner",
+      "gpu_key": "mali_400_mp2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.allwinnertech.com/"
+    },
+    {
+      "key": "allwinner_a64",
+      "name": "Allwinner A64",
+      "vendor": "Allwinner",
+      "gpu_key": "mali_400_mp2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.allwinnertech.com/"
+    },
+    {
+      "key": "allwinner_a83t",
+      "name": "Allwinner A83T",
+      "vendor": "Allwinner",
+      "gpu_key": "powervr_sgx544mp2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.allwinnertech.com/"
+    },
+    {
+      "key": "allwinner_a133",
+      "name": "Allwinner A133",
+      "vendor": "Allwinner",
+      "gpu_key": "powervr_ge8300",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.allwinnertech.com/"
+    },
+    {
+      "key": "allwinner_a523",
+      "name": "Allwinner A523",
+      "vendor": "Allwinner",
+      "gpu_key": "mali_g57_mc1",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.allwinnertech.com/"
+    },
+    {
+      "key": "allwinner_h3",
+      "name": "Allwinner H3",
+      "vendor": "Allwinner",
+      "gpu_key": "mali_400_mp2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.allwinnertech.com/"
+    },
+    {
+      "key": "allwinner_h5",
+      "name": "Allwinner H5",
+      "vendor": "Allwinner",
+      "gpu_key": "mali_450_mp4",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.allwinnertech.com/"
+    },
+    {
+      "key": "allwinner_h6",
+      "name": "Allwinner H6",
+      "vendor": "Allwinner",
+      "gpu_key": "mali_t720_mp2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.allwinnertech.com/"
+    },
+    {
+      "key": "allwinner_h616",
+      "name": "Allwinner H616",
+      "vendor": "Allwinner",
+      "gpu_key": "mali_g31_mp2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.allwinnertech.com/"
+    },
+    {
+      "key": "allwinner_h618",
+      "name": "Allwinner H618",
+      "vendor": "Allwinner",
+      "gpu_key": "mali_g31_mp2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.allwinnertech.com/"
+    },
+    {
+      "key": "allwinner_t507",
+      "name": "Allwinner T507",
+      "vendor": "Allwinner",
+      "gpu_key": "mali_g31_mp2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.allwinnertech.com/"
+    },
+    {
+      "key": "allwinner_t527",
+      "name": "Allwinner T527",
+      "vendor": "Allwinner",
+      "gpu_key": "mali_g57_mc1",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.allwinnertech.com/"
+    },
+    {
+      "key": "amlogic_s805",
+      "name": "Amlogic S805",
+      "vendor": "Amlogic",
+      "gpu_key": "mali_450_mp2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.amlogic.com/"
+    },
+    {
+      "key": "amlogic_s905",
+      "name": "Amlogic S905",
+      "vendor": "Amlogic",
+      "gpu_key": "mali_450_mp3",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.amlogic.com/"
+    },
+    {
+      "key": "amlogic_s905x",
+      "name": "Amlogic S905X",
+      "vendor": "Amlogic",
+      "gpu_key": "mali_450_mp5",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.amlogic.com/"
+    },
+    {
+      "key": "amlogic_s905w",
+      "name": "Amlogic S905W",
+      "vendor": "Amlogic",
+      "gpu_key": "mali_450_mp5",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.amlogic.com/"
+    },
+    {
+      "key": "amlogic_s905x2",
+      "name": "Amlogic S905X2",
+      "vendor": "Amlogic",
+      "gpu_key": "mali_g31_mp2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.amlogic.com/"
+    },
+    {
+      "key": "amlogic_s905x3",
+      "name": "Amlogic S905X3",
+      "vendor": "Amlogic",
+      "gpu_key": "mali_g31_mp2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.amlogic.com/"
+    },
+    {
+      "key": "amlogic_s905x4",
+      "name": "Amlogic S905X4",
+      "vendor": "Amlogic",
+      "gpu_key": "mali_g31_mp2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.amlogic.com/"
+    },
+    {
+      "key": "amlogic_s905x5",
+      "name": "Amlogic S905X5",
+      "vendor": "Amlogic",
+      "gpu_key": null,
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.amlogic.com/"
+    },
+    {
+      "key": "amlogic_s905y4",
+      "name": "Amlogic S905Y4",
+      "vendor": "Amlogic",
+      "gpu_key": "mali_g31_mp2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.amlogic.com/"
+    },
+    {
+      "key": "amlogic_s912",
+      "name": "Amlogic S912",
+      "vendor": "Amlogic",
+      "gpu_key": "mali_t820_mp3",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.amlogic.com/"
+    },
+    {
+      "key": "amlogic_s922x",
+      "name": "Amlogic S922X",
+      "vendor": "Amlogic",
+      "gpu_key": "mali_g52_mp6",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.amlogic.com/"
+    },
+    {
+      "key": "amlogic_s928x",
+      "name": "Amlogic S928X",
+      "vendor": "Amlogic",
+      "gpu_key": "mali_g57_mc2",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.amlogic.com/"
+    },
+    {
+      "key": "amlogic_a311d",
+      "name": "Amlogic A311D",
+      "vendor": "Amlogic",
+      "gpu_key": "mali_g52_mp4",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.amlogic.com/"
+    },
+    {
+      "key": "amlogic_a311d2",
+      "name": "Amlogic A311D2",
+      "vendor": "Amlogic",
+      "gpu_key": "mali_g52_mp8",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://www.amlogic.com/"
+    },
+    {
+      "key": "nvidia_tegra2",
+      "name": "NVIDIA Tegra 2",
+      "vendor": "NVIDIA",
+      "gpu_key": "nvidia_tegra2_ulpf_geforce",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://developer.nvidia.com/embedded/"
+    },
+    {
+      "key": "nvidia_tegra3",
+      "name": "NVIDIA Tegra 3",
+      "vendor": "NVIDIA",
+      "gpu_key": "nvidia_tegra3_geforce",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://developer.nvidia.com/embedded/"
+    },
+    {
+      "key": "nvidia_tegra4",
+      "name": "NVIDIA Tegra 4",
+      "vendor": "NVIDIA",
+      "gpu_key": "nvidia_tegra4_geforce",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://developer.nvidia.com/embedded/"
+    },
+    {
+      "key": "nvidia_tegrak1",
+      "name": "NVIDIA Tegra K1",
+      "vendor": "NVIDIA",
+      "gpu_key": "nvidia_tegra_k1_kepler",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://developer.nvidia.com/embedded/"
+    },
+    {
+      "key": "nvidia_tegrax1",
+      "name": "NVIDIA Tegra X1",
+      "vendor": "NVIDIA",
+      "gpu_key": "nvidia_tegra_x1_maxwell",
+      "cpuinfo": null,
+      "cpuinfo_status": "unavailable",
+      "profile_status": "metadata_only",
+      "source": "https://developer.nvidia.com/embedded/"
     }
   ],
-  "updated_at": "2026-10-24",
-  "notes": "Entries with cpuinfo=null are metadata-only; never mount or apply them as /proc/cpuinfo. A verified dump from a real device is required."
+  "updated_at": "2026-12-19",
+  "notes": "cpuinfo=null means catalog metadata only and must NOT be mounted as /proc/cpuinfo. Only original device dumps are preserved as spoofable CPU profiles; verify each dump against real target hardware."
 }
