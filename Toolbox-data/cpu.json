@@ -405,10 +405,11 @@
       "name": "Qualcomm Snapdragon 660",
       "vendor": "Qualcomm",
       "gpu_key": "adreno512",
-      "cpuinfo": null,
-      "cpuinfo_status": "unavailable",
-      "profile_status": "metadata_only",
-      "source": "https://www.qualcomm.com/smartphones/product-list"
+      "cpuinfo": "Processor       : AArch64 Processor rev 4 (aarch64)\nprocessor       : 0\nBogoMIPS        : 38.40\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32\nCPU implementer : 0x51\nCPU architecture: 8\nCPU variant     : 0xa\nCPU part        : 0x801\nCPU revision    : 4\n\nprocessor       : 1\nBogoMIPS        : 38.40\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32\nCPU implementer : 0x51\nCPU architecture: 8\nCPU variant     : 0xa\nCPU part        : 0x801\nCPU revision    : 4\n\nprocessor       : 2\nBogoMIPS        : 38.40\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32\nCPU implementer : 0x51\nCPU architecture: 8\nCPU variant     : 0xa\nCPU part        : 0x801\nCPU revision    : 4\n\nprocessor       : 3\nBogoMIPS        : 38.40\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32\nCPU implementer : 0x51\nCPU architecture: 8\nCPU variant     : 0xa\nCPU part        : 0x801\nCPU revision    : 4\n\nprocessor       : 4\nBogoMIPS        : 38.40\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32\nCPU implementer : 0x51\nCPU architecture: 8\nCPU variant     : 0xa\nCPU part        : 0x800\nCPU revision    : 2\n\nprocessor       : 5\nBogoMIPS        : 38.40\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32\nCPU implementer : 0x51\nCPU architecture: 8\nCPU variant     : 0xa\nCPU part        : 0x800\nCPU revision    : 2\n\nprocessor       : 6\nBogoMIPS        : 38.40\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32\nCPU implementer : 0x51\nCPU architecture: 8\nCPU variant     : 0xa\nCPU part        : 0x800\nCPU revision    : 2\n\nprocessor       : 7\nBogoMIPS        : 38.40\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32\nCPU implementer : 0x51\nCPU architecture: 8\nCPU variant     : 0xa\nCPU part        : 0x800\nCPU revision    : 2\n\nHardware        : Qualcomm Technologies, Inc SDM660\n",
+      "cpuinfo_status": "third_party_device_dump",
+      "profile_status": "device_dump_reference",
+      "source": "https://github.com/hrw/arm-socs-table/blob/main/cpuinfo-data/xiaomi-redmi-note-7",
+      "device_reference": "xiaomi-redmi-note-7"
     },
     {
       "key": "sd662",
@@ -966,10 +967,11 @@
       "name": "Qualcomm Snapdragon 888",
       "vendor": "Qualcomm",
       "gpu_key": "adreno660",
-      "cpuinfo": null,
-      "cpuinfo_status": "unavailable",
-      "profile_status": "metadata_only",
-      "source": "https://www.qualcomm.com/smartphones/product-list"
+      "cpuinfo": "processor    : 0\nBogoMIPS    : 38.40\nFeatures    : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer    : 0x41\nCPU architecture: 8\nCPU variant    : 0x2\nCPU part    : 0xd05\nCPU revision    : 0\n\nprocessor    : 1\nBogoMIPS    : 38.40\nFeatures    : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer    : 0x41\nCPU architecture: 8\nCPU variant    : 0x2\nCPU part    : 0xd05\nCPU revision    : 0\n\nprocessor    : 2\nBogoMIPS    : 38.40\nFeatures    : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer    : 0x41\nCPU architecture: 8\nCPU variant    : 0x2\nCPU part    : 0xd05\nCPU revision    : 0\n\nprocessor    : 3\nBogoMIPS    : 38.40\nFeatures    : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer    : 0x41\nCPU architecture: 8\nCPU variant    : 0x2\nCPU part    : 0xd05\nCPU revision    : 0\n\nprocessor    : 4\nBogoMIPS    : 38.40\nFeatures    : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer    : 0x41\nCPU architecture: 8\nCPU variant    : 0x1\nCPU part    : 0xd41\nCPU revision    : 0\n\nprocessor    : 5\nBogoMIPS    : 38.40\nFeatures    : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer    : 0x41\nCPU architecture: 8\nCPU variant    : 0x1\nCPU part    : 0xd41\nCPU revision    : 0\n\nprocessor    : 6\nBogoMIPS    : 38.40\nFeatures    : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer    : 0x41\nCPU architecture: 8\nCPU variant    : 0x1\nCPU part    : 0xd41\nCPU revision    : 0\n\nprocessor    : 7\nBogoMIPS    : 38.40\nFeatures    : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer    : 0x41\nCPU architecture: 8\nCPU variant    : 0x1\nCPU part    : 0xd44\nCPU revision    : 0\n\nHardware    : Qualcomm Technologies, Inc SM8350\n",
+      "cpuinfo_status": "third_party_device_dump",
+      "profile_status": "device_dump_reference",
+      "source": "https://github.com/hrw/arm-socs-table/blob/main/cpuinfo-data/oneplus-9pro",
+      "device_reference": "oneplus-9pro"
     },
     {
       "key": "sd8gen1",
@@ -2625,10 +2627,11 @@
       "name": "Samsung Exynos 8890",
       "vendor": "Samsung",
       "gpu_key": "mali_t880_mp12",
-      "cpuinfo": null,
-      "cpuinfo_status": "unavailable",
-      "profile_status": "metadata_only",
-      "source": "https://semiconductor.samsung.com/processor/mobile-processor/"
+      "cpuinfo": "processor\t: 0\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 4\n\nprocessor\t: 1\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 4\n\nprocessor\t: 2\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 4\n\nprocessor\t: 3\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 4\n\nprocessor\t: 4\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32\nCPU implementer\t: 0x53\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0x001\nCPU revision\t: 1\n\nprocessor\t: 5\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32\nCPU implementer\t: 0x53\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0x001\nCPU revision\t: 1\n\nprocessor\t: 6\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32\nCPU implementer\t: 0x53\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0x001\nCPU revision\t: 1\n\nprocessor\t: 7\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32\nCPU implementer\t: 0x53\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0x001\nCPU revision\t: 1\n",
+      "cpuinfo_status": "third_party_device_dump",
+      "profile_status": "device_dump_reference",
+      "source": "https://github.com/hrw/arm-socs-table/blob/main/cpuinfo-data/Exynos-8890-highperformance.cpuinfo",
+      "device_reference": "Exynos-8890-highperformance.cpuinfo"
     },
     {
       "key": "exynos8895",
@@ -2653,6 +2656,17 @@
       "device_reference": "galaxy-s9-global"
     },
     {
+      "key": "exynos9820",
+      "name": "Samsung Exynos 9820",
+      "vendor": "Samsung",
+      "gpu_key": null,
+      "cpuinfo": "processor\t: 0\nBogoMIPS\t: 52.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd05\nCPU revision\t: 0\n\nprocessor\t: 1\nBogoMIPS\t: 52.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd05\nCPU revision\t: 0\n\nprocessor\t: 2\nBogoMIPS\t: 52.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd05\nCPU revision\t: 0\n\nprocessor\t: 3\nBogoMIPS\t: 52.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd05\nCPU revision\t: 0\n\nprocessor\t: 4\nBogoMIPS\t: 52.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x2\nCPU part\t: 0xd0a\nCPU revision\t: 1\n\nprocessor\t: 5\nBogoMIPS\t: 52.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x2\nCPU part\t: 0xd0a\nCPU revision\t: 1\n\nprocessor\t: 6\nBogoMIPS\t: 52.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm dcpop asimddp\nCPU implementer\t: 0x53\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0x003\nCPU revision\t: 0\n\nprocessor\t: 7\nBogoMIPS\t: 52.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm dcpop asimddp\nCPU implementer\t: 0x53\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0x003\nCPU revision\t: 0\n",
+      "cpuinfo_status": "third_party_device_dump",
+      "profile_status": "device_dump_reference",
+      "source": "https://github.com/hrw/arm-socs-table/blob/main/cpuinfo-data/Exynos-9820.cpuinfo",
+      "device_reference": "Exynos-9820.cpuinfo"
+    },
+    {
       "key": "exynos9609",
       "name": "Samsung Exynos 9609",
       "vendor": "Samsung",
@@ -2667,10 +2681,11 @@
       "name": "Samsung Exynos 9610",
       "vendor": "Samsung",
       "gpu_key": "mali_g72_mp3",
-      "cpuinfo": null,
-      "cpuinfo_status": "unavailable",
-      "profile_status": "metadata_only",
-      "source": "https://semiconductor.samsung.com/processor/mobile-processor/"
+      "cpuinfo": "processor       : 0\nBogoMIPS        : 52.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd03\nCPU revision    : 4\n\nprocessor       : 1\nBogoMIPS        : 52.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd03\nCPU revision    : 4\n\nprocessor       : 2\nBogoMIPS        : 52.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd03\nCPU revision    : 4\n\nprocessor       : 3\nBogoMIPS        : 52.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd03\nCPU revision    : 4\n\nprocessor       : 4\nBogoMIPS        : 52.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd09\nCPU revision    : 2\n\nprocessor       : 5\nBogoMIPS        : 52.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd09\nCPU revision    : 2\n\nprocessor       : 6\nBogoMIPS        : 52.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd09\nCPU revision    : 2\n\nprocessor       : 7\nBogoMIPS        : 52.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd09\nCPU revision    : 2\n",
+      "cpuinfo_status": "third_party_device_dump",
+      "profile_status": "device_dump_reference",
+      "source": "https://github.com/hrw/arm-socs-table/blob/main/cpuinfo-data/exynos-9610",
+      "device_reference": "exynos-9610"
     },
     {
       "key": "exynos9611",
@@ -2924,10 +2939,11 @@
       "name": "HiSilicon Kirin 810",
       "vendor": "HiSilicon",
       "gpu_key": "mali_g52_mp6",
-      "cpuinfo": null,
-      "cpuinfo_status": "unavailable",
-      "profile_status": "metadata_only",
-      "source": "https://consumer.huawei.com/"
+      "cpuinfo": "Processor\t: AArch64 Processor rev 0 (aarch64)\nprocessor\t: 0\nBogoMIPS\t: 3.84\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd05\nCPU revision\t: 0\n\nprocessor\t: 1\nBogoMIPS\t: 3.84\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd05\nCPU revision\t: 0\n\nprocessor\t: 2\nBogoMIPS\t: 3.84\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd05\nCPU revision\t: 0\n\nprocessor\t: 3\nBogoMIPS\t: 3.84\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd05\nCPU revision\t: 0\n\nprocessor\t: 4\nBogoMIPS\t: 3.84\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd05\nCPU revision\t: 0\n\nprocessor\t: 5\nBogoMIPS\t: 3.84\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd05\nCPU revision\t: 0\n\nprocessor\t: 6\nBogoMIPS\t: 3.84\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x48\nCPU architecture: 8\nCPU variant\t: 0x3\nCPU part\t: 0xd40\nCPU revision\t: 0\n\nprocessor\t: 7\nBogoMIPS\t: 3.84\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x48\nCPU architecture: 8\nCPU variant\t: 0x3\nCPU part\t: 0xd40\nCPU revision\t: 0\n\nHardware\t: vendor Kirin810\n",
+      "cpuinfo_status": "third_party_device_dump",
+      "profile_status": "device_dump_reference",
+      "source": "https://github.com/hrw/arm-socs-table/blob/main/cpuinfo-data/HiSilicon-Kirin-810.cpuinfo",
+      "device_reference": "HiSilicon-Kirin-810.cpuinfo"
     },
     {
       "key": "kirin820",
