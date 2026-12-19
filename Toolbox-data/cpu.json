@@ -1078,10 +1078,11 @@
       "name": "MediaTek MT6735",
       "vendor": "MediaTek",
       "gpu_key": "mali_t720_mp2",
-      "cpuinfo": null,
-      "cpuinfo_status": "unavailable",
-      "profile_status": "metadata_only",
-      "source": "https://www.mediatek.com/products/smartphones"
+      "cpuinfo": "Processor\t: ARMv7 Processor rev 3 (v7l)\nprocessor\t: 0\nmodel name\t: ARMv7 Processor rev 3 (v7l)\nBogoMIPS\t: 33.01\nFeatures\t: half thumb fastmult vfp edsp neon vfpv3 tls vfpv4 idiva idivt vfpd32 lpae evtstrm sha2 \nCPU implementer\t: 0x41\nCPU architecture: 7\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 3\n\nprocessor\t: 1\nmodel name\t: ARMv7 Processor rev 3 (v7l)\nBogoMIPS\t: 33.01\nFeatures\t: half thumb fastmult vfp edsp neon vfpv3 tls vfpv4 idiva idivt vfpd32 lpae evtstrm sha2 \nCPU implementer\t: 0x41\nCPU architecture: 7\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 3\n\nprocessor\t: 2\nmodel name\t: ARMv7 Processor rev 3 (v7l)\nBogoMIPS\t: 26.00\nFeatures\t: half thumb fastmult vfp edsp neon vfpv3 tls vfpv4 idiva idivt vfpd32 lpae evtstrm sha2 \nCPU implementer\t: 0x41\nCPU architecture: 7\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 3\n\nprocessor\t: 3\nmodel name\t: ARMv7 Processor rev 3 (v7l)\nBogoMIPS\t: 26.00\nFeatures\t: half thumb fastmult vfp edsp neon vfpv3 tls vfpv4 idiva idivt vfpd32 lpae evtstrm sha2 \nCPU implementer\t: 0x41\nCPU architecture: 7\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 3\n\nHardware\t: MT6735\nRevision\t: 0000\nSerial\t\t: 0000000000000000\n",
+      "cpuinfo_status": "third_party_device_dump",
+      "profile_status": "device_dump_reference",
+      "source": "https://github.com/pytorch/cpuinfo/blob/main/test/cpuinfo/blu-r1-hd.log",
+      "device_reference": "blu-r1-hd"
     },
     {
       "key": "mt6737",
@@ -1388,10 +1389,11 @@
       "name": "MediaTek Helio P60",
       "vendor": "MediaTek",
       "gpu_key": "mali_g72_mp3",
-      "cpuinfo": null,
-      "cpuinfo_status": "unavailable",
-      "profile_status": "metadata_only",
-      "source": "https://www.mediatek.com/products/smartphones"
+      "cpuinfo": "Processor\t: AArch64 Processor rev 4 (aarch64)\nprocessor\t: 0\nBogoMIPS\t: 26.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 4\n\nprocessor\t: 1\nBogoMIPS\t: 26.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 4\n\nprocessor\t: 2\nBogoMIPS\t: 26.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 4\n\nprocessor\t: 3\nBogoMIPS\t: 26.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 4\n\nprocessor\t: 4\nBogoMIPS\t: 26.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd09\nCPU revision\t: 2\n\nprocessor\t: 5\nBogoMIPS\t: 26.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd09\nCPU revision\t: 2\n\nprocessor\t: 6\nBogoMIPS\t: 26.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd09\nCPU revision\t: 2\n\nprocessor\t: 7\nBogoMIPS\t: 26.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd09\nCPU revision\t: 2\n\nHardware\t: MT6771V/C\n",
+      "cpuinfo_status": "third_party_device_dump",
+      "profile_status": "device_dump_reference",
+      "source": "https://github.com/pytorch/cpuinfo/blob/main/test/cpuinfo/oppo-r15.log",
+      "device_reference": "oppo-r15"
     },
     {
       "key": "helio_p65",
@@ -2932,10 +2934,11 @@
       "name": "HiSilicon Kirin 980",
       "vendor": "HiSilicon",
       "gpu_key": "mali_g76_mp10",
-      "cpuinfo": null,
-      "cpuinfo_status": "unavailable",
-      "profile_status": "metadata_only",
-      "source": "https://consumer.huawei.com/"
+      "cpuinfo": "processor\t: 0\nBogoMIPS\t: 3.84\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd05\nCPU revision\t: 0\n\nprocessor\t: 1\nBogoMIPS\t: 3.84\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd05\nCPU revision\t: 0\n\nprocessor\t: 2\nBogoMIPS\t: 3.84\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd05\nCPU revision\t: 0\n\nprocessor\t: 3\nBogoMIPS\t: 3.84\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd05\nCPU revision\t: 0\n\nprocessor\t: 4\nBogoMIPS\t: 3.84\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp\nCPU implementer\t: 0x48\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd40\nCPU revision\t: 0\n\nprocessor\t: 5\nBogoMIPS\t: 3.84\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp\nCPU implementer\t: 0x48\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd40\nCPU revision\t: 0\n\nprocessor\t: 6\nBogoMIPS\t: 3.84\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp\nCPU implementer\t: 0x48\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd40\nCPU revision\t: 0\n\nprocessor\t: 7\nBogoMIPS\t: 3.84\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp\nCPU implementer\t: 0x48\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd40\nCPU revision\t: 0\n\n",
+      "cpuinfo_status": "third_party_device_dump",
+      "profile_status": "device_dump_reference",
+      "source": "https://github.com/pytorch/cpuinfo/blob/main/test/cpuinfo/huawei-mate-20.log",
+      "device_reference": "huawei-mate-20"
     },
     {
       "key": "kirin985",
@@ -3977,20 +3980,22 @@
       "name": "NVIDIA Tegra K1",
       "vendor": "NVIDIA",
       "gpu_key": "nvidia_tegra_k1_kepler",
-      "cpuinfo": null,
-      "cpuinfo_status": "unavailable",
-      "profile_status": "metadata_only",
-      "source": "https://developer.nvidia.com/embedded/"
+      "cpuinfo": "processor\t: 0\nBogoMIPS\t: 24.00\nFeatures\t: fp asimd aes pmull sha1 sha2 crc32\nCPU implementer\t: 0x4e\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0x000\nCPU revision\t: 0\n\nprocessor\t: 1\nBogoMIPS\t: 24.00\nFeatures\t: fp asimd aes pmull sha1 sha2 crc32\nCPU implementer\t: 0x4e\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0x000\nCPU revision\t: 0\n\nMTS version\t: 33985182\n",
+      "cpuinfo_status": "third_party_device_dump",
+      "profile_status": "device_dump_reference",
+      "source": "https://github.com/pytorch/cpuinfo/blob/main/test/cpuinfo/nexus9.log",
+      "device_reference": "nexus9"
     },
     {
       "key": "nvidia_tegrax1",
       "name": "NVIDIA Tegra X1",
       "vendor": "NVIDIA",
       "gpu_key": "nvidia_tegra_x1_maxwell",
-      "cpuinfo": null,
-      "cpuinfo_status": "unavailable",
-      "profile_status": "metadata_only",
-      "source": "https://developer.nvidia.com/embedded/"
+      "cpuinfo": "processor\t: 0\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd aes pmull sha1 sha2 crc32\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd07\nCPU revision\t: 1\n\nprocessor\t: 1\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd aes pmull sha1 sha2 crc32\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd07\nCPU revision\t: 1\n\nprocessor\t: 2\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd aes pmull sha1 sha2 crc32\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd07\nCPU revision\t: 1\n\nprocessor\t: 3\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd aes pmull sha1 sha2 crc32\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd07\nCPU revision\t: 1\n\nHardware\t: jetson_tx1\nRevision\t: 0000\nSerial\t\t: 088403e800000000\n",
+      "cpuinfo_status": "third_party_device_dump",
+      "profile_status": "device_dump_reference",
+      "source": "https://github.com/pytorch/cpuinfo/blob/main/test/cpuinfo/jetson-tx1.log",
+      "device_reference": "jetson-tx1"
     }
   ],
   "updated_at": "2026-12-19",
