@@ -113,10 +113,11 @@
       "name": "Qualcomm Snapdragon 425",
       "vendor": "Qualcomm",
       "gpu_key": "adreno308",
-      "cpuinfo": null,
-      "cpuinfo_status": "unavailable",
-      "profile_status": "metadata_only",
-      "source": "https://www.qualcomm.com/smartphones/product-list"
+      "cpuinfo": "processor       : 0\nBogoMIPS        : 38.40\nFeatures        : fp asimd aes pmull sha1 sha2 crc32\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd03\nCPU revision    : 4\n\nprocessor       : 1\nBogoMIPS        : 38.40\nFeatures        : fp asimd aes pmull sha1 sha2 crc32\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd03\nCPU revision    : 4\n\nprocessor       : 2\nBogoMIPS        : 38.40\nFeatures        : fp asimd aes pmull sha1 sha2 crc32\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd03\nCPU revision    : 4\n\nprocessor       : 3\nBogoMIPS        : 38.40\nFeatures        : fp asimd aes pmull sha1 sha2 crc32\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd03\nCPU revision    : 4\n\nHardware        : Qualcomm Technologies, Inc MSM8917\n",
+      "cpuinfo_status": "third_party_device_dump",
+      "profile_status": "device_dump_reference",
+      "source": "https://github.com/hrw/arm-socs-table/blob/main/cpuinfo-data/snapdragon-425",
+      "device_reference": "snapdragon-425"
     },
     {
       "key": "sd427",
@@ -155,10 +156,11 @@
       "name": "Qualcomm Snapdragon 435",
       "vendor": "Qualcomm",
       "gpu_key": "adreno505",
-      "cpuinfo": null,
-      "cpuinfo_status": "unavailable",
-      "profile_status": "metadata_only",
-      "source": "https://www.qualcomm.com/smartphones/product-list"
+      "cpuinfo": "processor       : 0\nBogoMIPS        : 38.40\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd03\nCPU revision    : 4\n\nprocessor       : 1\nBogoMIPS        : 38.40\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd03\nCPU revision    : 4\n\nprocessor       : 2\nBogoMIPS        : 38.40\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd03\nCPU revision    : 4\n\nprocessor       : 3\nBogoMIPS        : 38.40\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd03\nCPU revision    : 4\n\nprocessor       : 4\nBogoMIPS        : 38.40\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd03\nCPU revision    : 4\n\nprocessor       : 5\nBogoMIPS        : 38.40\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd03\nCPU revision    : 4\n\nprocessor       : 6\nBogoMIPS        : 38.40\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd03\nCPU revision    : 4\n\nprocessor       : 7\nBogoMIPS        : 38.40\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd03\nCPU revision    : 4\n\nHardware        : Qualcomm Technologies, Inc MSM8940\n",
+      "cpuinfo_status": "third_party_device_dump",
+      "profile_status": "device_dump_reference",
+      "source": "https://github.com/hrw/arm-socs-table/blob/main/cpuinfo-data/snapdragon-435",
+      "device_reference": "snapdragon-435"
     },
     {
       "key": "sd439",
@@ -175,10 +177,11 @@
       "name": "Qualcomm Snapdragon 450",
       "vendor": "Qualcomm",
       "gpu_key": "adreno506",
-      "cpuinfo": null,
-      "cpuinfo_status": "unavailable",
-      "profile_status": "metadata_only",
-      "source": "https://www.qualcomm.com/smartphones/product-list"
+      "cpuinfo": "processor\t: 0\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 4\n\nprocessor\t: 1\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 4\n\nprocessor\t: 2\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 4\n\nprocessor\t: 3\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 4\n\nprocessor\t: 4\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 4\n\nprocessor\t: 5\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 4\n\nprocessor\t: 6\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 4\n\nprocessor\t: 7\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 4\n\nHardware\t: Qualcomm Technologies, Inc SDM450\n",
+      "cpuinfo_status": "third_party_device_dump",
+      "profile_status": "device_dump_reference",
+      "source": "https://github.com/hrw/arm-socs-table/blob/main/cpuinfo-data/Qualcomm-Snapdragon-450.cpuinfo",
+      "device_reference": "Qualcomm-Snapdragon-450.cpuinfo"
     },
     {
       "key": "sd460",
@@ -391,10 +394,11 @@
       "name": "Qualcomm Snapdragon 653",
       "vendor": "Qualcomm",
       "gpu_key": "adreno510",
-      "cpuinfo": null,
-      "cpuinfo_status": "unavailable",
-      "profile_status": "metadata_only",
-      "source": "https://www.qualcomm.com/smartphones/product-list"
+      "cpuinfo": "processor\t: 0\nprocessor\t: 1\nprocessor\t: 2\nprocessor\t: 3\nprocessor\t: 4\nprocessor\t: 5\nprocessor\t: 6\nprocessor\t: 7\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 4\n\nHardware\t: Qualcomm Technologies, Inc MSM8976SG\n",
+      "cpuinfo_status": "third_party_device_dump",
+      "profile_status": "device_dump_reference",
+      "source": "https://github.com/hrw/arm-socs-table/blob/main/cpuinfo-data/snapdragon-653",
+      "device_reference": "snapdragon-653"
     },
     {
       "key": "sd660",
@@ -411,20 +415,22 @@
       "name": "Qualcomm Snapdragon 662",
       "vendor": "Qualcomm",
       "gpu_key": "adreno610",
-      "cpuinfo": null,
-      "cpuinfo_status": "unavailable",
-      "profile_status": "metadata_only",
-      "source": "https://www.qualcomm.com/smartphones/product-list"
+      "cpuinfo": "processor\t: 0\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x51\nCPU architecture: 8\nCPU variant\t: 0xa\nCPU part\t: 0x801\nCPU revision\t: 4\n\nprocessor\t: 1\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x51\nCPU architecture: 8\nCPU variant\t: 0xa\nCPU part\t: 0x801\nCPU revision\t: 4\n\nprocessor\t: 2\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x51\nCPU architecture: 8\nCPU variant\t: 0xa\nCPU part\t: 0x801\nCPU revision\t: 4\n\nprocessor\t: 3\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x51\nCPU architecture: 8\nCPU variant\t: 0xa\nCPU part\t: 0x801\nCPU revision\t: 4\n\nprocessor\t: 4\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x51\nCPU architecture: 8\nCPU variant\t: 0xa\nCPU part\t: 0x800\nCPU revision\t: 2\n\nprocessor\t: 5\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x51\nCPU architecture: 8\nCPU variant\t: 0xa\nCPU part\t: 0x800\nCPU revision\t: 2\n\nprocessor\t: 6\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x51\nCPU architecture: 8\nCPU variant\t: 0xa\nCPU part\t: 0x800\nCPU revision\t: 2\n\nprocessor\t: 7\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x51\nCPU architecture: 8\nCPU variant\t: 0xa\nCPU part\t: 0x800\nCPU revision\t: 2\n\nHardware\t: Qualcomm Technologies, Inc BENGAL\n",
+      "cpuinfo_status": "third_party_device_dump",
+      "profile_status": "device_dump_reference",
+      "source": "https://github.com/hrw/arm-socs-table/blob/main/cpuinfo-data/snapdragon-662",
+      "device_reference": "snapdragon-662"
     },
     {
       "key": "sd665",
       "name": "Qualcomm Snapdragon 665",
       "vendor": "Qualcomm",
       "gpu_key": "adreno610",
-      "cpuinfo": null,
-      "cpuinfo_status": "unavailable",
-      "profile_status": "metadata_only",
-      "source": "https://www.qualcomm.com/smartphones/product-list"
+      "cpuinfo": "processor       : 0\nBogoMIPS        : 38.40\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer : 0x51\nCPU architecture: 8\nCPU variant     : 0xa\nCPU part        : 0x801\nCPU revision    : 4\n\nprocessor       : 1\nBogoMIPS        : 38.40\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer : 0x51\nCPU architecture: 8\nCPU variant     : 0xa\nCPU part        : 0x801\nCPU revision    : 4\n\nprocessor       : 2\nBogoMIPS        : 38.40\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer : 0x51\nCPU architecture: 8\nCPU variant     : 0xa\nCPU part        : 0x801\nCPU revision    : 4\n\nprocessor       : 3\nBogoMIPS        : 38.40\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer : 0x51\nCPU architecture: 8\nCPU variant     : 0xa\nCPU part        : 0x801\nCPU revision    : 4\n\nprocessor       : 4\nBogoMIPS        : 38.40\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer : 0x51\nCPU architecture: 8\nCPU variant     : 0xa\nCPU part        : 0x800\nCPU revision    : 2\n\nprocessor       : 5\nBogoMIPS        : 38.40\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer : 0x51\nCPU architecture: 8\nCPU variant     : 0xa\nCPU part        : 0x800\nCPU revision    : 2\n\nprocessor       : 6\nBogoMIPS        : 38.40\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer : 0x51\nCPU architecture: 8\nCPU variant     : 0xa\nCPU part        : 0x800\nCPU revision    : 2\n\nprocessor       : 7\nBogoMIPS        : 38.40\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer : 0x51\nCPU architecture: 8\nCPU variant     : 0xa\nCPU part        : 0x800\nCPU revision    : 2\n\nHardware        : Qualcomm Technologies, Inc TRINKET\n",
+      "cpuinfo_status": "third_party_device_dump",
+      "profile_status": "device_dump_reference",
+      "source": "https://github.com/hrw/arm-socs-table/blob/main/cpuinfo-data/snapdragon-665",
+      "device_reference": "snapdragon-665"
     },
     {
       "key": "sd670",
@@ -491,10 +497,11 @@
       "name": "Qualcomm Snapdragon 695",
       "vendor": "Qualcomm",
       "gpu_key": "adreno619",
-      "cpuinfo": null,
-      "cpuinfo_status": "unavailable",
-      "profile_status": "metadata_only",
-      "source": "https://www.qualcomm.com/smartphones/product-list"
+      "cpuinfo": "processor\t: 0\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x2\nCPU part\t: 0xd05\nCPU revision\t: 0\n\nprocessor\t: 1\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x2\nCPU part\t: 0xd05\nCPU revision\t: 0\n\nprocessor\t: 2\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x2\nCPU part\t: 0xd05\nCPU revision\t: 0\n\nprocessor\t: 3\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x2\nCPU part\t: 0xd05\nCPU revision\t: 0\n\nprocessor\t: 4\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x2\nCPU part\t: 0xd05\nCPU revision\t: 0\n\nprocessor\t: 5\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x2\nCPU part\t: 0xd05\nCPU revision\t: 0\n\nprocessor\t: 6\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd41\nCPU revision\t: 1\n\nprocessor\t: 7\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd41\nCPU revision\t: 1\n",
+      "cpuinfo_status": "third_party_device_dump",
+      "profile_status": "device_dump_reference",
+      "source": "https://github.com/hrw/arm-socs-table/blob/main/cpuinfo-data/snapdragon-695-sm6375",
+      "device_reference": "snapdragon-695-sm6375"
     },
     {
       "key": "sd6gen1",
@@ -581,10 +588,11 @@
       "name": "Qualcomm Snapdragon 710",
       "vendor": "Qualcomm",
       "gpu_key": "adreno616",
-      "cpuinfo": null,
-      "cpuinfo_status": "unavailable",
-      "profile_status": "metadata_only",
-      "source": "https://www.qualcomm.com/smartphones/product-list"
+      "cpuinfo": "processor\t: 0\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp\nCPU implementer\t: 0x51\nCPU architecture: 8\nCPU variant\t: 0x7\nCPU part\t: 0x803\nCPU revision\t: 12\n\nprocessor\t: 1\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp\nCPU implementer\t: 0x51\nCPU architecture: 8\nCPU variant\t: 0x7\nCPU part\t: 0x803\nCPU revision\t: 12\n\nprocessor\t: 2\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp\nCPU implementer\t: 0x51\nCPU architecture: 8\nCPU variant\t: 0x7\nCPU part\t: 0x803\nCPU revision\t: 12\n\nprocessor\t: 3\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp\nCPU implementer\t: 0x51\nCPU architecture: 8\nCPU variant\t: 0x7\nCPU part\t: 0x803\nCPU revision\t: 12\n\nprocessor\t: 4\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp\nCPU implementer\t: 0x51\nCPU architecture: 8\nCPU variant\t: 0x7\nCPU part\t: 0x803\nCPU revision\t: 12\n\nprocessor\t: 5\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp\nCPU implementer\t: 0x51\nCPU architecture: 8\nCPU variant\t: 0x7\nCPU part\t: 0x803\nCPU revision\t: 12\n\nprocessor\t: 6\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp\nCPU implementer\t: 0x51\nCPU architecture: 8\nCPU variant\t: 0x6\nCPU part\t: 0x802\nCPU revision\t: 13\n\nprocessor\t: 7\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp\nCPU implementer\t: 0x51\nCPU architecture: 8\nCPU variant\t: 0x6\nCPU part\t: 0x802\nCPU revision\t: 13\n\nHardware\t: Qualcomm Technologies, Inc SDM710\n",
+      "cpuinfo_status": "third_party_device_dump",
+      "profile_status": "device_dump_reference",
+      "source": "https://github.com/hrw/arm-socs-table/blob/main/cpuinfo-data/snapdragon-710",
+      "device_reference": "snapdragon-710"
     },
     {
       "key": "sd712",
@@ -601,10 +609,11 @@
       "name": "Qualcomm Snapdragon 720G",
       "vendor": "Qualcomm",
       "gpu_key": "adreno618",
-      "cpuinfo": null,
-      "cpuinfo_status": "unavailable",
-      "profile_status": "metadata_only",
-      "source": "https://www.qualcomm.com/smartphones/product-list"
+      "cpuinfo": "processor\t: 0\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x51\nCPU architecture: 8\nCPU variant\t: 0xd\nCPU part\t: 0x805\nCPU revision\t: 14\n\nprocessor\t: 1\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x51\nCPU architecture: 8\nCPU variant\t: 0xd\nCPU part\t: 0x805\nCPU revision\t: 14\n\nprocessor\t: 2\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x51\nCPU architecture: 8\nCPU variant\t: 0xd\nCPU part\t: 0x805\nCPU revision\t: 14\n\nprocessor\t: 3\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x51\nCPU architecture: 8\nCPU variant\t: 0xd\nCPU part\t: 0x805\nCPU revision\t: 14\n\nprocessor\t: 4\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x51\nCPU architecture: 8\nCPU variant\t: 0xd\nCPU part\t: 0x805\nCPU revision\t: 14\n\nprocessor\t: 5\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x51\nCPU architecture: 8\nCPU variant\t: 0xd\nCPU part\t: 0x805\nCPU revision\t: 14\n\nprocessor\t: 6\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x51\nCPU architecture: 8\nCPU variant\t: 0xf\nCPU part\t: 0x804\nCPU revision\t: 15\n\nprocessor\t: 7\nBogoMIPS\t: 38.40\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x51\nCPU architecture: 8\nCPU variant\t: 0xf\nCPU part\t: 0x804\nCPU revision\t: 15\n",
+      "cpuinfo_status": "third_party_device_dump",
+      "profile_status": "device_dump_reference",
+      "source": "https://github.com/hrw/arm-socs-table/blob/main/cpuinfo-data/snapdragon-720g",
+      "device_reference": "snapdragon-720g"
     },
     {
       "key": "sd730",
@@ -651,10 +660,11 @@
       "name": "Qualcomm Snapdragon 765",
       "vendor": "Qualcomm",
       "gpu_key": "adreno620",
-      "cpuinfo": null,
-      "cpuinfo_status": "unavailable",
-      "profile_status": "metadata_only",
-      "source": "https://www.qualcomm.com/smartphones/product-list"
+      "cpuinfo": "Processor : 0\nBogoMIPS : 38.40\nFeatures : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer : 0x51\nCPU architecture : 8\nCPU variant : 0xd\nCPU part : 0x805\nCPU revision : 14\n\nProcessor : 1\nBogoMIPS : 38.40\nFeatures : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer : 0x51\nCPU architecture : 8\nCPU variant : 0xd\nCPU part : 0x805\nCPU revision : 14\n\nProcessor : 2\nBogoMIPS : 38.40\nFeatures : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer : 0x51\nCPU architecture : 8\nCPU variant : 0xd\nCPU part : 0x805\nCPU revision : 14\n\nProcessor : 3\nBogoMIPS : 38.40\nFeatures : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer : 0x51\nCPU architecture : 8\nCPU variant : 0xd\nCPU part : 0x805\nCPU revision : 14\n\nProcessor : 4\nBogoMIPS : 38.40\nFeatures : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer : 0x51\nCPU architecture : 8\nCPU variant : 0xd\nCPU part : 0x805\nCPU revision : 14\n\nProcessor : 5\nBogoMIPS : 38.40\nFeatures : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer : 0x51\nCPU architecture : 8\nCPU variant : 0xd\nCPU part : 0x805\nCPU revision : 14\n\nProcessor : 6\nBogoMIPS : 38.40\nFeatures : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer : 0x51\nCPU architecture : 8\nCPU variant : 0xf\nCPU part : 0x804\nCPU revision : 14\n\nProcessor : 7\nBogoMIPS : 38.40\nFeatures : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer : 0x51\nCPU architecture : 8\nCPU variant : 0xf\nCPU part : 0x804\nCPU revision : 14\n\nHardware : Qualcom Technologies, Inc LITO\n",
+      "cpuinfo_status": "third_party_device_dump",
+      "profile_status": "device_dump_reference",
+      "source": "https://github.com/hrw/arm-socs-table/blob/main/cpuinfo-data/snapdragon-765",
+      "device_reference": "snapdragon-765"
     },
     {
       "key": "sd765g",
