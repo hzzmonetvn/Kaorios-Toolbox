@@ -3700,10 +3700,11 @@
       "name": "Allwinner A64",
       "vendor": "Allwinner",
       "gpu_key": "mali_400_mp2",
-      "cpuinfo": null,
-      "cpuinfo_status": "unavailable",
-      "profile_status": "metadata_only",
-      "source": "https://www.allwinnertech.com/"
+      "cpuinfo": "processor\t: 0\nProcessor\t: AArch64 Processor rev 4 (aarch64)\nHardware\t: sun50iw1p1\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 4\n\nprocessor\t: 1\nProcessor\t: AArch64 Processor rev 4 (aarch64)\nHardware\t: sun50iw1p1\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 4\n\nprocessor\t: 2\nProcessor\t: AArch64 Processor rev 4 (aarch64)\nHardware\t: sun50iw1p1\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 4\n\nprocessor\t: 3\nProcessor\t: AArch64 Processor rev 4 (aarch64)\nHardware\t: sun50iw1p1\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 4\n",
+      "cpuinfo_status": "third_party_device_dump",
+      "profile_status": "device_dump_reference",
+      "source": "https://github.com/hrw/arm-socs-table/blob/main/cpuinfo-data/allwinner-a64",
+      "device_reference": "allwinner-a64"
     },
     {
       "key": "allwinner_a83t",
@@ -3750,30 +3751,33 @@
       "name": "Allwinner H5",
       "vendor": "Allwinner",
       "gpu_key": "mali_450_mp4",
-      "cpuinfo": null,
-      "cpuinfo_status": "unavailable",
-      "profile_status": "metadata_only",
-      "source": "https://www.allwinnertech.com/"
+      "cpuinfo": "processor\t: 0\nProcessor\t: AArch64 Processor rev 4 (aarch64)\nHardware\t: sun50iw1p1\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 4\n\nprocessor\t: 1\nProcessor\t: AArch64 Processor rev 4 (aarch64)\nHardware\t: sun50iw1p1\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 4\n\nprocessor\t: 2\nProcessor\t: AArch64 Processor rev 4 (aarch64)\nHardware\t: sun50iw1p1\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 4\n\nprocessor\t: 3\nProcessor\t: AArch64 Processor rev 4 (aarch64)\nHardware\t: sun50iw1p1\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 4\n",
+      "cpuinfo_status": "third_party_device_dump",
+      "profile_status": "device_dump_reference",
+      "source": "https://github.com/hrw/arm-socs-table/blob/main/cpuinfo-data/allwinner-h5",
+      "device_reference": "allwinner-h5"
     },
     {
       "key": "allwinner_h6",
       "name": "Allwinner H6",
       "vendor": "Allwinner",
       "gpu_key": "mali_t720_mp2",
-      "cpuinfo": null,
-      "cpuinfo_status": "unavailable",
-      "profile_status": "metadata_only",
-      "source": "https://www.allwinnertech.com/"
+      "cpuinfo": "processor\t: 0\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 4\n\nprocessor\t: 1\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 4\n\nprocessor\t: 2\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 4\n\nprocessor\t: 3\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 4\n",
+      "cpuinfo_status": "third_party_device_dump",
+      "profile_status": "device_dump_reference",
+      "source": "https://github.com/hrw/arm-socs-table/blob/main/cpuinfo-data/allwinner-h6",
+      "device_reference": "allwinner-h6"
     },
     {
       "key": "allwinner_h616",
       "name": "Allwinner H616",
       "vendor": "Allwinner",
       "gpu_key": "mali_g31_mp2",
-      "cpuinfo": null,
-      "cpuinfo_status": "unavailable",
-      "profile_status": "metadata_only",
-      "source": "https://www.allwinnertech.com/"
+      "cpuinfo": "processor\t: 0\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 4\n\nprocessor\t: 1\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 4\n\nprocessor\t: 2\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 4\n\nprocessor\t: 3\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 4\n",
+      "cpuinfo_status": "third_party_device_dump",
+      "profile_status": "device_dump_reference",
+      "source": "https://github.com/hrw/arm-socs-table/blob/main/cpuinfo-data/allwinner-h616",
+      "device_reference": "allwinner-h616"
     },
     {
       "key": "allwinner_h618",
@@ -3820,30 +3824,33 @@
       "name": "Amlogic S905",
       "vendor": "Amlogic",
       "gpu_key": "mali_450_mp3",
-      "cpuinfo": null,
-      "cpuinfo_status": "unavailable",
-      "profile_status": "metadata_only",
-      "source": "https://www.amlogic.com/"
+      "cpuinfo": "processor\t: 0\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 4\n\nprocessor\t: 1\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 4\n\nprocessor\t: 2\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 4\n\nprocessor\t: 3\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 4\n",
+      "cpuinfo_status": "third_party_device_dump",
+      "profile_status": "device_dump_reference",
+      "source": "https://github.com/hrw/arm-socs-table/blob/main/cpuinfo-data/amlogic-s905",
+      "device_reference": "amlogic-s905"
     },
     {
       "key": "amlogic_s905x",
       "name": "Amlogic S905X",
       "vendor": "Amlogic",
       "gpu_key": "mali_450_mp5",
-      "cpuinfo": null,
-      "cpuinfo_status": "unavailable",
-      "profile_status": "metadata_only",
-      "source": "https://www.amlogic.com/"
+      "cpuinfo": "processor       : 0\nBogoMIPS        : 48.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd03\nCPU revision    : 4\n\nprocessor       : 1\nBogoMIPS        : 48.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd03\nCPU revision    : 4\n\nprocessor       : 2\nBogoMIPS        : 48.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd03\nCPU revision    : 4\n\nprocessor       : 3\nBogoMIPS        : 48.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd03\nCPU revision    : 4\n",
+      "cpuinfo_status": "third_party_device_dump",
+      "profile_status": "device_dump_reference",
+      "source": "https://github.com/hrw/arm-socs-table/blob/main/cpuinfo-data/amlogic-s905x",
+      "device_reference": "amlogic-s905x"
     },
     {
       "key": "amlogic_s905w",
       "name": "Amlogic S905W",
       "vendor": "Amlogic",
       "gpu_key": "mali_450_mp5",
-      "cpuinfo": null,
-      "cpuinfo_status": "unavailable",
-      "profile_status": "metadata_only",
-      "source": "https://www.amlogic.com/"
+      "cpuinfo": "processor\t: 0\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 4\n\nprocessor\t: 1\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 4\n\nprocessor\t: 2\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 4\n\nprocessor\t: 3\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 4\n",
+      "cpuinfo_status": "third_party_device_dump",
+      "profile_status": "device_dump_reference",
+      "source": "https://github.com/hrw/arm-socs-table/blob/main/cpuinfo-data/amlogic-s905w",
+      "device_reference": "amlogic-s905w"
     },
     {
       "key": "amlogic_s905x2",
@@ -3860,20 +3867,22 @@
       "name": "Amlogic S905X3",
       "vendor": "Amlogic",
       "gpu_key": "mali_g31_mp2",
-      "cpuinfo": null,
-      "cpuinfo_status": "unavailable",
-      "profile_status": "metadata_only",
-      "source": "https://www.amlogic.com/"
+      "cpuinfo": "processor\t: 0\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd05\nCPU revision\t: 0\n\nprocessor\t: 1\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd05\nCPU revision\t: 0\n\nprocessor\t: 2\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd05\nCPU revision\t: 0\n\nprocessor\t: 3\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd05\nCPU revision\t: 0\n",
+      "cpuinfo_status": "third_party_device_dump",
+      "profile_status": "device_dump_reference",
+      "source": "https://github.com/hrw/arm-socs-table/blob/main/cpuinfo-data/amlogic-s905x3",
+      "device_reference": "amlogic-s905x3"
     },
     {
       "key": "amlogic_s905x4",
       "name": "Amlogic S905X4",
       "vendor": "Amlogic",
       "gpu_key": "mali_g31_mp2",
-      "cpuinfo": null,
-      "cpuinfo_status": "unavailable",
-      "profile_status": "metadata_only",
-      "source": "https://www.amlogic.com/"
+      "cpuinfo": "processor\t: 0\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x2\nCPU part\t: 0xd05\nCPU revision\t: 0\n\nprocessor\t: 1\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x2\nCPU part\t: 0xd05\nCPU revision\t: 0\n\nprocessor\t: 2\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x2\nCPU part\t: 0xd05\nCPU revision\t: 0\n\nprocessor\t: 3\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x2\nCPU part\t: 0xd05\nCPU revision\t: 0\n\nHardware\t: Amlogic\n",
+      "cpuinfo_status": "third_party_device_dump",
+      "profile_status": "device_dump_reference",
+      "source": "https://github.com/hrw/arm-socs-table/blob/main/cpuinfo-data/amlogic-s905x4",
+      "device_reference": "amlogic-s905x4"
     },
     {
       "key": "amlogic_s905x5",
@@ -3890,30 +3899,33 @@
       "name": "Amlogic S905Y4",
       "vendor": "Amlogic",
       "gpu_key": "mali_g31_mp2",
-      "cpuinfo": null,
-      "cpuinfo_status": "unavailable",
-      "profile_status": "metadata_only",
-      "source": "https://www.amlogic.com/"
+      "cpuinfo": "processor\t: 0\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd04\nCPU revision\t: 0\n\nprocessor\t: 1\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd04\nCPU revision\t: 0\n\nprocessor\t: 2\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd04\nCPU revision\t: 0\n\nprocessor\t: 3\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd04\nCPU revision\t: 0\n\nHardware\t: Khadas VIM1S\n",
+      "cpuinfo_status": "third_party_device_dump",
+      "profile_status": "device_dump_reference",
+      "source": "https://github.com/hrw/arm-socs-table/blob/main/cpuinfo-data/amlogic-s905y4",
+      "device_reference": "amlogic-s905y4"
     },
     {
       "key": "amlogic_s912",
       "name": "Amlogic S912",
       "vendor": "Amlogic",
       "gpu_key": "mali_t820_mp3",
-      "cpuinfo": null,
-      "cpuinfo_status": "unavailable",
-      "profile_status": "metadata_only",
-      "source": "https://www.amlogic.com/"
+      "cpuinfo": "processor\t: 0\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 4\n\nprocessor\t: 1\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 4\n\nprocessor\t: 2\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 4\n\nprocessor\t: 3\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 4\n\nprocessor\t: 4\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 4\n\nprocessor\t: 5\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 4\n\nprocessor\t: 6\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 4\n\nprocessor\t: 7\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 4\n",
+      "cpuinfo_status": "third_party_device_dump",
+      "profile_status": "device_dump_reference",
+      "source": "https://github.com/hrw/arm-socs-table/blob/main/cpuinfo-data/amlogic-s912",
+      "device_reference": "amlogic-s912"
     },
     {
       "key": "amlogic_s922x",
       "name": "Amlogic S922X",
       "vendor": "Amlogic",
       "gpu_key": "mali_g52_mp6",
-      "cpuinfo": null,
-      "cpuinfo_status": "unavailable",
-      "profile_status": "metadata_only",
-      "source": "https://www.amlogic.com/"
+      "cpuinfo": "processor\t: 0\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 4\n\nprocessor\t: 1\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 4\n\nprocessor\t: 2\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd09\nCPU revision\t: 2\n\nprocessor\t: 3\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd09\nCPU revision\t: 2\n\nprocessor\t: 4\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd09\nCPU revision\t: 2\n\nprocessor\t: 5\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd09\nCPU revision\t: 2\n",
+      "cpuinfo_status": "third_party_device_dump",
+      "profile_status": "device_dump_reference",
+      "source": "https://github.com/hrw/arm-socs-table/blob/main/cpuinfo-data/amlogic-s922x",
+      "device_reference": "amlogic-s922x"
     },
     {
       "key": "amlogic_s928x",
@@ -3930,20 +3942,22 @@
       "name": "Amlogic A311D",
       "vendor": "Amlogic",
       "gpu_key": "mali_g52_mp4",
-      "cpuinfo": null,
-      "cpuinfo_status": "unavailable",
-      "profile_status": "metadata_only",
-      "source": "https://www.amlogic.com/"
+      "cpuinfo": "processor\t: 0\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 4\n\nprocessor\t: 1\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 4\n\nprocessor\t: 2\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd09\nCPU revision\t: 2\n\nprocessor\t: 3\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd09\nCPU revision\t: 2\n\nprocessor\t: 4\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd09\nCPU revision\t: 2\n\nprocessor\t: 5\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd09\nCPU revision\t: 2\n",
+      "cpuinfo_status": "third_party_device_dump",
+      "profile_status": "device_dump_reference",
+      "source": "https://github.com/hrw/arm-socs-table/blob/main/cpuinfo-data/amlogic-a311d",
+      "device_reference": "amlogic-a311d"
     },
     {
       "key": "amlogic_a311d2",
       "name": "Amlogic A311D2",
       "vendor": "Amlogic",
       "gpu_key": "mali_g52_mp8",
-      "cpuinfo": null,
-      "cpuinfo_status": "unavailable",
-      "profile_status": "metadata_only",
-      "source": "https://www.amlogic.com/"
+      "cpuinfo": "processor\t: 0\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd09\nCPU revision\t: 2\n\nprocessor\t: 1\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd09\nCPU revision\t: 2\n\nprocessor\t: 2\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd09\nCPU revision\t: 2\n\nprocessor\t: 3\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd09\nCPU revision\t: 2\n\nprocessor\t: 4\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 4\n\nprocessor\t: 5\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 4\n\nprocessor\t: 6\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 4\n\nprocessor\t: 7\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd03\nCPU revision\t: 4\n\nHardware\t: Khadas VIM4\n",
+      "cpuinfo_status": "third_party_device_dump",
+      "profile_status": "device_dump_reference",
+      "source": "https://github.com/hrw/arm-socs-table/blob/main/cpuinfo-data/amlogic-a311d2",
+      "device_reference": "amlogic-a311d2"
     },
     {
       "key": "nvidia_tegra2",
