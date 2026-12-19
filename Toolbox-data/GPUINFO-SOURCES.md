@@ -28,8 +28,8 @@ Do not automatically apply every populated string as a verified spoof profile. T
 ## Current coverage
 
 - 166 catalog GPUs.
-- 137 records with renderer reference/candidate strings (previously 3).
-- 29 records without any renderer. These include Xclipse GPUs whose GL_RENDERER uses ANGLE/Vulkan runtime versions and GPU models with no reliable measured output.
+- 142 records with renderer reference/candidate strings (previously 3).
+- 24 records without any renderer. These include Xclipse GPUs whose GL_RENDERER uses ANGLE/Vulkan runtime versions and GPU models with no reliable measured output.
 - ARM entries frequently reuse an officially observed **family renderer** across MP/MC variants. This is not proof of that precise GPU configuration.
 - No fabricated GL version, GPU extension list, clock speed, or vendor serial is included.
 

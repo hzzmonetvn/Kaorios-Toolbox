@@ -2823,14 +2823,18 @@
     {
       "key": "powervr_sgx540",
       "name": "Imagination PowerVR SGX540",
-      "renderer": null,
+      "renderer": "PowerVR SGX 540",
       "vendor": "Imagination Technologies",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "observed_gl_renderer",
+      "profile_status": "renderer_reference",
       "chipsets": [
         "Exynos 3110"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Documented OpenGL ES GL_RENDERER string from a Khronos-conformant device or native device report; exact device/driver still matters."
     },
     {
       "key": "powervr_sgx544mp2",
@@ -2888,50 +2892,66 @@
     {
       "key": "nvidia_tegra_k1_kepler",
       "name": "NVIDIA Tegra K1 Kepler",
-      "renderer": null,
+      "renderer": "NVIDIA Tegra",
       "vendor": "NVIDIA",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "observed_gl_renderer",
+      "profile_status": "renderer_reference",
       "chipsets": [
         "NVIDIA Tegra K1"
-      ]
+      ],
+      "renderer_sources": [
+        "https://wlog.flatlib.jp/2014/10/11/n1731/"
+      ],
+      "renderer_note": "Documented OpenGL ES GL_RENDERER string from a Khronos-conformant device or native device report; exact device/driver still matters."
     },
     {
       "key": "nvidia_tegra_x1_maxwell",
       "name": "NVIDIA Tegra X1 Maxwell",
-      "renderer": null,
+      "renderer": "NVIDIA Tegra",
       "vendor": "NVIDIA",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "observed_gl_renderer",
+      "profile_status": "renderer_reference",
       "chipsets": [
         "NVIDIA Tegra X1"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Documented OpenGL ES GL_RENDERER string from a Khronos-conformant device or native device report; exact device/driver still matters."
     },
     {
       "key": "nvidia_tegra2_ulpf_geforce",
       "name": "NVIDIA Tegra2 Ulpf Geforce",
-      "renderer": null,
+      "renderer": "NVIDIA Tegra",
       "vendor": "NVIDIA",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "observed_gl_renderer",
+      "profile_status": "renderer_reference",
       "chipsets": [
         "NVIDIA Tegra 2"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Documented OpenGL ES GL_RENDERER string from a Khronos-conformant device or native device report; exact device/driver still matters."
     },
     {
       "key": "nvidia_tegra3_geforce",
       "name": "NVIDIA Tegra3 Geforce",
-      "renderer": null,
+      "renderer": "NVIDIA Tegra 3",
       "vendor": "NVIDIA",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "observed_gl_renderer",
+      "profile_status": "renderer_reference",
       "chipsets": [
         "NVIDIA Tegra 3"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Documented OpenGL ES GL_RENDERER string from a Khronos-conformant device or native device report; exact device/driver still matters."
     },
     {
       "key": "nvidia_tegra4_geforce",
