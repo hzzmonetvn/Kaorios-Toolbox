@@ -18,97 +18,121 @@
     {
       "key": "adreno304",
       "name": "Adreno 304",
-      "renderer": null,
+      "renderer": "Adreno (TM) 304",
       "vendor": "Qualcomm",
       "vendor_id": "0x5143",
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "normalized_benchmark_reference",
+      "profile_status": "renderer_example_requires_validation",
       "source": "https://www.qualcomm.com/smartphones/product-list",
       "chipsets": [
         "Snapdragon 205",
         "Snapdragon 208",
         "Snapdragon 210",
         "Snapdragon 212"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/pmndrs/detect-gpu/tree/master/benchmarks"
+      ],
+      "renderer_note": "Renderer name reconstructed from a normalized device benchmark GPU model, exact punctuation not independently captured."
     },
     {
       "key": "adreno305",
       "name": "Adreno 305",
-      "renderer": null,
+      "renderer": "Adreno (TM) 305",
       "vendor": "Qualcomm",
       "vendor_id": "0x5143",
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "normalized_benchmark_reference",
+      "profile_status": "renderer_example_requires_validation",
       "source": "https://www.qualcomm.com/smartphones/product-list",
       "chipsets": [
         "Snapdragon 400"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/pmndrs/detect-gpu/tree/master/benchmarks"
+      ],
+      "renderer_note": "Renderer name reconstructed from a normalized device benchmark GPU model, exact punctuation not independently captured."
     },
     {
       "key": "adreno306",
       "name": "Adreno 306",
-      "renderer": null,
+      "renderer": "Adreno (TM) 306",
       "vendor": "Qualcomm",
       "vendor_id": "0x5143",
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "normalized_benchmark_reference",
+      "profile_status": "renderer_example_requires_validation",
       "source": "https://www.qualcomm.com/smartphones/product-list",
       "chipsets": [
         "Snapdragon 410",
         "Snapdragon 412"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/pmndrs/detect-gpu/tree/master/benchmarks"
+      ],
+      "renderer_note": "Renderer name reconstructed from a normalized device benchmark GPU model, exact punctuation not independently captured."
     },
     {
       "key": "adreno308",
       "name": "Adreno 308",
-      "renderer": null,
+      "renderer": "Adreno (TM) 308",
       "vendor": "Qualcomm",
       "vendor_id": "0x5143",
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "observed_gl_renderer",
+      "profile_status": "renderer_reference",
       "source": "https://www.qualcomm.com/smartphones/product-list",
       "chipsets": [
         "Snapdragon 215",
         "Snapdragon 425",
         "Snapdragon 427"
-      ]
+      ],
+      "renderer_sources": [
+        "https://issues.chromium.org/issues/40114751"
+      ],
+      "renderer_note": "Actual GL_RENDERER captured in a device log or documented by a graphics developer."
     },
     {
       "key": "adreno320",
       "name": "Adreno 320",
-      "renderer": null,
+      "renderer": "Adreno (TM) 320",
       "vendor": "Qualcomm",
       "vendor_id": "0x5143",
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "normalized_benchmark_reference",
+      "profile_status": "renderer_example_requires_validation",
       "source": "https://www.qualcomm.com/smartphones/product-list",
       "chipsets": [
         "Snapdragon 600",
         "Snapdragon 602A"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/pmndrs/detect-gpu/tree/master/benchmarks"
+      ],
+      "renderer_note": "Renderer name reconstructed from a normalized device benchmark GPU model, exact punctuation not independently captured."
     },
     {
       "key": "adreno330",
       "name": "Adreno 330",
-      "renderer": null,
+      "renderer": "Adreno (TM) 330",
       "vendor": "Qualcomm",
       "vendor_id": "0x5143",
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "observed_gl_renderer",
+      "profile_status": "renderer_reference",
       "source": "https://www.qualcomm.com/smartphones/product-list",
       "chipsets": [
         "Snapdragon 800",
         "Snapdragon 801"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/google/skia/blob/main/src/gpu/ganesh/gl/GrGLCaps.cpp"
+      ],
+      "renderer_note": "Actual GL_RENDERER captured in a device log or documented by a graphics developer."
     },
     {
       "key": "adreno405",
       "name": "Adreno 405",
-      "renderer": null,
+      "renderer": "Adreno (TM) 405",
       "vendor": "Qualcomm",
       "vendor_id": "0x5143",
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "normalized_benchmark_reference",
+      "profile_status": "renderer_example_requires_validation",
       "source": "https://www.qualcomm.com/smartphones/product-list",
       "chipsets": [
         "Snapdragon 415",
@@ -116,180 +140,242 @@
         "Snapdragon 615",
         "Snapdragon 616",
         "Snapdragon 617"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/pmndrs/detect-gpu/tree/master/benchmarks"
+      ],
+      "renderer_note": "Renderer name reconstructed from a normalized device benchmark GPU model, exact punctuation not independently captured."
     },
     {
       "key": "adreno418",
       "name": "Adreno 418",
-      "renderer": null,
+      "renderer": "Adreno (TM) 418",
       "vendor": "Qualcomm",
       "vendor_id": "0x5143",
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "cross_referenced_gpu_name",
+      "profile_status": "renderer_example_requires_validation",
       "source": "https://www.qualcomm.com/smartphones/product-list",
       "chipsets": [
         "Snapdragon 808"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/ConfettiFX/The-Forge/blob/master/Common_3/OS/Android/android_gpu.data",
+        "https://github.com/pmndrs/detect-gpu/tree/master/benchmarks"
+      ],
+      "renderer_note": "Android GPU device name, not guaranteed byte-for-byte GLES GL_RENDERER across drivers."
     },
     {
       "key": "adreno420",
       "name": "Adreno 420",
-      "renderer": null,
+      "renderer": "Adreno (TM) 420",
       "vendor": "Qualcomm",
       "vendor_id": "0x5143",
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "normalized_benchmark_reference",
+      "profile_status": "renderer_example_requires_validation",
       "source": "https://www.qualcomm.com/smartphones/product-list",
       "chipsets": [
         "Snapdragon 805"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/pmndrs/detect-gpu/tree/master/benchmarks"
+      ],
+      "renderer_note": "Renderer name reconstructed from a normalized device benchmark GPU model, exact punctuation not independently captured."
     },
     {
       "key": "adreno430",
       "name": "Adreno 430",
-      "renderer": null,
+      "renderer": "Adreno (TM) 430",
       "vendor": "Qualcomm",
       "vendor_id": "0x5143",
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "cross_referenced_gpu_name",
+      "profile_status": "renderer_example_requires_validation",
       "source": "https://www.qualcomm.com/smartphones/product-list",
       "chipsets": [
         "Snapdragon 810"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/ConfettiFX/The-Forge/blob/master/Common_3/OS/Android/android_gpu.data",
+        "https://github.com/pmndrs/detect-gpu/tree/master/benchmarks"
+      ],
+      "renderer_note": "Android GPU device name, not guaranteed byte-for-byte GLES GL_RENDERER across drivers."
     },
     {
       "key": "adreno504",
       "name": "Adreno 504",
-      "renderer": null,
+      "renderer": "Adreno (TM) 504",
       "vendor": "Qualcomm",
       "vendor_id": "0x5143",
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "vulkan_device_name_reference",
+      "profile_status": "renderer_example_requires_validation",
       "source": "https://www.qualcomm.com/smartphones/product-list",
       "chipsets": [
         "Snapdragon 429"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/ConfettiFX/The-Forge/blob/master/Common_3/OS/Android/android_gpu.data"
+      ],
+      "renderer_note": "Android GPU device name, not guaranteed byte-for-byte GLES GL_RENDERER across drivers."
     },
     {
       "key": "adreno505",
       "name": "Adreno 505",
-      "renderer": null,
+      "renderer": "Adreno (TM) 505",
       "vendor": "Qualcomm",
       "vendor_id": "0x5143",
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "cross_referenced_gpu_name",
+      "profile_status": "renderer_example_requires_validation",
       "source": "https://www.qualcomm.com/smartphones/product-list",
       "chipsets": [
         "Snapdragon 430",
         "Snapdragon 435",
         "Snapdragon 439"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/ConfettiFX/The-Forge/blob/master/Common_3/OS/Android/android_gpu.data",
+        "https://github.com/pmndrs/detect-gpu/tree/master/benchmarks"
+      ],
+      "renderer_note": "Android GPU device name, not guaranteed byte-for-byte GLES GL_RENDERER across drivers."
     },
     {
       "key": "adreno506",
       "name": "Adreno 506",
-      "renderer": null,
+      "renderer": "Adreno (TM) 506",
       "vendor": "Qualcomm",
       "vendor_id": "0x5143",
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "cross_referenced_gpu_name",
+      "profile_status": "renderer_example_requires_validation",
       "source": "https://www.qualcomm.com/smartphones/product-list",
       "chipsets": [
         "Snapdragon 450",
         "Snapdragon 625",
         "Snapdragon 626",
         "Snapdragon 632"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/ConfettiFX/The-Forge/blob/master/Common_3/OS/Android/android_gpu.data",
+        "https://github.com/pmndrs/detect-gpu/tree/master/benchmarks"
+      ],
+      "renderer_note": "Android GPU device name, not guaranteed byte-for-byte GLES GL_RENDERER across drivers."
     },
     {
       "key": "adreno508",
       "name": "Adreno 508",
-      "renderer": null,
+      "renderer": "Adreno (TM) 508",
       "vendor": "Qualcomm",
       "vendor_id": "0x5143",
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "cross_referenced_gpu_name",
+      "profile_status": "renderer_example_requires_validation",
       "source": "https://www.qualcomm.com/smartphones/product-list",
       "chipsets": [
         "Snapdragon 630"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/ConfettiFX/The-Forge/blob/master/Common_3/OS/Android/android_gpu.data",
+        "https://github.com/pmndrs/detect-gpu/tree/master/benchmarks"
+      ],
+      "renderer_note": "Android GPU device name, not guaranteed byte-for-byte GLES GL_RENDERER across drivers."
     },
     {
       "key": "adreno509",
       "name": "Adreno 509",
-      "renderer": null,
+      "renderer": "Adreno (TM) 509",
       "vendor": "Qualcomm",
       "vendor_id": "0x5143",
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "cross_referenced_gpu_name",
+      "profile_status": "renderer_example_requires_validation",
       "source": "https://www.qualcomm.com/smartphones/product-list",
       "chipsets": [
         "Snapdragon 636"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/ConfettiFX/The-Forge/blob/master/Common_3/OS/Android/android_gpu.data",
+        "https://github.com/pmndrs/detect-gpu/tree/master/benchmarks"
+      ],
+      "renderer_note": "Android GPU device name, not guaranteed byte-for-byte GLES GL_RENDERER across drivers."
     },
     {
       "key": "adreno510",
       "name": "Adreno 510",
-      "renderer": null,
+      "renderer": "Adreno (TM) 510",
       "vendor": "Qualcomm",
       "vendor_id": "0x5143",
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "cross_referenced_gpu_name",
+      "profile_status": "renderer_example_requires_validation",
       "source": "https://www.qualcomm.com/smartphones/product-list",
       "chipsets": [
         "Snapdragon 650",
         "Snapdragon 652",
         "Snapdragon 653"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/ConfettiFX/The-Forge/blob/master/Common_3/OS/Android/android_gpu.data",
+        "https://github.com/pmndrs/detect-gpu/tree/master/benchmarks"
+      ],
+      "renderer_note": "Android GPU device name, not guaranteed byte-for-byte GLES GL_RENDERER across drivers."
     },
     {
       "key": "adreno512",
       "name": "Adreno 512",
-      "renderer": null,
+      "renderer": "Adreno (TM) 512",
       "vendor": "Qualcomm",
       "vendor_id": "0x5143",
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "cross_referenced_gpu_name",
+      "profile_status": "renderer_example_requires_validation",
       "source": "https://www.qualcomm.com/smartphones/product-list",
       "chipsets": [
         "Snapdragon 660"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/ConfettiFX/The-Forge/blob/master/Common_3/OS/Android/android_gpu.data",
+        "https://github.com/pmndrs/detect-gpu/tree/master/benchmarks"
+      ],
+      "renderer_note": "Android GPU device name, not guaranteed byte-for-byte GLES GL_RENDERER across drivers."
     },
     {
       "key": "adreno530",
       "name": "Adreno 530",
-      "renderer": null,
+      "renderer": "Adreno (TM) 530",
       "vendor": "Qualcomm",
       "vendor_id": "0x5143",
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "cross_referenced_gpu_name",
+      "profile_status": "renderer_example_requires_validation",
       "source": "https://www.qualcomm.com/smartphones/product-list",
       "chipsets": [
         "Snapdragon 820",
         "Snapdragon 821"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/ConfettiFX/The-Forge/blob/master/Common_3/OS/Android/android_gpu.data",
+        "https://github.com/pmndrs/detect-gpu/tree/master/benchmarks"
+      ],
+      "renderer_note": "Android GPU device name, not guaranteed byte-for-byte GLES GL_RENDERER across drivers."
     },
     {
       "key": "adreno540",
       "name": "Adreno 540",
-      "renderer": null,
+      "renderer": "Adreno (TM) 540",
       "vendor": "Qualcomm",
       "vendor_id": "0x5143",
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "cross_referenced_gpu_name",
+      "profile_status": "renderer_example_requires_validation",
       "source": "https://www.qualcomm.com/smartphones/product-list",
       "chipsets": [
         "Snapdragon 835"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/ConfettiFX/The-Forge/blob/master/Common_3/OS/Android/android_gpu.data",
+        "https://github.com/pmndrs/detect-gpu/tree/master/benchmarks"
+      ],
+      "renderer_note": "Android GPU device name, not guaranteed byte-for-byte GLES GL_RENDERER across drivers."
     },
     {
       "key": "adreno610",
       "name": "Adreno 610",
-      "renderer": null,
+      "renderer": "Adreno (TM) 610",
       "vendor": "Qualcomm",
       "vendor_id": "0x5143",
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "cross_referenced_gpu_name",
+      "profile_status": "renderer_example_requires_validation",
       "source": "https://www.qualcomm.com/smartphones/product-list",
       "chipsets": [
         "Snapdragon 460",
@@ -298,7 +384,12 @@
         "Snapdragon 680",
         "Snapdragon 685",
         "Snapdragon 6s 4G Gen 1"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/ConfettiFX/The-Forge/blob/master/Common_3/OS/Android/android_gpu.data",
+        "https://github.com/pmndrs/detect-gpu/tree/master/benchmarks"
+      ],
+      "renderer_note": "Android GPU device name, not guaranteed byte-for-byte GLES GL_RENDERER across drivers."
     },
     {
       "key": "adreno611",
@@ -316,16 +407,21 @@
     {
       "key": "adreno612",
       "name": "Adreno 612",
-      "renderer": null,
+      "renderer": "Adreno (TM) 612",
       "vendor": "Qualcomm",
       "vendor_id": "0x5143",
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "cross_referenced_gpu_name",
+      "profile_status": "renderer_example_requires_validation",
       "source": "https://www.qualcomm.com/smartphones/product-list",
       "chipsets": [
         "Snapdragon 675",
         "Snapdragon 678"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/ConfettiFX/The-Forge/blob/master/Common_3/OS/Android/android_gpu.data",
+        "https://github.com/pmndrs/detect-gpu/tree/master/benchmarks"
+      ],
+      "renderer_note": "Android GPU device name, not guaranteed byte-for-byte GLES GL_RENDERER across drivers."
     },
     {
       "key": "adreno613",
@@ -343,54 +439,69 @@
     {
       "key": "adreno615",
       "name": "Adreno 615",
-      "renderer": null,
+      "renderer": "Adreno (TM) 615",
       "vendor": "Qualcomm",
       "vendor_id": "0x5143",
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "cross_referenced_gpu_name",
+      "profile_status": "renderer_example_requires_validation",
       "source": "https://www.qualcomm.com/smartphones/product-list",
       "chipsets": [
         "Snapdragon 670"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/ConfettiFX/The-Forge/blob/master/Common_3/OS/Android/android_gpu.data",
+        "https://github.com/pmndrs/detect-gpu/tree/master/benchmarks"
+      ],
+      "renderer_note": "Android GPU device name, not guaranteed byte-for-byte GLES GL_RENDERER across drivers."
     },
     {
       "key": "adreno616",
       "name": "Adreno 616",
-      "renderer": null,
+      "renderer": "Adreno (TM) 616",
       "vendor": "Qualcomm",
       "vendor_id": "0x5143",
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "cross_referenced_gpu_name",
+      "profile_status": "renderer_example_requires_validation",
       "source": "https://www.qualcomm.com/smartphones/product-list",
       "chipsets": [
         "Snapdragon 710",
         "Snapdragon 712"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/ConfettiFX/The-Forge/blob/master/Common_3/OS/Android/android_gpu.data",
+        "https://github.com/pmndrs/detect-gpu/tree/master/benchmarks"
+      ],
+      "renderer_note": "Android GPU device name, not guaranteed byte-for-byte GLES GL_RENDERER across drivers."
     },
     {
       "key": "adreno618",
       "name": "Adreno 618",
-      "renderer": null,
+      "renderer": "Adreno (TM) 618",
       "vendor": "Qualcomm",
       "vendor_id": "0x5143",
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "cross_referenced_gpu_name",
+      "profile_status": "renderer_example_requires_validation",
       "source": "https://www.qualcomm.com/smartphones/product-list",
       "chipsets": [
         "Snapdragon 720G",
         "Snapdragon 730",
         "Snapdragon 730G",
         "Snapdragon 732G"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/ConfettiFX/The-Forge/blob/master/Common_3/OS/Android/android_gpu.data",
+        "https://github.com/pmndrs/detect-gpu/tree/master/benchmarks"
+      ],
+      "renderer_note": "Android GPU device name, not guaranteed byte-for-byte GLES GL_RENDERER across drivers."
     },
     {
       "key": "adreno619",
       "name": "Adreno 619",
-      "renderer": null,
+      "renderer": "Adreno (TM) 619",
       "vendor": "Qualcomm",
       "vendor_id": "0x5143",
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "cross_referenced_gpu_name",
+      "profile_status": "renderer_example_requires_validation",
       "source": "https://www.qualcomm.com/smartphones/product-list",
       "chipsets": [
         "Snapdragon 480",
@@ -398,7 +509,12 @@
         "Snapdragon 695",
         "Snapdragon 6s Gen 3",
         "Snapdragon 750G"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/ConfettiFX/The-Forge/blob/master/Common_3/OS/Android/android_gpu.data",
+        "https://github.com/pmndrs/detect-gpu/tree/master/benchmarks"
+      ],
+      "renderer_note": "Android GPU device name, not guaranteed byte-for-byte GLES GL_RENDERER across drivers."
     },
     {
       "key": "adreno619l",
@@ -416,126 +532,169 @@
     {
       "key": "adreno620",
       "name": "Adreno 620",
-      "renderer": null,
+      "renderer": "Adreno (TM) 620",
       "vendor": "Qualcomm",
       "vendor_id": "0x5143",
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "cross_referenced_gpu_name",
+      "profile_status": "renderer_example_requires_validation",
       "source": "https://www.qualcomm.com/smartphones/product-list",
       "chipsets": [
         "Snapdragon 765",
         "Snapdragon 765G",
         "Snapdragon 768G"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/ConfettiFX/The-Forge/blob/master/Common_3/OS/Android/android_gpu.data",
+        "https://github.com/pmndrs/detect-gpu/tree/master/benchmarks"
+      ],
+      "renderer_note": "Android GPU device name, not guaranteed byte-for-byte GLES GL_RENDERER across drivers."
     },
     {
       "key": "adreno630",
       "name": "Adreno 630",
-      "renderer": null,
+      "renderer": "Adreno (TM) 630",
       "vendor": "Qualcomm",
       "vendor_id": "0x5143",
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "cross_referenced_gpu_name",
+      "profile_status": "renderer_example_requires_validation",
       "source": "https://www.qualcomm.com/smartphones/product-list",
       "chipsets": [
         "Snapdragon 845"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/ConfettiFX/The-Forge/blob/master/Common_3/OS/Android/android_gpu.data",
+        "https://github.com/pmndrs/detect-gpu/tree/master/benchmarks"
+      ],
+      "renderer_note": "Android GPU device name, not guaranteed byte-for-byte GLES GL_RENDERER across drivers."
     },
     {
       "key": "adreno640",
       "name": "Adreno 640",
-      "renderer": null,
+      "renderer": "Adreno (TM) 640",
       "vendor": "Qualcomm",
       "vendor_id": "0x5143",
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "cross_referenced_gpu_name",
+      "profile_status": "renderer_example_requires_validation",
       "source": "https://www.qualcomm.com/smartphones/product-list",
       "chipsets": [
         "Snapdragon 855",
         "Snapdragon 860"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/ConfettiFX/The-Forge/blob/master/Common_3/OS/Android/android_gpu.data",
+        "https://github.com/pmndrs/detect-gpu/tree/master/benchmarks"
+      ],
+      "renderer_note": "Android GPU device name, not guaranteed byte-for-byte GLES GL_RENDERER across drivers."
     },
     {
       "key": "adreno642",
       "name": "Adreno 642",
-      "renderer": null,
+      "renderer": "Adreno (TM) 642",
       "vendor": "Qualcomm",
       "vendor_id": "0x5143",
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "vulkan_device_name_reference",
+      "profile_status": "renderer_example_requires_validation",
       "source": "https://www.qualcomm.com/smartphones/product-list",
       "chipsets": [
         "Snapdragon 780G"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/ConfettiFX/The-Forge/blob/master/Common_3/OS/Android/android_gpu.data"
+      ],
+      "renderer_note": "Android GPU device name, not guaranteed byte-for-byte GLES GL_RENDERER across drivers."
     },
     {
       "key": "adreno642l",
       "name": "Adreno 642L",
-      "renderer": null,
+      "renderer": "Adreno (TM) 642L",
       "vendor": "Qualcomm",
       "vendor_id": "0x5143",
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "cross_referenced_gpu_name",
+      "profile_status": "renderer_example_requires_validation",
       "source": "https://www.qualcomm.com/smartphones/product-list",
       "chipsets": [
         "Snapdragon 778G",
         "Snapdragon 782G"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/ConfettiFX/The-Forge/blob/master/Common_3/OS/Android/android_gpu.data",
+        "https://github.com/pmndrs/detect-gpu/tree/master/benchmarks"
+      ],
+      "renderer_note": "Android GPU device name, not guaranteed byte-for-byte GLES GL_RENDERER across drivers."
     },
     {
       "key": "adreno644",
       "name": "Adreno 644",
-      "renderer": null,
+      "renderer": "Adreno (TM) 644",
       "vendor": "Qualcomm",
       "vendor_id": "0x5143",
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "cross_referenced_gpu_name",
+      "profile_status": "renderer_example_requires_validation",
       "source": "https://www.qualcomm.com/smartphones/product-list",
       "chipsets": [
         "Snapdragon 7 Gen 1"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/ConfettiFX/The-Forge/blob/master/Common_3/OS/Android/android_gpu.data",
+        "https://github.com/pmndrs/detect-gpu/tree/master/benchmarks"
+      ],
+      "renderer_note": "Android GPU device name, not guaranteed byte-for-byte GLES GL_RENDERER across drivers."
     },
     {
       "key": "adreno650",
       "name": "Adreno 650",
-      "renderer": null,
+      "renderer": "Adreno (TM) 650",
       "vendor": "Qualcomm",
       "vendor_id": "0x5143",
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "cross_referenced_gpu_name",
+      "profile_status": "renderer_example_requires_validation",
       "source": "https://www.qualcomm.com/smartphones/product-list",
       "chipsets": [
         "Snapdragon 865",
         "Snapdragon 870"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/ConfettiFX/The-Forge/blob/master/Common_3/OS/Android/android_gpu.data",
+        "https://github.com/pmndrs/detect-gpu/tree/master/benchmarks"
+      ],
+      "renderer_note": "Android GPU device name, not guaranteed byte-for-byte GLES GL_RENDERER across drivers."
     },
     {
       "key": "adreno660",
       "name": "Adreno 660",
-      "renderer": null,
+      "renderer": "Adreno (TM) 660",
       "vendor": "Qualcomm",
       "vendor_id": "0x5143",
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "cross_referenced_gpu_name",
+      "profile_status": "renderer_example_requires_validation",
       "source": "https://www.qualcomm.com/smartphones/product-list",
       "chipsets": [
         "Snapdragon 888"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/ConfettiFX/The-Forge/blob/master/Common_3/OS/Android/android_gpu.data",
+        "https://github.com/pmndrs/detect-gpu/tree/master/benchmarks"
+      ],
+      "renderer_note": "Android GPU device name, not guaranteed byte-for-byte GLES GL_RENDERER across drivers."
     },
     {
       "key": "adreno710",
       "name": "Adreno 710",
-      "renderer": null,
+      "renderer": "Adreno (TM) 710",
       "vendor": "Qualcomm",
       "vendor_id": "0x5143",
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "vulkan_device_name_reference",
+      "profile_status": "renderer_example_requires_validation",
       "source": "https://www.qualcomm.com/smartphones/product-list",
       "chipsets": [
         "Snapdragon 6 Gen 1",
         "Snapdragon 6 Gen 3",
         "Snapdragon 7s Gen 2"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/ConfettiFX/The-Forge/blob/master/Common_3/OS/Android/android_gpu.data"
+      ],
+      "renderer_note": "Android GPU device name, not guaranteed byte-for-byte GLES GL_RENDERER across drivers."
     },
     {
       "key": "adreno720",
@@ -566,80 +725,107 @@
     {
       "key": "adreno725",
       "name": "Adreno 725",
-      "renderer": null,
+      "renderer": "Adreno (TM) 725",
       "vendor": "Qualcomm",
       "vendor_id": "0x5143",
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "vulkan_device_name_reference",
+      "profile_status": "renderer_example_requires_validation",
       "source": "https://www.qualcomm.com/smartphones/product-list",
       "chipsets": [
         "Snapdragon 7+ Gen 2"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/ConfettiFX/The-Forge/blob/master/Common_3/OS/Android/android_gpu.data"
+      ],
+      "renderer_note": "Android GPU device name, not guaranteed byte-for-byte GLES GL_RENDERER across drivers."
     },
     {
       "key": "adreno730",
       "name": "Adreno 730",
-      "renderer": null,
+      "renderer": "Adreno (TM) 730",
       "vendor": "Qualcomm",
       "vendor_id": "0x5143",
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "cross_referenced_gpu_name",
+      "profile_status": "renderer_example_requires_validation",
       "source": "https://www.qualcomm.com/smartphones/product-list",
       "chipsets": [
         "Snapdragon 8 Gen 1"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/ConfettiFX/The-Forge/blob/master/Common_3/OS/Android/android_gpu.data",
+        "https://github.com/pmndrs/detect-gpu/tree/master/benchmarks"
+      ],
+      "renderer_note": "Android GPU device name, not guaranteed byte-for-byte GLES GL_RENDERER across drivers."
     },
     {
       "key": "adreno735",
       "name": "Adreno 735",
-      "renderer": null,
+      "renderer": "Adreno (TM) 735",
       "vendor": "Qualcomm",
       "vendor_id": "0x5143",
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "observed_gl_renderer",
+      "profile_status": "renderer_reference",
       "source": "https://www.qualcomm.com/smartphones/product-list",
       "chipsets": [
         "Snapdragon 8s Gen 3"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/mpv-android/mpv-android/issues/996"
+      ],
+      "renderer_note": "Actual GL_RENDERER captured in a device log or documented by a graphics developer."
     },
     {
       "key": "adreno740",
       "name": "Adreno 740",
-      "renderer": null,
+      "renderer": "Adreno (TM) 740",
       "vendor": "Qualcomm",
       "vendor_id": "0x5143",
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "cross_referenced_gpu_name",
+      "profile_status": "renderer_example_requires_validation",
       "source": "https://www.qualcomm.com/smartphones/product-list",
       "chipsets": [
         "Snapdragon 8 Gen 2"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/ConfettiFX/The-Forge/blob/master/Common_3/OS/Android/android_gpu.data",
+        "https://github.com/pmndrs/detect-gpu/tree/master/benchmarks"
+      ],
+      "renderer_note": "Android GPU device name, not guaranteed byte-for-byte GLES GL_RENDERER across drivers."
     },
     {
       "key": "adreno750",
       "name": "Adreno 750",
-      "renderer": null,
+      "renderer": "Adreno (TM) 750",
       "vendor": "Qualcomm",
       "vendor_id": "0x5143",
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "cross_referenced_gpu_name",
+      "profile_status": "renderer_example_requires_validation",
       "source": "https://www.qualcomm.com/smartphones/product-list",
       "chipsets": [
         "Snapdragon 8 Gen 3"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/ConfettiFX/The-Forge/blob/master/Common_3/OS/Android/android_gpu.data",
+        "https://github.com/pmndrs/detect-gpu/tree/master/benchmarks"
+      ],
+      "renderer_note": "Android GPU device name, not guaranteed byte-for-byte GLES GL_RENDERER across drivers."
     },
     {
       "key": "adreno825",
       "name": "Adreno 825",
-      "renderer": null,
+      "renderer": "Adreno (TM) 825",
       "vendor": "Qualcomm",
       "vendor_id": "0x5143",
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "observed_gl_renderer",
+      "profile_status": "renderer_reference",
       "source": "https://www.qualcomm.com/smartphones/product-list",
       "chipsets": [
         "Snapdragon 8s Gen 4"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/ashmerra/wehavephones/issues/17"
+      ],
+      "renderer_note": "Actual GL_RENDERER captured in a device log or documented by a graphics developer."
     },
     {
       "key": "adreno829",
@@ -662,7 +848,12 @@
       "vendor_id": "0x5143",
       "chipsets": [
         "Snapdragon 8 Elite"
-      ]
+      ],
+      "renderer_status": "community_gpu_reference",
+      "renderer_sources": [
+        "https://github.com/pmndrs/detect-gpu/tree/master/benchmarks"
+      ],
+      "renderer_note": "GPU identifier corroborated by mobile benchmark records; not a direct EGL capture in this dataset."
     },
     {
       "key": "adreno840",
@@ -672,7 +863,13 @@
       "vendor_id": "0x5143",
       "chipsets": [
         "Snapdragon 8 Elite Gen 5"
-      ]
+      ],
+      "renderer_status": "observed_gl_renderer",
+      "profile_status": "renderer_reference",
+      "renderer_sources": [
+        "https://issuetracker.google.com/issues/492069793"
+      ],
+      "renderer_note": "Observed OpenGL ES GL_RENDERER in a native Android GPU report."
     },
     {
       "key": "adreno845",
@@ -703,94 +900,119 @@
     {
       "key": "immortalis_g715_mc11",
       "name": "Arm Immortalis-G715 MC11",
-      "renderer": null,
+      "renderer": "Mali-G715-Immortalis MC11",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "normalized_benchmark_reference",
+      "profile_status": "renderer_example_requires_validation",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Dimensity 9200"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/pmndrs/detect-gpu/tree/master/benchmarks"
+      ],
+      "renderer_note": "Specific MC/MP variant present in benchmark records. Case/punctuation are reconstructed from normalized data."
     },
     {
       "key": "immortalis_g720_mc12",
       "name": "Arm Immortalis-G720 MC12 (Dimensity 9400e)",
-      "renderer": null,
+      "renderer": "Mali-G720-Immortalis MC12",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "normalized_benchmark_reference",
+      "profile_status": "renderer_example_requires_validation",
       "chipsets": [
         "Dimensity 9400e",
         "Dimensity 9300"
       ],
-      "source": "https://www.mediatek.com/products/smartphones/mediatek-dimensity-9400e"
+      "source": "https://www.mediatek.com/products/smartphones/mediatek-dimensity-9400e",
+      "renderer_sources": [
+        "https://github.com/pmndrs/detect-gpu/tree/master/benchmarks"
+      ],
+      "renderer_note": "Specific MC/MP variant present in benchmark records. Case/punctuation are reconstructed from normalized data."
     },
     {
       "key": "immortalis_g925_mc11",
       "name": "Arm Immortalis-G925 MC11 (Dimensity 9500s variant)",
-      "renderer": null,
+      "renderer": "Immortalis-G925",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "chipsets": [
         "Dimensity 9500s"
       ],
-      "source": "https://www.mediatek.com/products/smartphones/mediatek-dimensity-9500s"
+      "source": "https://www.mediatek.com/products/smartphones/mediatek-dimensity-9500s",
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "immortalis_g925_mc12",
       "name": "Arm Immortalis-G925 MC12 (Dimensity 9400 / 9400+ / 9500s)",
-      "renderer": null,
+      "renderer": "Mali-G925-Immortalis MC12",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "observed_gl_renderer",
+      "profile_status": "renderer_reference",
       "chipsets": [
         "Dimensity 9400",
         "Dimensity 9400+",
         "Dimensity 9500s"
       ],
-      "source": "https://www.mediatek.com/products/smartphones/mediatek-dimensity-9400"
+      "source": "https://www.mediatek.com/products/smartphones/mediatek-dimensity-9400",
+      "renderer_sources": [
+        "https://github.com/pmndrs/detect-gpu/tree/master/benchmarks",
+        "https://github.com/zenithblue-oss/panvk-kbase-android/blob/main/docs/universal/README.md"
+      ],
+      "renderer_note": "GPU vendor GL renderer captured in an actual device report."
     },
     {
       "key": "immortalis_g925_mc16",
       "name": "Arm Immortalis-G925 MC16",
-      "renderer": null,
+      "renderer": "Immortalis-G925",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Xring O1"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_400_mp1",
       "name": "Arm Mali-400 MP1",
-      "renderer": null,
+      "renderer": "Mali-400 MP",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "MT6572",
         "Allwinner A10",
         "Allwinner A13"
-      ]
+      ],
+      "renderer_sources": [
+        "https://bbs.aw-ol.com/assets/uploads/files/1642774993610-orangepi_pc_h3_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_v3.2.pdf"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_400_mp2",
       "name": "Arm Mali-400 MP2",
-      "renderer": null,
+      "renderer": "Mali-400 MP",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "MT6580",
@@ -805,16 +1027,20 @@
         "Allwinner A33",
         "Allwinner A64",
         "Allwinner H3"
-      ]
+      ],
+      "renderer_sources": [
+        "https://bbs.aw-ol.com/assets/uploads/files/1642774993610-orangepi_pc_h3_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_v3.2.pdf"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_400_mp4",
       "name": "Arm Mali-400 MP4",
-      "renderer": null,
+      "renderer": "Mali-400 MP",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Exynos 3470",
@@ -823,16 +1049,20 @@
         "Exynos 4412",
         "Rockchip RK3066",
         "Rockchip RK3188"
-      ]
+      ],
+      "renderer_sources": [
+        "https://bbs.aw-ol.com/assets/uploads/files/1642774993610-orangepi_pc_h3_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_v3.2.pdf"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_450_mp4",
       "name": "Arm Mali-450 MP4",
-      "renderer": null,
+      "renderer": "Mali-450 MP",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "MT6592",
@@ -840,48 +1070,64 @@
         "Kirin 930",
         "Rockchip RK3328",
         "Allwinner H5"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_450_mp2",
       "name": "Arm Mali-450-MP2",
-      "renderer": null,
+      "renderer": "Mali-450 MP",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Rockchip RK3528",
         "Amlogic S805"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_450_mp3",
       "name": "Arm Mali-450-MP3",
-      "renderer": null,
+      "renderer": "Mali-450 MP",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Amlogic S905"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_450_mp5",
       "name": "Arm Mali-450-MP5",
-      "renderer": null,
+      "renderer": "Mali-450 MP",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Amlogic S905X",
         "Amlogic S905W"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_g1_ultra_mc12",
@@ -895,42 +1141,54 @@
         "Dimensity 9500",
         "Dimensity 9600M"
       ],
-      "source": "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      "source": "https://www.khronos.org/conformance/adopters/conformant-products/opengles",
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Khronos family GL_RENDERER, exact MC configuration not encoded."
     },
     {
       "key": "mali_g2_ultra_nx",
       "name": "Arm Mali-G2 Ultra NX (Dimensity 9600 Pro)",
-      "renderer": null,
+      "renderer": "Mali-G2-Ultra-NX",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "chipsets": [
         "Dimensity 9600 Pro"
       ],
-      "source": "https://www.mediatek.com/products/smartphones/mediatek-dimensity-9600-pro"
+      "source": "https://www.mediatek.com/products/smartphones/mediatek-dimensity-9600-pro",
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_g2_ultra_nx_mc16",
       "name": "Arm Mali-G2 Ultra NX MC16",
-      "renderer": null,
+      "renderer": "Mali-G2-Ultra-NX",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Xring O3"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_g31_mp2",
       "name": "Arm Mali-G31 MP2",
-      "renderer": null,
+      "renderer": "Mali-G31",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Rockchip RK3326",
@@ -941,47 +1199,59 @@
         "Amlogic S905X3",
         "Amlogic S905X4",
         "Amlogic S905Y4"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_g51_mp4",
       "name": "Arm Mali-G51 MP4",
-      "renderer": null,
+      "renderer": "Mali-G51",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Kirin 710",
         "Kirin 710A",
         "Kirin 710F"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_g52_mc2",
       "name": "Arm Mali-G52 MC2",
-      "renderer": null,
+      "renderer": "Mali-G52 MC2",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "normalized_benchmark_reference",
+      "profile_status": "renderer_example_requires_validation",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Helio G88",
         "Helio G91",
         "Helio G92",
         "Rockchip RK3562"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/pmndrs/detect-gpu/tree/master/benchmarks"
+      ],
+      "renderer_note": "Specific MC/MP variant present in benchmark records. Case/punctuation are reconstructed from normalized data."
     },
     {
       "key": "mali_g52_mp2",
       "name": "Arm Mali-G52 MP2",
-      "renderer": null,
+      "renderer": "Mali-G52",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Helio P65",
@@ -994,96 +1264,124 @@
         "T618",
         "Rockchip RK3566",
         "Rockchip RK3568"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_g52_mp4",
       "name": "Arm Mali-G52 MP4",
-      "renderer": null,
+      "renderer": "Mali-G52",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Amlogic A311D"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_g52_mp6",
       "name": "Arm Mali-G52 MP6",
-      "renderer": null,
+      "renderer": "Mali-G52",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Kirin 810",
         "Amlogic S922X"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_g52_mc3",
       "name": "Arm Mali-G52-MC3",
-      "renderer": null,
+      "renderer": "Mali-G52",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Rockchip RK3576"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_g52_mp1",
       "name": "Arm Mali-G52-MP1",
-      "renderer": null,
+      "renderer": "Mali-G52",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Exynos 850"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_g52_mp8",
       "name": "Arm Mali-G52-MP8",
-      "renderer": null,
+      "renderer": "Mali-G52",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Amlogic A311D2"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_g57_mc1",
       "name": "Arm Mali-G57 MC1",
-      "renderer": null,
+      "renderer": "Mali-G57",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Allwinner A523",
         "Allwinner T527"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_g57_mc2",
       "name": "Arm Mali-G57 MC2",
-      "renderer": null,
+      "renderer": "Mali-G57 MC2",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "observed_gl_renderer",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Helio G99+",
@@ -1108,30 +1406,38 @@
         "T8300",
         "T9300",
         "Amlogic S928X"
-      ]
+      ],
+      "renderer_sources": [
+        "https://chromium.googlesource.com/chromium/src/+/refs/heads/main/gpu/config/software_rendering_list.json"
+      ],
+      "renderer_note": "Actual GL_RENDERER captured in a device log or documented by a graphics developer."
     },
     {
       "key": "mali_g57_mc3",
       "name": "Arm Mali-G57 MC3",
-      "renderer": null,
+      "renderer": "Mali-G57 MC3",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "normalized_benchmark_reference",
+      "profile_status": "renderer_example_requires_validation",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Dimensity 600",
         "Dimensity 720"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/pmndrs/detect-gpu/tree/master/benchmarks"
+      ],
+      "renderer_note": "Specific MC/MP variant present in benchmark records. Case/punctuation are reconstructed from normalized data."
     },
     {
       "key": "mali_g57_mc4",
       "name": "Arm Mali-G57 MC4",
-      "renderer": null,
+      "renderer": "Mali-G57",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Dimensity 800",
@@ -1139,29 +1445,37 @@
         "T8100",
         "T820",
         "T9100"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_g57_mc5",
       "name": "Arm Mali-G57 MC5",
-      "renderer": null,
+      "renderer": "Mali-G57",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Dimensity 820"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_g57_mp1",
       "name": "Arm Mali-G57 MP1",
-      "renderer": null,
+      "renderer": "Mali-G57",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "T606",
@@ -1169,58 +1483,74 @@
         "T615",
         "T616",
         "T620"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_g57_mp4",
       "name": "Arm Mali-G57 MP4",
-      "renderer": null,
+      "renderer": "Mali-G57",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "T750",
         "T760",
         "T800"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_g57_mp6",
       "name": "Arm Mali-G57-MP6",
-      "renderer": null,
+      "renderer": "Mali-G57",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Kirin 820"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_g610_mc3",
       "name": "Arm Mali-G610 MC3",
-      "renderer": null,
+      "renderer": "Mali-G610",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Dimensity 1050",
         "Dimensity 7030"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_g610_mc4",
       "name": "Arm Mali-G610 MC4",
-      "renderer": null,
+      "renderer": "Mali-G610",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Dimensity 7200",
@@ -1228,16 +1558,20 @@
         "Dimensity 7350",
         "Rockchip RK3588",
         "Rockchip RK3588S"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_g610_mc6",
       "name": "Arm Mali-G610 MC6",
-      "renderer": null,
+      "renderer": "Mali-G610 MC6",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "normalized_benchmark_reference",
+      "profile_status": "renderer_example_requires_validation",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Dimensity 8000",
@@ -1246,29 +1580,37 @@
         "Dimensity 8200",
         "Dimensity 8200 Ultra",
         "Dimensity 8250"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/pmndrs/detect-gpu/tree/master/benchmarks"
+      ],
+      "renderer_note": "Specific MC/MP variant present in benchmark records. Case/punctuation are reconstructed from normalized data."
     },
     {
       "key": "mali_g615_mc2",
       "name": "Arm Mali-G615 MC2",
-      "renderer": null,
+      "renderer": "Mali-G615",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Dimensity 7360"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_g615_mc6",
       "name": "Arm Mali-G615 MC6",
-      "renderer": null,
+      "renderer": "Mali-G615 MC6",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "normalized_benchmark_reference",
+      "profile_status": "renderer_example_requires_validation",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Dimensity 8350",
@@ -1279,29 +1621,37 @@
         "Dimensity 8300",
         "Dimensity 8300 Ultra",
         "Dimensity 8350 Ultimate"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/pmndrs/detect-gpu/tree/master/benchmarks"
+      ],
+      "renderer_note": "Specific MC/MP variant present in benchmark records. Case/punctuation are reconstructed from normalized data."
     },
     {
       "key": "mali_g68_mc2",
       "name": "Arm Mali-G68 MC2",
-      "renderer": null,
+      "renderer": "Mali-G68",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Exynos 1330"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_g68_mc4",
       "name": "Arm Mali-G68 MC4",
-      "renderer": null,
+      "renderer": "Mali-G68 MC4",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "observed_gl_renderer",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Dimensity 900",
@@ -1309,42 +1659,54 @@
         "Dimensity 930",
         "Dimensity 1080",
         "Dimensity 7050"
-      ]
+      ],
+      "renderer_sources": [
+        "https://chromium.googlesource.com/chromium/src/+/refs/heads/main/gpu/config/software_rendering_list.json"
+      ],
+      "renderer_note": "Actual GL_RENDERER captured in a device log or documented by a graphics developer."
     },
     {
       "key": "mali_g68_mp4",
       "name": "Arm Mali-G68 MP4",
-      "renderer": null,
+      "renderer": "Mali-G68",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Exynos 1280"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_g68_mp5",
       "name": "Arm Mali-G68 MP5",
-      "renderer": null,
+      "renderer": "Mali-G68",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Exynos 1380"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_g71_mp2",
       "name": "Arm Mali-G71 MP2",
-      "renderer": null,
+      "renderer": "Mali-G71",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Helio P23",
@@ -1354,108 +1716,140 @@
         "Exynos 7884B",
         "Exynos 7885",
         "Exynos 7904"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_g71_mp20",
       "name": "Arm Mali-G71 MP20",
-      "renderer": null,
+      "renderer": "Mali-G71",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Exynos 8895"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_g71_mp8",
       "name": "Arm Mali-G71 MP8",
-      "renderer": null,
+      "renderer": "Mali-G71",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Kirin 960"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_g71_mp1",
       "name": "Arm Mali-G71-MP1",
-      "renderer": null,
+      "renderer": "Mali-G71",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Exynos 7872"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_g710_mc10",
       "name": "Arm Mali-G710 MC10",
-      "renderer": null,
+      "renderer": "Mali-G710",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Dimensity 9000"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_g710_mp7",
       "name": "Arm Mali-G710 MP7",
-      "renderer": null,
+      "renderer": "Mali-G710",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Tensor G2"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_g715_mc7",
       "name": "Arm Mali-G715 MC7",
-      "renderer": null,
+      "renderer": "Mali-G715",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Tensor G3",
         "Tensor G4"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_g72_mp12",
       "name": "Arm Mali-G72 MP12",
-      "renderer": null,
+      "renderer": "Mali-G72",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Kirin 970"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_g72_mp3",
       "name": "Arm Mali-G72 MP3",
-      "renderer": null,
+      "renderer": "Mali-G72 MP3",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "normalized_benchmark_reference",
+      "profile_status": "renderer_example_requires_validation",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Helio P60",
@@ -1464,44 +1858,56 @@
         "Exynos 9609",
         "Exynos 9610",
         "Exynos 9611"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/pmndrs/detect-gpu/tree/master/benchmarks"
+      ],
+      "renderer_note": "Specific MC/MP variant present in benchmark records. Case/punctuation are reconstructed from normalized data."
     },
     {
       "key": "mali_g720_mc7",
       "name": "Arm Mali-G720 MC7",
-      "renderer": null,
+      "renderer": "Mali-G720",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Dimensity 8400",
         "Dimensity 8400 Ultra",
         "Dimensity 8450"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_g720_mc8",
       "name": "Arm Mali-G720 MC8 (Dimensity 8500)",
-      "renderer": null,
+      "renderer": "Mali-G720",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "chipsets": [
         "Dimensity 8500"
       ],
-      "source": "https://www.mediatek.com/products/smartphones/mediatek-dimensity-8500"
+      "source": "https://www.mediatek.com/products/smartphones/mediatek-dimensity-8500",
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_g76_mc4",
       "name": "Arm Mali-G76 MC4",
-      "renderer": null,
+      "renderer": "Mali-G76 MC4",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "normalized_benchmark_reference",
+      "profile_status": "renderer_example_requires_validation",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Helio G90",
@@ -1509,70 +1915,90 @@
         "Helio G95",
         "MT6779",
         "MT6785"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/pmndrs/detect-gpu/tree/master/benchmarks"
+      ],
+      "renderer_note": "Specific MC/MP variant present in benchmark records. Case/punctuation are reconstructed from normalized data."
     },
     {
       "key": "mali_g76_mp10",
       "name": "Arm Mali-G76 MP10",
-      "renderer": null,
+      "renderer": "Mali-G76",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Kirin 980"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_g76_mp16",
       "name": "Arm Mali-G76 MP16",
-      "renderer": null,
+      "renderer": "Mali-G76",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Kirin 990",
         "Kirin 990 5G"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_g76_mp5",
       "name": "Arm Mali-G76 MP5",
-      "renderer": null,
+      "renderer": "Mali-G76",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Exynos 880",
         "Exynos 980"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_g77_mc7",
       "name": "Arm Mali-G77 MC7",
-      "renderer": null,
+      "renderer": "Mali-G77",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Dimensity 1000L"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_g77_mc9",
       "name": "Arm Mali-G77 MC9",
-      "renderer": null,
+      "renderer": "Mali-G77 MC9",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "observed_gl_renderer",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Dimensity 1000",
@@ -1580,174 +2006,226 @@
         "Dimensity 1200",
         "Dimensity 1200 AI",
         "Dimensity 1300"
-      ]
+      ],
+      "renderer_sources": [
+        "https://chromium.googlesource.com/chromium/src/+/refs/heads/main/gpu/config/software_rendering_list.json"
+      ],
+      "renderer_note": "Actual GL_RENDERER captured in a device log or documented by a graphics developer."
     },
     {
       "key": "mali_g77_mp11",
       "name": "Arm Mali-G77 MP11",
-      "renderer": null,
+      "renderer": "Mali-G77",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Exynos 990"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_g77_mp7",
       "name": "Arm Mali-G77 MP7",
-      "renderer": null,
+      "renderer": "Mali-G77",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Kirin 985"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_g78_mp10",
       "name": "Arm Mali-G78 MP10",
-      "renderer": null,
+      "renderer": "Mali-G78",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Exynos 1080"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_g78_mp14",
       "name": "Arm Mali-G78 MP14",
-      "renderer": null,
+      "renderer": "Mali-G78",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Exynos 2100"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_g78_mp20",
       "name": "Arm Mali-G78 MP20",
-      "renderer": null,
+      "renderer": "Mali-G78",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Tensor G1"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_g78_mp24",
       "name": "Arm Mali-G78 MP24",
-      "renderer": null,
+      "renderer": "Mali-G78",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Kirin 9000"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_g78_mp22",
       "name": "Arm Mali-G78-MP22",
-      "renderer": null,
+      "renderer": "Mali-G78",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Kirin 9000E"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_t604_mp4",
       "name": "Arm Mali-T604-MP4",
-      "renderer": null,
+      "renderer": "Mali-T604 MP4",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "normalized_benchmark_reference",
+      "profile_status": "renderer_example_requires_validation",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Exynos 5250"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/pmndrs/detect-gpu/tree/master/benchmarks"
+      ],
+      "renderer_note": "Specific MC/MP variant present in benchmark records. Case/punctuation are reconstructed from normalized data."
     },
     {
       "key": "mali_t624_mp4",
       "name": "Arm Mali-T624-MP4",
-      "renderer": null,
+      "renderer": "Mali-T624 MP4",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "normalized_benchmark_reference",
+      "profile_status": "renderer_example_requires_validation",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Exynos 5260"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/pmndrs/detect-gpu/tree/master/benchmarks"
+      ],
+      "renderer_note": "Specific MC/MP variant present in benchmark records. Case/punctuation are reconstructed from normalized data."
     },
     {
       "key": "mali_t628_mp4",
       "name": "Arm Mali-T628-MP4",
-      "renderer": null,
+      "renderer": "Mali-T628",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Kirin 935"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_t628_mp6",
       "name": "Arm Mali-T628-MP6",
-      "renderer": null,
+      "renderer": "Mali-T628 MP6",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "normalized_benchmark_reference",
+      "profile_status": "renderer_example_requires_validation",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Exynos 5420",
         "Exynos 5422",
         "Exynos 5430"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/pmndrs/detect-gpu/tree/master/benchmarks"
+      ],
+      "renderer_note": "Specific MC/MP variant present in benchmark records. Case/punctuation are reconstructed from normalized data."
     },
     {
       "key": "mali_t720_mp1",
       "name": "Arm Mali-T720-MP1",
-      "renderer": null,
+      "renderer": "Mali-T720",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Exynos 3475"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_t720_mp2",
       "name": "Arm Mali-T720-MP2",
-      "renderer": null,
+      "renderer": "Mali-T720",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "MT6735",
@@ -1755,222 +2233,286 @@
         "Exynos 7570",
         "Exynos 7580",
         "Allwinner H6"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_t720_mp4",
       "name": "Arm Mali-T720-MP4",
-      "renderer": null,
+      "renderer": "Mali-T720",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "MT6753"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_t760_mp2",
       "name": "Arm Mali-T760-MP2",
-      "renderer": null,
+      "renderer": "Mali-T760",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "MT6752"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_t760_mp4",
       "name": "Arm Mali-T760-MP4",
-      "renderer": null,
+      "renderer": "Mali-T760",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Rockchip RK3288"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_t760_mp6",
       "name": "Arm Mali-T760-MP6",
-      "renderer": null,
+      "renderer": "Mali-T760 MP6",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "normalized_benchmark_reference",
+      "profile_status": "renderer_example_requires_validation",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Exynos 5433"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/pmndrs/detect-gpu/tree/master/benchmarks"
+      ],
+      "renderer_note": "Specific MC/MP variant present in benchmark records. Case/punctuation are reconstructed from normalized data."
     },
     {
       "key": "mali_t760_mp8",
       "name": "Arm Mali-T760-MP8",
-      "renderer": null,
+      "renderer": "Mali-T760 MP8",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "normalized_benchmark_reference",
+      "profile_status": "renderer_example_requires_validation",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Exynos 7420"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/pmndrs/detect-gpu/tree/master/benchmarks"
+      ],
+      "renderer_note": "Specific MC/MP variant present in benchmark records. Case/punctuation are reconstructed from normalized data."
     },
     {
       "key": "mali_t820_mp1",
       "name": "Arm Mali-T820-MP1",
-      "renderer": null,
+      "renderer": "Mali-T820",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "SC7731E",
         "SC9832E",
         "SC9850"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_t820_mp2",
       "name": "Arm Mali-T820-MP2",
-      "renderer": null,
+      "renderer": "Mali-T820",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "SC9853I"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_t820_mp3",
       "name": "Arm Mali-T820-MP3",
-      "renderer": null,
+      "renderer": "Mali-T820",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Amlogic S912"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_t830_mp1",
       "name": "Arm Mali-T830-MP1",
-      "renderer": null,
+      "renderer": "Mali-T830",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Exynos 7870"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_t830_mp2",
       "name": "Arm Mali-T830-MP2",
-      "renderer": null,
+      "renderer": "Mali-T830",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Kirin 650",
         "Kirin 655",
         "Kirin 658",
         "Kirin 659"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_t830_mp3",
       "name": "Arm Mali-T830-MP3",
-      "renderer": null,
+      "renderer": "Mali-T830",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Exynos 7880"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_t860_mp2",
       "name": "Arm Mali-T860-MP2",
-      "renderer": null,
+      "renderer": "Mali-T860 MP2",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "normalized_benchmark_reference",
+      "profile_status": "renderer_example_requires_validation",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Helio P10",
         "Helio P18",
         "MT6750",
         "MT6755"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/pmndrs/detect-gpu/tree/master/benchmarks"
+      ],
+      "renderer_note": "Specific MC/MP variant present in benchmark records. Case/punctuation are reconstructed from normalized data."
     },
     {
       "key": "mali_t860_mp4",
       "name": "Arm Mali-T860-MP4",
-      "renderer": null,
+      "renderer": "Mali-T860",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "khronos_family_reference",
+      "profile_status": "renderer_reference",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Rockchip RK3399",
         "Rockchip RK3399Pro"
-      ]
+      ],
+      "renderer_sources": [
+        "https://www.khronos.org/conformance/adopters/conformant-products/opengles"
+      ],
+      "renderer_note": "Published GL_RENDERER for a GPU family, not a verified individual MC/MP-core-count profile; on-device renderer can differ."
     },
     {
       "key": "mali_t880_mp12",
       "name": "Arm Mali-T880-MP12",
-      "renderer": null,
+      "renderer": "Mali-T880 MP12",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "normalized_benchmark_reference",
+      "profile_status": "renderer_example_requires_validation",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Exynos 8890"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/pmndrs/detect-gpu/tree/master/benchmarks"
+      ],
+      "renderer_note": "Specific MC/MP variant present in benchmark records. Case/punctuation are reconstructed from normalized data."
     },
     {
       "key": "mali_t880_mp2",
       "name": "Arm Mali-T880-MP2",
-      "renderer": null,
+      "renderer": "Mali-T880 MP2",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "normalized_benchmark_reference",
+      "profile_status": "renderer_example_requires_validation",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Helio P20",
         "Helio P25",
         "MT6757"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/pmndrs/detect-gpu/tree/master/benchmarks"
+      ],
+      "renderer_note": "Specific MC/MP variant present in benchmark records. Case/punctuation are reconstructed from normalized data."
     },
     {
       "key": "mali_t880_mp4",
       "name": "Arm Mali-T880-MP4",
-      "renderer": null,
+      "renderer": "Mali-T880 MP4",
       "vendor": "ARM",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "normalized_benchmark_reference",
+      "profile_status": "renderer_example_requires_validation",
       "source": "https://www.arm.com/products/silicon-ip-multimedia/graphics-and-gaming",
       "chipsets": [
         "Helio X20",
@@ -1980,7 +2522,11 @@
         "MT6797",
         "Kirin 950",
         "Kirin 955"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/pmndrs/detect-gpu/tree/master/benchmarks"
+      ],
+      "renderer_note": "Specific MC/MP variant present in benchmark records. Case/punctuation are reconstructed from normalized data."
     },
     {
       "key": "xclipse530",
@@ -2027,12 +2573,19 @@
       "renderer": null,
       "vendor": "Samsung",
       "vendor_id": null,
-      "renderer_status": "unverified",
+      "renderer_status": "driver_specific_angle_renderer",
       "profile_status": "metadata_only",
       "source": "https://semiconductor.samsung.com/processor/mobile-processor/",
       "chipsets": [
         "Exynos 2200"
-      ]
+      ],
+      "renderer_examples": [
+        "ANGLE (Samsung Xclipse 920) on Vulkan 1.1.179"
+      ],
+      "renderer_sources": [
+        "https://chromium.googlesource.com/chromium/src/+/refs/heads/main/gpu/config/gpu_control_list_testing.json"
+      ],
+      "renderer_note": "Driver-version-dependent ANGLE renderer example only; deliberately not applied as one universal static GL_RENDERER."
     },
     {
       "key": "xclipse940",
@@ -2040,13 +2593,20 @@
       "renderer": null,
       "vendor": "Samsung",
       "vendor_id": null,
-      "renderer_status": "unverified",
+      "renderer_status": "driver_specific_angle_renderer",
       "profile_status": "metadata_only",
       "source": "https://semiconductor.samsung.com/processor/mobile-processor/",
       "chipsets": [
         "Exynos 2400",
         "Exynos 2400e"
-      ]
+      ],
+      "renderer_examples": [
+        "ANGLE (Samsung Xclipse 940) on Vulkan 1.3.264"
+      ],
+      "renderer_sources": [
+        "https://bugzilla.mozilla.org/show_bug.cgi?id=1940933"
+      ],
+      "renderer_note": "Driver-version-dependent ANGLE renderer example only; deliberately not applied as one universal static GL_RENDERER."
     },
     {
       "key": "xclipse950",
@@ -2118,48 +2678,62 @@
     {
       "key": "powervr_g6110",
       "name": "Imagination PowerVR G6110",
-      "renderer": null,
+      "renderer": "PowerVR Rogue G6110",
       "vendor": "Imagination Technologies",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "cross_referenced_gpu_name",
+      "profile_status": "renderer_example_requires_validation",
       "chipsets": [
         "Rockchip RK3368"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/ConfettiFX/The-Forge/blob/master/Common_3/OS/Android/android_gpu.data",
+        "https://github.com/pmndrs/detect-gpu/tree/master/benchmarks"
+      ],
+      "renderer_note": "PowerVR model observed in device GPU inventory and/or normalized Android benchmark data; EGL/ANGLE GL_RENDERER can vary."
     },
     {
       "key": "powervr_g6200",
       "name": "Imagination PowerVR G6200",
-      "renderer": null,
+      "renderer": "PowerVR Rogue G6200",
       "vendor": "Imagination Technologies",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "normalized_benchmark_reference",
+      "profile_status": "renderer_example_requires_validation",
       "chipsets": [
         "Helio X10",
         "MT6595"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/pmndrs/detect-gpu/tree/master/benchmarks"
+      ],
+      "renderer_note": "PowerVR model observed in device GPU inventory and/or normalized Android benchmark data; EGL/ANGLE GL_RENDERER can vary."
     },
     {
       "key": "powervr_ge8100",
       "name": "Imagination PowerVR GE8100",
-      "renderer": null,
+      "renderer": "PowerVR Rogue GE8100",
       "vendor": "Imagination Technologies",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "cross_referenced_gpu_name",
+      "profile_status": "renderer_example_requires_validation",
       "chipsets": [
         "MT6739"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/ConfettiFX/The-Forge/blob/master/Common_3/OS/Android/android_gpu.data",
+        "https://github.com/pmndrs/detect-gpu/tree/master/benchmarks"
+      ],
+      "renderer_note": "PowerVR model observed in device GPU inventory and/or normalized Android benchmark data; EGL/ANGLE GL_RENDERER can vary."
     },
     {
       "key": "powervr_ge8300",
       "name": "Imagination PowerVR GE8300",
-      "renderer": null,
+      "renderer": "PowerVR Rogue GE8300",
       "vendor": "Imagination Technologies",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "observed_gl_renderer",
+      "profile_status": "renderer_reference",
       "chipsets": [
         "Helio A10",
         "Helio A20",
@@ -2167,16 +2741,20 @@
         "MT6761",
         "T310",
         "Allwinner A133"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/google/skia/blob/main/src/gpu/ganesh/gl/GrGLCaps.cpp"
+      ],
+      "renderer_note": "Actual GL_RENDERER captured in a device log or documented by a graphics developer."
     },
     {
       "key": "powervr_ge8320",
       "name": "Imagination PowerVR GE8320",
-      "renderer": null,
+      "renderer": "PowerVR Rogue GE8320",
       "vendor": "Imagination Technologies",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "observed_gl_renderer",
+      "profile_status": "renderer_reference",
       "chipsets": [
         "Helio A25",
         "Helio P22",
@@ -2188,34 +2766,46 @@
         "Helio G50",
         "MT6762",
         "MT6765"
-      ]
+      ],
+      "renderer_sources": [
+        "https://chromium.googlesource.com/chromium/src/+/c1d1f3d35076558f6357fabc3e73d637d7c6106c"
+      ],
+      "renderer_note": "Actual GL_RENDERER captured in a device log or documented by a graphics developer."
     },
     {
       "key": "powervr_ge8322",
       "name": "Imagination PowerVR GE8322",
-      "renderer": null,
+      "renderer": "PowerVR Rogue GE8322",
       "vendor": "Imagination Technologies",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "vulkan_device_name_reference",
+      "profile_status": "renderer_example_requires_validation",
       "chipsets": [
         "SC9863A",
         "SC9863A1"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/ConfettiFX/The-Forge/blob/master/Common_3/OS/Android/android_gpu.data"
+      ],
+      "renderer_note": "PowerVR model observed in device GPU inventory and/or normalized Android benchmark data; EGL/ANGLE GL_RENDERER can vary."
     },
     {
       "key": "powervr_gm9446",
       "name": "Imagination PowerVR GM9446",
-      "renderer": null,
+      "renderer": "PowerVR Rogue GM9446",
       "vendor": "Imagination Technologies",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "vulkan_device_name_reference",
+      "profile_status": "renderer_example_requires_validation",
       "chipsets": [
         "Helio P90",
         "Helio P95",
         "T710"
-      ]
+      ],
+      "renderer_sources": [
+        "https://github.com/ConfettiFX/The-Forge/blob/master/Common_3/OS/Android/android_gpu.data"
+      ],
+      "renderer_note": "PowerVR model observed in device GPU inventory and/or normalized Android benchmark data; EGL/ANGLE GL_RENDERER can vary."
     },
     {
       "key": "powervr_gt7400",
@@ -2245,15 +2835,19 @@
     {
       "key": "powervr_sgx544mp2",
       "name": "Imagination PowerVR SGX544MP2",
-      "renderer": null,
+      "renderer": "PowerVR SGX 544MP2",
       "vendor": "Imagination Technologies",
       "vendor_id": null,
-      "renderer_status": "unverified",
-      "profile_status": "metadata_only",
+      "renderer_status": "observed_gl_renderer",
+      "profile_status": "renderer_reference",
       "chipsets": [
         "Allwinner A31",
         "Allwinner A83T"
-      ]
+      ],
+      "renderer_sources": [
+        "https://dench.flatlib.jp/opengl/cpugpu"
+      ],
+      "renderer_note": "Actual GL_RENDERER captured in a device log or documented by a graphics developer."
     },
     {
       "key": "powervr_sgx544mp3",
@@ -2353,5 +2947,5 @@
     }
   ],
   "updated_at": "2026-12-19",
-  "notes": "renderer=null means GPU model catalog metadata only; it must NOT be used as an exact GL_RENDERER override. GPU model and OpenGL renderer are distinct; actual renderer strings depend on devices and drivers."
+  "notes": "renderer is a device/driver-specific OpenGL ES string, not a generic GPU spec. renderer_status and renderer_sources distinguish observed GLES output, Khronos family strings, Vulkan names and benchmark-normalized candidates. Only observed_gl_renderer and Khronos family references have direct GL provenance; other renderer values are candidates that need verification on target firmware. Xclipse ANGLE examples remain non-applicable examples. renderer=null is metadata only."
 }
