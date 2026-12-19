@@ -1277,10 +1277,11 @@
       "name": "MediaTek MT6779",
       "vendor": "MediaTek",
       "gpu_key": "mali_g76_mc4",
-      "cpuinfo": null,
-      "cpuinfo_status": "unavailable",
-      "profile_status": "metadata_only",
-      "source": "https://www.mediatek.com/products/smartphones"
+      "cpuinfo": "processor       : 0\nBogoMIPS        : 26.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd05\nCPU revision    : 0\n\nprocessor       : 1\nBogoMIPS        : 26.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd05\nCPU revision    : 0\n\nprocessor       : 2\nBogoMIPS        : 26.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd05\nCPU revision    : 0\n\nprocessor       : 3\nBogoMIPS        : 26.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd05\nCPU revision    : 0\n\nprocessor       : 4\nBogoMIPS        : 26.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd05\nCPU revision    : 0\n\nprocessor       : 5\nBogoMIPS        : 26.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd05\nCPU revision    : 0\n\nprocessor       : 6\nBogoMIPS        : 26.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x3\nCPU part        : 0xd0a\nCPU revision    : 0\n\nprocessor       : 7\nBogoMIPS        : 26.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x3\nCPU part        : 0xd0a\nCPU revision    : 0\n\nHardware        : MT6779V/CV\nHardware        : MT6779V/CV\n",
+      "cpuinfo_status": "third_party_device_dump",
+      "profile_status": "device_dump_reference",
+      "source": "https://github.com/hrw/arm-socs-table/blob/main/cpuinfo-data/mediatek-mt6779v",
+      "device_reference": "mediatek-mt6779v"
     },
     {
       "key": "mt6785",
@@ -1478,10 +1479,11 @@
       "name": "MediaTek Helio P95",
       "vendor": "MediaTek",
       "gpu_key": "powervr_gm9446",
-      "cpuinfo": null,
-      "cpuinfo_status": "unavailable",
-      "profile_status": "metadata_only",
-      "source": "https://www.mediatek.com/products/smartphones"
+      "cpuinfo": "processor       : 0\nBogoMIPS        : 26.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd05\nCPU revision    : 0\n\nprocessor       : 1\nBogoMIPS        : 26.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd05\nCPU revision    : 0\n\nprocessor       : 2\nBogoMIPS        : 26.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd05\nCPU revision    : 0\n\nprocessor       : 3\nBogoMIPS        : 26.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd05\nCPU revision    : 0\n\nprocessor       : 4\nBogoMIPS        : 26.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd05\nCPU revision    : 0\n\nprocessor       : 5\nBogoMIPS        : 26.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd05\nCPU revision    : 0\n\nprocessor       : 6\nBogoMIPS        : 26.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x3\nCPU part        : 0xd0a\nCPU revision    : 0\n\nprocessor       : 7\nBogoMIPS        : 26.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x3\nCPU part        : 0xd0a\nCPU revision    : 0\n\nHardware        : MT6779V/CV\nHardware        : MT6779V/CV\n",
+      "cpuinfo_status": "third_party_device_dump",
+      "profile_status": "device_dump_reference",
+      "source": "https://github.com/hrw/arm-socs-table/blob/main/cpuinfo-data/mediatek-mt6779v",
+      "device_reference": "mediatek-mt6779v"
     },
     {
       "key": "helio_g25",
@@ -1538,10 +1540,11 @@
       "name": "MediaTek Helio G70",
       "vendor": "MediaTek",
       "gpu_key": "mali_g52_mp2",
-      "cpuinfo": null,
-      "cpuinfo_status": "unavailable",
-      "profile_status": "metadata_only",
-      "source": "https://www.mediatek.com/products/smartphones"
+      "cpuinfo": "processor       : 0\nBogoMIPS        : 26.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp asimddp sha512 ssbs\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd05\nCPU revision    : 0\n\nprocessor       : 1\nBogoMIPS        : 26.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp asimddp sha512 ssbs\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd05\nCPU revision    : 0\n\nprocessor       : 2\nBogoMIPS        : 26.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp asimddp sha512 ssbs\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd05\nCPU revision    : 0\n\nprocessor       : 3\nBogoMIPS        : 26.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp asimddp sha512 ssbs\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd05\nCPU revision    : 0\n\nprocessor       : 4\nBogoMIPS        : 26.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp asimddp sha512 ssbs\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd05\nCPU revision    : 0\n\nprocessor       : 5\nBogoMIPS        : 26.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp asimddp sha512 ssbs\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd05\nCPU revision    : 0\n\nprocessor       : 6\nBogoMIPS        : 26.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp asimddp sha512 ssbs\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x3\nCPU part        : 0xd0a\nCPU revision    : 1\n\nprocessor       : 7\nBogoMIPS        : 26.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp asimddp sha512 ssbs\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x3\nCPU part        : 0xd0a\nCPU revision    : 1\n\nHardware        : MT6769V/CB\n",
+      "cpuinfo_status": "third_party_device_dump",
+      "profile_status": "device_dump_reference",
+      "source": "https://github.com/hrw/arm-socs-table/blob/main/cpuinfo-data/mediatek-helio-g70-mt6769v-cb",
+      "device_reference": "mediatek-helio-g70-mt6769v-cb"
     },
     {
       "key": "helio_g80",
@@ -1558,10 +1561,11 @@
       "name": "MediaTek Helio G85",
       "vendor": "MediaTek",
       "gpu_key": "mali_g52_mp2",
-      "cpuinfo": null,
-      "cpuinfo_status": "unavailable",
-      "profile_status": "metadata_only",
-      "source": "https://www.mediatek.com/products/smartphones"
+      "cpuinfo": "processor       : 0\nBogoMIPS        : 26.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd05\nCPU revision    : 0\n\nprocessor       : 1\nBogoMIPS        : 26.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd05\nCPU revision    : 0\n\nprocessor       : 2\nBogoMIPS        : 26.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd05\nCPU revision    : 0\n\nprocessor       : 3\nBogoMIPS        : 26.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd05\nCPU revision    : 0\n\nprocessor       : 4\nBogoMIPS        : 26.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd05\nCPU revision    : 0\n\nprocessor       : 5\nBogoMIPS        : 26.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd05\nCPU revision    : 0\n\nprocessor       : 6\nBogoMIPS        : 26.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x3\nCPU part        : 0xd0a\nCPU revision    : 1\n\nprocessor       : 7\nBogoMIPS        : 26.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x3\nCPU part        : 0xd0a\nCPU revision    : 1\n",
+      "cpuinfo_status": "third_party_device_dump",
+      "profile_status": "device_dump_reference",
+      "source": "https://github.com/hrw/arm-socs-table/blob/main/cpuinfo-data/mediatek-helio-g85",
+      "device_reference": "mediatek-helio-g85"
     },
     {
       "key": "helio_g88",
@@ -1618,20 +1622,22 @@
       "name": "MediaTek Helio G90T",
       "vendor": "MediaTek",
       "gpu_key": "mali_g76_mc4",
-      "cpuinfo": null,
-      "cpuinfo_status": "unavailable",
-      "profile_status": "metadata_only",
-      "source": "https://www.mediatek.com/products/smartphones"
+      "cpuinfo": "processor       : 0\nBogoMIPS        : 26.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd05\nCPU revision    : 0\n\nprocessor       : 1\nBogoMIPS        : 26.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd05\nCPU revision    : 0\n\nprocessor       : 2\nBogoMIPS        : 26.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd05\nCPU revision    : 0\n\nprocessor       : 3\nBogoMIPS        : 26.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd05\nCPU revision    : 0\n\nprocessor       : 4\nBogoMIPS        : 26.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd05\nCPU revision    : 0\n\nprocessor       : 5\nBogoMIPS        : 26.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd05\nCPU revision    : 0\n\nprocessor       : 6\nBogoMIPS        : 26.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x3\nCPU part        : 0xd0b\nCPU revision    : 0\n\nprocessor       : 7\nBogoMIPS        : 26.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x3\nCPU part        : 0xd0b\nCPU revision    : 0\n\nHardware        : MT6785\n",
+      "cpuinfo_status": "third_party_device_dump",
+      "profile_status": "device_dump_reference",
+      "source": "https://github.com/hrw/arm-socs-table/blob/main/cpuinfo-data/mediatek-helio-g90t",
+      "device_reference": "mediatek-helio-g90t"
     },
     {
       "key": "helio_g95",
       "name": "MediaTek Helio G95",
       "vendor": "MediaTek",
       "gpu_key": "mali_g76_mc4",
-      "cpuinfo": null,
-      "cpuinfo_status": "unavailable",
-      "profile_status": "metadata_only",
-      "source": "https://www.mediatek.com/products/smartphones"
+      "cpuinfo": "processor    : 0\nBogoMIPS    : 26.00\nFeatures    : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer    : 0x41\nCPU architecture: 8\nCPU variant    : 0x1\nCPU part    : 0xd05\nCPU revision    : 0\n\nprocessor    : 1\nBogoMIPS    : 26.00\nFeatures    : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer    : 0x41\nCPU architecture: 8\nCPU variant    : 0x1\nCPU part    : 0xd05\nCPU revision    : 0\n\nprocessor    : 2\nBogoMIPS    : 26.00\nFeatures    : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer    : 0x41\nCPU architecture: 8\nCPU variant    : 0x1\nCPU part    : 0xd05\nCPU revision    : 0\n\nprocessor    : 3\nBogoMIPS    : 26.00\nFeatures    : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer    : 0x41\nCPU architecture: 8\nCPU variant    : 0x1\nCPU part    : 0xd05\nCPU revision    : 0\n\nprocessor    : 4\nBogoMIPS    : 26.00\nFeatures    : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer    : 0x41\nCPU architecture: 8\nCPU variant    : 0x1\nCPU part    : 0xd05\nCPU revision    : 0\n\nprocessor    : 5\nBogoMIPS    : 26.00\nFeatures    : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer    : 0x41\nCPU architecture: 8\nCPU variant    : 0x1\nCPU part    : 0xd05\nCPU revision    : 0\n\nprocessor    : 6\nBogoMIPS    : 26.00\nFeatures    : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer    : 0x41\nCPU architecture: 8\nCPU variant    : 0x3\nCPU part    : 0xd0b\nCPU revision    : 0\n\nprocessor    : 7\nBogoMIPS    : 26.00\nFeatures    : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer    : 0x41\nCPU architecture: 8\nCPU variant    : 0x3\nCPU part    : 0xd0b\nCPU revision    : 0\n\nHardware    : MT6785V/CD\n",
+      "cpuinfo_status": "third_party_device_dump",
+      "profile_status": "device_dump_reference",
+      "source": "https://github.com/hrw/arm-socs-table/blob/main/cpuinfo-data/realme-7",
+      "device_reference": "realme-7"
     },
     {
       "key": "helio_g96",
@@ -1958,10 +1964,11 @@
       "name": "MediaTek Dimensity 1200 AI",
       "vendor": "MediaTek",
       "gpu_key": "mali_g77_mc9",
-      "cpuinfo": null,
-      "cpuinfo_status": "unavailable",
-      "profile_status": "metadata_only",
-      "source": "https://www.mediatek.com/products/smartphones"
+      "cpuinfo": "processor\t: 0\nBogoMIPS\t: 26.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x2\nCPU part\t: 0xd05\nCPU revision\t: 0\n\nprocessor\t: 1\nBogoMIPS\t: 26.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x2\nCPU part\t: 0xd05\nCPU revision\t: 0\n\nprocessor\t: 2\nBogoMIPS\t: 26.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x2\nCPU part\t: 0xd05\nCPU revision\t: 0\n\nprocessor\t: 3\nBogoMIPS\t: 26.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x2\nCPU part\t: 0xd05\nCPU revision\t: 0\n\nprocessor\t: 4\nBogoMIPS\t: 26.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd41\nCPU revision\t: 0\n\nprocessor\t: 5\nBogoMIPS\t: 26.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd41\nCPU revision\t: 0\n\nprocessor\t: 6\nBogoMIPS\t: 26.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd41\nCPU revision\t: 0\n\nprocessor\t: 7\nBogoMIPS\t: 26.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd41\nCPU revision\t: 0\n\nHardware\t: MT6893Z_A/CZA\n",
+      "cpuinfo_status": "third_party_device_dump",
+      "profile_status": "device_dump_reference",
+      "source": "https://github.com/hrw/arm-socs-table/blob/main/cpuinfo-data/oneplus-nord2",
+      "device_reference": "oneplus-nord2"
     },
     {
       "key": "dimensity1300",
@@ -2032,6 +2039,17 @@
       "cpuinfo_status": "unavailable",
       "profile_status": "metadata_only",
       "source": "https://www.mediatek.com/products/smartphones"
+    },
+    {
+      "key": "dimensity7200pro",
+      "name": "MediaTek Dimensity 7200 Pro",
+      "vendor": "MediaTek",
+      "gpu_key": null,
+      "cpuinfo": "processor\t: 0\nBogoMIPS\t: 26.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm ssbs sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 svesm4 flagm2 frint svei8mm svebf16 i8mm bf16 bti\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd46\nCPU revision\t: 1\n\nprocessor\t: 1\nBogoMIPS\t: 26.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm ssbs sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 svesm4 flagm2 frint svei8mm svebf16 i8mm bf16 bti\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd46\nCPU revision\t: 1\n\nprocessor\t: 2\nBogoMIPS\t: 26.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm ssbs sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 svesm4 flagm2 frint svei8mm svebf16 i8mm bf16 bti\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd46\nCPU revision\t: 1\n\nprocessor\t: 3\nBogoMIPS\t: 26.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm ssbs sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 svesm4 flagm2 frint svei8mm svebf16 i8mm bf16 bti\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd46\nCPU revision\t: 1\n\nprocessor\t: 4\nBogoMIPS\t: 26.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm ssbs sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 svesm4 flagm2 frint svei8mm svebf16 i8mm bf16 bti\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd46\nCPU revision\t: 1\n\nprocessor\t: 5\nBogoMIPS\t: 26.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm ssbs sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 svesm4 flagm2 frint svei8mm svebf16 i8mm bf16 bti\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd46\nCPU revision\t: 1\n\nprocessor\t: 6\nBogoMIPS\t: 26.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm ssbs sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 svesm4 flagm2 frint svei8mm svebf16 i8mm bf16 bti\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd4d\nCPU revision\t: 0\n\nprocessor\t: 7\nBogoMIPS\t: 26.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm ssbs sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 svesm4 flagm2 frint svei8mm svebf16 i8mm bf16 bti\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd4d\nCPU revision\t: 0\n",
+      "cpuinfo_status": "third_party_device_dump",
+      "profile_status": "device_dump_reference",
+      "source": "https://github.com/hrw/arm-socs-table/blob/main/cpuinfo-data/mediatek-dimensity-7200-pro",
+      "device_reference": "mediatek-dimensity-7200-pro"
     },
     {
       "key": "dimensity7200ultra",
@@ -2245,10 +2263,11 @@
       "name": "MediaTek Dimensity 9000",
       "vendor": "MediaTek",
       "gpu_key": "mali_g710_mc10",
-      "cpuinfo": null,
-      "cpuinfo_status": "unavailable",
-      "profile_status": "metadata_only",
-      "source": "https://www.mediatek.com/products/smartphones"
+      "cpuinfo": "processor       : 0\r\nBogoMIPS        : 26.00\r\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm ssbs sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 svesm4 flagm2 frint svei8mm svebf16 i8mm bf16 bti\r\nCPU implementer : 0x41\r\nCPU architecture: 8\r\nCPU variant     : 0x0\r\nCPU part        : 0xd46\r\nCPU revision    : 2\r\n\r\nprocessor       : 1\r\nBogoMIPS        : 26.00\r\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm ssbs sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 svesm4 flagm2 frint svei8mm svebf16 i8mm bf16 bti\r\nCPU implementer : 0x41\r\nCPU architecture: 8\r\nCPU variant     : 0x0\r\nCPU part        : 0xd46\r\nCPU revision    : 2\r\n\r\nprocessor       : 2\r\nBogoMIPS        : 26.00\r\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm ssbs sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 svesm4 flagm2 frint svei8mm svebf16 i8mm bf16 bti\r\nCPU implementer : 0x41\r\nCPU architecture: 8\r\nCPU variant     : 0x0\r\nCPU part        : 0xd46\r\nCPU revision    : 2\r\n\r\nprocessor       : 3\r\nBogoMIPS        : 26.00\r\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm ssbs sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 svesm4 flagm2 frint svei8mm svebf16 i8mm bf16 bti\r\nCPU implementer : 0x41\r\nCPU architecture: 8\r\nCPU variant     : 0x0\r\nCPU part        : 0xd46\r\nCPU revision    : 2\r\n\r\nprocessor       : 4\r\nBogoMIPS        : 26.00\r\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm ssbs sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 svesm4 flagm2 frint svei8mm svebf16 i8mm bf16 bti\r\nCPU implementer : 0x41\r\nCPU architecture: 8\r\nCPU variant     : 0x2\r\nCPU part        : 0xd47\r\nCPU revision    : 0\r\n\r\nprocessor       : 5\r\nBogoMIPS        : 26.00\r\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm ssbs sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 svesm4 flagm2 frint svei8mm svebf16 i8mm bf16 bti\r\nCPU implementer : 0x41\r\nCPU architecture: 8\r\nCPU variant     : 0x2\r\nCPU part        : 0xd47\r\nCPU revision    : 0\r\n\r\nprocessor       : 6\r\nBogoMIPS        : 26.00\r\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm ssbs sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 svesm4 flagm2 frint svei8mm svebf16 i8mm bf16 bti\r\nCPU implementer : 0x41\r\nCPU architecture: 8\r\nCPU variant     : 0x2\r\nCPU part        : 0xd47\r\nCPU revision    : 0\r\n\r\nprocessor       : 7\r\nBogoMIPS        : 26.00\r\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm ssbs sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 svesm4 flagm2 frint svei8mm svebf16 i8mm bf16 bti\r\nCPU implementer : 0x41\r\nCPU architecture: 8\r\nCPU variant     : 0x2\r\nCPU part        : 0xd48\r\nCPU revision    : 0\n",
+      "cpuinfo_status": "third_party_device_dump",
+      "profile_status": "device_dump_reference",
+      "source": "https://github.com/hrw/arm-socs-table/blob/main/cpuinfo-data/mediatek-dimensity-9000",
+      "device_reference": "mediatek-dimensity-9000"
     },
     {
       "key": "dimensity9200",
@@ -2265,10 +2284,11 @@
       "name": "MediaTek Dimensity 9300",
       "vendor": "MediaTek",
       "gpu_key": "immortalis_g720_mc12",
-      "cpuinfo": null,
-      "cpuinfo_status": "unavailable",
-      "profile_status": "metadata_only",
-      "source": "https://www.mediatek.com/products/smartphones"
+      "cpuinfo": "processor       : 0\nBogoMIPS        : 26.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 asimdfhm dit uscat ilrcpc flagm ssbs sb dcpodp flagm2 frint i8mm bf16 dgh bti ecv afp wfxt\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd81\nCPU revision    : 1\n\nprocessor       : 1\nBogoMIPS        : 26.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 asimdfhm dit uscat ilrcpc flagm ssbs sb dcpodp flagm2 frint i8mm bf16 dgh bti ecv afp wfxt\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd81\nCPU revision    : 1\n\nprocessor       : 2\nBogoMIPS        : 26.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 asimdfhm dit uscat ilrcpc flagm ssbs sb dcpodp flagm2 frint i8mm bf16 dgh bti ecv afp wfxt\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd81\nCPU revision    : 1\n\nprocessor       : 3\nBogoMIPS        : 26.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 asimdfhm dit uscat ilrcpc flagm ssbs sb dcpodp flagm2 frint i8mm bf16 dgh bti ecv afp wfxt\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd81\nCPU revision    : 1\n\nprocessor       : 4\nBogoMIPS        : 26.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 asimdfhm dit uscat ilrcpc flagm ssbs sb dcpodp flagm2 frint i8mm bf16 dgh bti ecv afp wfxt\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd82\nCPU revision    : 1\n\nprocessor       : 5\nBogoMIPS        : 26.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 asimdfhm dit uscat ilrcpc flagm ssbs sb dcpodp flagm2 frint i8mm bf16 dgh bti ecv afp wfxt\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd82\nCPU revision    : 1\n\nprocessor       : 6\nBogoMIPS        : 26.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 asimdfhm dit uscat ilrcpc flagm ssbs sb dcpodp flagm2 frint i8mm bf16 dgh bti ecv afp wfxt\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd82\nCPU revision    : 1\n\nprocessor       : 7\nBogoMIPS        : 26.00\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 asimdfhm dit uscat ilrcpc flagm ssbs sb dcpodp flagm2 frint i8mm bf16 dgh bti ecv afp wfxt\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd82\nCPU revision    : 1\n",
+      "cpuinfo_status": "third_party_device_dump",
+      "profile_status": "device_dump_reference",
+      "source": "https://github.com/hrw/arm-socs-table/blob/main/cpuinfo-data/mediatek-dimensity-9300",
+      "device_reference": "mediatek-dimensity-9300"
     },
     {
       "key": "dimensity9400",
@@ -2862,20 +2882,22 @@
       "name": "HiSilicon Kirin 659",
       "vendor": "HiSilicon",
       "gpu_key": "mali_t830_mp2",
-      "cpuinfo": null,
-      "cpuinfo_status": "unavailable",
-      "profile_status": "metadata_only",
-      "source": "https://consumer.huawei.com/"
+      "cpuinfo": "processor       : 0\nBogoMIPS        : 3.84\nFeatures        : fp asimd evtstrm aes pmull crc32\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd03\nCPU revision    : 4\n\nprocessor       : 1\nBogoMIPS        : 3.84\nFeatures        : fp asimd evtstrm aes pmull crc32\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd03\nCPU revision    : 4\n\nprocessor       : 2\nBogoMIPS        : 3.84\nFeatures        : fp asimd evtstrm aes pmull crc32\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd03\nCPU revision    : 4\n\nprocessor       : 3\nBogoMIPS        : 3.84\nFeatures        : fp asimd evtstrm aes pmull crc32\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd03\nCPU revision    : 4\n\nprocessor       : 4\nBogoMIPS        : 3.84\nFeatures        : fp asimd evtstrm aes pmull crc32\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd03\nCPU revision    : 4\n\nprocessor       : 5\nBogoMIPS        : 3.84\nFeatures        : fp asimd evtstrm aes pmull crc32\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd03\nCPU revision    : 4\n\nprocessor       : 6\nBogoMIPS        : 3.84\nFeatures        : fp asimd evtstrm aes pmull crc32\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd03\nCPU revision    : 4\n\nprocessor       : 7\nBogoMIPS        : 3.84\nFeatures        : fp asimd evtstrm aes pmull crc32\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd03\nCPU revision    : 4\n",
+      "cpuinfo_status": "third_party_device_dump",
+      "profile_status": "device_dump_reference",
+      "source": "https://github.com/hrw/arm-socs-table/blob/main/cpuinfo-data/kirin-659",
+      "device_reference": "kirin-659"
     },
     {
       "key": "kirin710",
       "name": "HiSilicon Kirin 710",
       "vendor": "HiSilicon",
       "gpu_key": "mali_g51_mp4",
-      "cpuinfo": null,
-      "cpuinfo_status": "unavailable",
-      "profile_status": "metadata_only",
-      "source": "https://consumer.huawei.com/"
+      "cpuinfo": "processor       : 0\nBogoMIPS        : 3.84\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd03\nCPU revision    : 4\n\nprocessor       : 1\nBogoMIPS        : 3.84\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd03\nCPU revision    : 4\n\nprocessor       : 2\nBogoMIPS        : 3.84\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd03\nCPU revision    : 4\n\nprocessor       : 3\nBogoMIPS        : 3.84\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd03\nCPU revision    : 4\n\nprocessor       : 4\nBogoMIPS        : 3.84\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd09\nCPU revision    : 2\n\nprocessor       : 5\nBogoMIPS        : 3.84\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd09\nCPU revision    : 2\n\nprocessor       : 6\nBogoMIPS        : 3.84\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd09\nCPU revision    : 2\n\nprocessor       : 7\nBogoMIPS        : 3.84\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x0\nCPU part        : 0xd09\nCPU revision    : 2\n\nHardware        : Hisilicon Kirin710\n",
+      "cpuinfo_status": "third_party_device_dump",
+      "profile_status": "device_dump_reference",
+      "source": "https://github.com/hrw/arm-socs-table/blob/main/cpuinfo-data/kirin-710",
+      "device_reference": "kirin-710"
     },
     {
       "key": "kirin710a",
@@ -3147,30 +3169,33 @@
       "name": "Google Tensor G1",
       "vendor": "Google",
       "gpu_key": "mali_g78_mp20",
-      "cpuinfo": null,
-      "cpuinfo_status": "unavailable",
-      "profile_status": "metadata_only",
-      "source": "https://blog.google/products-and-platforms/devices/pixel/"
+      "cpuinfo": "processor       : 0\nBogoMIPS        : 49.15\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x2\nCPU part        : 0xd05\nCPU revision    : 0\n\nprocessor       : 1\nBogoMIPS        : 49.15\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x2\nCPU part        : 0xd05\nCPU revision    : 0\n\nprocessor       : 2\nBogoMIPS        : 49.15\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x2\nCPU part        : 0xd05\nCPU revision    : 0\n\nprocessor       : 3\nBogoMIPS        : 49.15\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x2\nCPU part        : 0xd05\nCPU revision    : 0\n\nprocessor       : 4\nBogoMIPS        : 49.15\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x4\nCPU part        : 0xd0b\nCPU revision    : 0\n\nprocessor       : 5\nBogoMIPS        : 49.15\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x4\nCPU part        : 0xd0b\nCPU revision    : 0\n\nprocessor       : 6\nBogoMIPS        : 49.15\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd44\nCPU revision    : 0\n\nprocessor       : 7\nBogoMIPS        : 49.15\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd44\nCPU revision    : 0\n",
+      "cpuinfo_status": "third_party_device_dump",
+      "profile_status": "device_dump_reference",
+      "source": "https://github.com/hrw/arm-socs-table/blob/main/cpuinfo-data/tensor-g1",
+      "device_reference": "tensor-g1"
     },
     {
       "key": "tensor_g2",
       "name": "Google Tensor G2",
       "vendor": "Google",
       "gpu_key": "mali_g710_mp7",
-      "cpuinfo": null,
-      "cpuinfo_status": "unavailable",
-      "profile_status": "metadata_only",
-      "source": "https://blog.google/products-and-platforms/devices/pixel/"
+      "cpuinfo": "processor\t: 0\nBogoMIPS\t: 49.15\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x2\nCPU part\t: 0xd05\nCPU revision\t: 0\n\nprocessor\t: 1\nBogoMIPS\t: 49.15\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x2\nCPU part\t: 0xd05\nCPU revision\t: 0\n\nprocessor\t: 2\nBogoMIPS\t: 49.15\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x2\nCPU part\t: 0xd05\nCPU revision\t: 0\n\nprocessor\t: 3\nBogoMIPS\t: 49.15\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x2\nCPU part\t: 0xd05\nCPU revision\t: 0\n\nprocessor\t: 4\nBogoMIPS\t: 49.15\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd41\nCPU revision\t: 1\n\nprocessor\t: 5\nBogoMIPS\t: 49.15\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd41\nCPU revision\t: 1\n\nprocessor\t: 6\nBogoMIPS\t: 49.15\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd44\nCPU revision\t: 0\n\nprocessor\t: 7\nBogoMIPS\t: 49.15\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x1\nCPU part\t: 0xd44\nCPU revision\t: 0\n",
+      "cpuinfo_status": "third_party_device_dump",
+      "profile_status": "device_dump_reference",
+      "source": "https://github.com/hrw/arm-socs-table/blob/main/cpuinfo-data/Google-Tensor-G2.cpuinfo",
+      "device_reference": "Google-Tensor-G2.cpuinfo"
     },
     {
       "key": "tensor_g3",
       "name": "Google Tensor G3",
       "vendor": "Google",
       "gpu_key": "mali_g715_mc7",
-      "cpuinfo": null,
-      "cpuinfo_status": "unavailable",
-      "profile_status": "metadata_only",
-      "source": "https://blog.google/products-and-platforms/devices/pixel/"
+      "cpuinfo": "processor       : 0\nBogoMIPS        : 49.15\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm ssbs sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 svesm4 flagm2 frint svei8mm svebf16 i8mm bti mte mte3\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd46\nCPU revision    : 1\n\nprocessor       : 1\nBogoMIPS        : 49.15\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm ssbs sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 svesm4 flagm2 frint svei8mm svebf16 i8mm bti mte mte3\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd46\nCPU revision    : 1\n\nprocessor       : 2\nBogoMIPS        : 49.15\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm ssbs sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 svesm4 flagm2 frint svei8mm svebf16 i8mm bti mte mte3\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd46\nCPU revision    : 1\n\nprocessor       : 3\nBogoMIPS        : 49.15\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm ssbs sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 svesm4 flagm2 frint svei8mm svebf16 i8mm bti mte mte3\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd46\nCPU revision    : 1\n\nprocessor       : 4\nBogoMIPS        : 49.15\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm ssbs sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 svesm4 flagm2 frint svei8mm svebf16 i8mm bti mte mte3\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd4d\nCPU revision    : 0\n\nprocessor       : 5\nBogoMIPS        : 49.15                                     Features        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm ssbs sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 svesm4 flagm2 frint svei8mm svebf16 i8mm bti mte mte3\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd4d\nCPU revision    : 0\n\nprocessor       : 6\nBogoMIPS        : 49.15\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm ssbs sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 svesm4 flagm2 frint svei8mm svebf16 i8mm bti mte mte3\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd4d\nCPU revision    : 0\n\nprocessor       : 7\nBogoMIPS        : 49.15\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm ssbs sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 svesm4 flagm2 frint svei8mm svebf16 i8mm bti mte mte3\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd4d\nCPU revision    : 0\n\nprocessor       : 8\nBogoMIPS        : 49.15\nFeatures        : fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm ssbs sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 svesm4 flagm2 frint svei8mm svebf16 i8mm bti mte mte3\nCPU implementer : 0x41\nCPU architecture: 8\nCPU variant     : 0x1\nCPU part        : 0xd4e\nCPU revision    : 0\n",
+      "cpuinfo_status": "third_party_device_dump",
+      "profile_status": "device_dump_reference",
+      "source": "https://github.com/hrw/arm-socs-table/blob/main/cpuinfo-data/google-tensor-g3",
+      "device_reference": "google-tensor-g3"
     },
     {
       "key": "tensor_g4",
