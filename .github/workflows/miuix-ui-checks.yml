@@ -1,4 +1,5 @@
 ﻿name: Miuix UI checks
+# fixture v3: preserves String ConstantValue
 
 on:
   push:
