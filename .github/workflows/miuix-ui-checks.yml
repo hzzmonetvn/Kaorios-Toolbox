@@ -1,0 +1,94 @@
+name: Miuix UI checks
+
+on:
+  push:
+    branches: [ci/miuix-ui-db6766b]
+    paths: [.github/workflows/miuix-ui-checks.yml]
+
+permissions:
+  contents: read
+
+jobs:
+  ui-tests:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    environment: miuix-ui-db6766b
+    steps:
+      - name: Check out the pinned UI source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: hzzmonetvn/KaoriosToolbox-Frameowrk
+          ref: db6766bb671e56a4e0a5f539b970addcbae1d7fc
+          token: ${{ secrets.PRIVATE_REPO_TOKEN }}
+          path: source
+          persist-credentials: false
+          fetch-depth: 1
+
+      - name: Set up Temurin 21
+        uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Install Android SDK 37.2
+        shell: bash
+        run: |
+          sdkmanager="$ANDROID_SDK_ROOT/cmdline-tools/latest/bin/sdkmanager"
+          "$sdkmanager" --licenses < <(yes) > /dev/null
+          "$sdkmanager" 'platforms;android-37.2' 'build-tools;37.0.0'
+          test -s "$ANDROID_SDK_ROOT/platforms/android-37.2/android.jar"
+
+      - name: Load the compile-only test fixture
+        shell: bash
+        env:
+          UI_COMPILE_FIXTURE: ${{ secrets.MIUIX_UI_COMPILE_FIXTURE }}
+        run: |
+          if [[ -z "$UI_COMPILE_FIXTURE" ]]; then
+            echo '::error::The UI compile fixture is unavailable.'
+            exit 1
+          fi
+          umask 077
+          printf '%s' "$UI_COMPILE_FIXTURE" | base64 --decode > "$RUNNER_TEMP/ui-compile-fixture.jar"
+          test -s "$RUNNER_TEMP/ui-compile-fixture.jar"
+
+      - name: Check dependencies and run the eight UI tests
+        working-directory: source
+        shell: bash
+        run: |
+          gradle_log="$RUNNER_TEMP/miuix-gradle.log"
+          trap 'rm -f "$gradle_log" "$RUNNER_TEMP/ui-compile-fixture.jar"' EXIT
+          result=0
+          ./gradlew --no-daemon --console=plain \
+            "-PkaoriosFrameworkBootApi=$RUNNER_TEMP/ui-compile-fixture.jar" \
+            :app:checkDebugAarMetadata :app:processDebugManifest :app:testDebugUnitTest \
+            --tests '*AppearancePreferencesTest' \
+            --tests '*LiquidNavigationTest' \
+            --tests '*UiArchitectureTest.glassStylesRetainPlatformOverscroll' \
+            --tests '*UiArchitectureTest.miuix*' \
+            --tests '*UiArchitectureTest.retiredStylesStayHiddenAndMiuixRemainsSelectable' \
+            > "$gradle_log" 2>&1 || result=$?
+          if [[ "$result" != 0 ]]; then
+            failed_task=$(sed -nE 's/^> Task (:app:[[:alnum:]]+) FAILED$/\1/p' "$gradle_log" | tail -n 1)
+            printf '::error::Gradle exited with %s at %s.\n' "$result" "${failed_task:-configuration}"
+          fi
+          RESULT="$result" python3 - <<'PY'
+          import os
+          from pathlib import Path
+          from xml.etree import ElementTree
+
+          reports = Path('app/build/test-results/testDebugUnitTest')
+          counts = {'tests': 0, 'failures': 0, 'errors': 0, 'skipped': 0}
+          for suite in ('AppearancePreferencesTest', 'LiquidNavigationTest', 'UiArchitectureTest'):
+              report = reports / f'TEST-com.kousei.kaorios.ui.{suite}.xml'
+              if report.is_file():
+                  root = ElementTree.parse(report).getroot()
+                  for field in counts:
+                      counts[field] += int(root.get(field, '0'))
+          passed = counts['tests'] - counts['failures'] - counts['errors'] - counts['skipped']
+          result = int(os.environ['RESULT'])
+          summary = f'{passed}/8 UI tests passed. Gradle exit status: {result}.'
+          print(summary)
+          with Path(os.environ['GITHUB_STEP_SUMMARY']).open('a', encoding='utf-8') as stream:
+              stream.write(f'## Miuix UI checks\n\n{summary}\n')
+          raise SystemExit(0 if result == 0 and passed == 8 else 1)
+          PY
