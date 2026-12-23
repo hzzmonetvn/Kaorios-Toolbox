@@ -1,4 +1,4 @@
-name: Miuix UI checks
+﻿name: Miuix UI checks
 
 on:
   push:
@@ -70,6 +70,8 @@ jobs:
           if [[ "$result" != 0 ]]; then
             failed_task=$(sed -nE 's/^> Task (:app:[[:alnum:]]+) FAILED$/\1/p' "$gradle_log" | tail -n 1)
             printf '::error::Gradle exited with %s at %s.\n' "$result" "${failed_task:-configuration}"
+            echo '--- gradle log tail ---'
+            tail -n 120 "$gradle_log"
           fi
           RESULT="$result" python3 - <<'PY'
           import os
