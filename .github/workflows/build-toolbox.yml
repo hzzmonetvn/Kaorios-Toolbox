@@ -112,7 +112,7 @@ jobs:
             version="$(python3 tools/stamp-build-version.py --suffix="$suffix")"
           else
             # Older source refs cannot stamp their versionName: only the file names carry the commit.
-            base="$(grep -oP 'versionName = "\K[0-9]+(\.[0-9]+){3}' app/build.gradle.kts | head -n 1)"
+            base="$(grep -oP 'versionName = .*"\K[0-9]+(\.[0-9]+){3}' app/build.gradle.kts | head -n 1)"
             version="${base:?}${suffix}"
             echo "::warning::source predates tools/stamp-build-version.py; only file names carry the commit"
           fi
@@ -266,6 +266,29 @@ jobs:
           rustup toolchain install 1.98.0 --profile minimal --component rustfmt --component clippy --target aarch64-linux-android
           rustup default 1.98.0
           cargo install cargo-ndk --version 3.5.4 --locked
+
+      - name: Build rkp_ta Qualcomm CSR v2 helper
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ ! -f tools/rkp-ta/Cargo.toml ]]; then
+            echo "tools/rkp-ta not present in source_ref; skipping rkp_ta build."
+            exit 0
+          fi
+          cargo test --manifest-path tools/rkp-ta/Cargo.toml
+          ndk_dir="$ANDROID_SDK_ROOT/ndk/28.2.13676358"
+          test -d "$ndk_dir"
+          (
+            cd tools/rkp-ta
+            ANDROID_NDK_HOME="$ndk_dir" ANDROID_NDK_ROOT="$ndk_dir" \
+              cargo ndk -t arm64-v8a --platform 31 build --release
+          )
+          mkdir -p app/src/main/assets/rkp
+          install -m 0755 \
+            tools/rkp-ta/target/aarch64-linux-android/release/rkp_ta \
+            app/src/main/assets/rkp/rkp_ta
+          file app/src/main/assets/rkp/rkp_ta
+          ls -lh app/src/main/assets/rkp/rkp_ta
 
       - name: Build app and framework release APKs
         run: bash gradlew :framework:assembleRelease :app:assembleRelease --no-daemon --parallel --max-workers=2 --no-build-cache
