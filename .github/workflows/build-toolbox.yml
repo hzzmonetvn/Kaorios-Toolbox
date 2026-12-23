@@ -9,6 +9,11 @@ name: Build APK and framework DEX
 #   - KAORIOS_KEY_ALIAS
 #   - KAORIOS_KEY_PASSWORD
 # Hoặc chọn unsigned_test=true khi dispatch để xuất bản test chưa ký.
+#
+# Gửi APK lên Telegram (tùy chọn, giống repo private) bằng GitHub Actions Secrets:
+#   - TELEGRAM_BOT_TOKEN
+#   - TELEGRAM_CHAT_ID
+#   - TELEGRAM_THREAD_ID (không bắt buộc)
 
 on:
   workflow_dispatch:
@@ -28,6 +33,11 @@ on:
         type: boolean
         required: false
         default: false
+      upload_telegram:
+        description: "Upload Toolbox release APK to Telegram (requires TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID secrets)"
+        type: boolean
+        required: false
+        default: true
 
 permissions:
   contents: read
@@ -678,6 +688,52 @@ jobs:
             echo '```'
           } >> "$GITHUB_STEP_SUMMARY"
 
+      - name: Upload build artifacts to GitHub Actions
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: kaorios-build-${{ env.KAORIOS_BUILD_VERSION }}-${{ github.run_id }}
+          path: src/dist/
+          if-no-files-found: error
+          retention-days: 7
+
+      - name: Upload Toolbox APK to Telegram
+        if: ${{ inputs.upload_telegram != false }}
+        shell: bash
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_THREAD_ID: ${{ secrets.TELEGRAM_THREAD_ID }}
+        run: |
+          set -euo pipefail
+          if [[ -z "${TELEGRAM_BOT_TOKEN:-}" || -z "${TELEGRAM_CHAT_ID:-}" ]]; then
+            echo "::warning::Telegram upload skipped: add TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID secrets to hzzmonetvn/Kaorios-Toolbox to enable Telegram delivery."
+            exit 0
+          fi
+          if [[ ! -f tools/upload_telegram.py ]]; then
+            echo "::warning::Telegram upload skipped: tools/upload_telegram.py not present in source_ref."
+            exit 0
+          fi
+          short_sha="$(git rev-parse --short=7 HEAD)"
+          commit_msg="$(git log -1 --pretty=%B | sed '/^[[:space:]]*$/d' | tr '\r' ' ')"
+          caption="${short_sha}: ${commit_msg}"
+          help_out="$(python3 tools/upload_telegram.py --help 2>&1 || true)"
+          caption_args=()
+          if [[ "$help_out" == *"--caption"* ]]; then
+            caption_args=(--caption "$caption")
+          fi
+          shopt -s nullglob
+          tg_files=(dist/KaoriosToolbox-*.apk dist/KaoriosToolbox-*.aab)
+          if (( ${#tg_files[@]} == 0 )); then
+            echo "::error::No KaoriosToolbox APK/AAB found in dist/ for Telegram upload"
+            exit 1
+          fi
+          for artifact in "${tg_files[@]}"; do
+            python3 tools/upload_telegram.py \
+              --file "$artifact" \
+              --filename "$(basename "$artifact")" \
+              "${caption_args[@]}"
+          done
+
       - name: Upload build artifacts to tempfile
         shell: bash
         run: |
@@ -687,6 +743,7 @@ jobs:
           echo "|---|---|" >> "$GITHUB_STEP_SUMMARY"
           expected=0
           uploaded=0
+          max_attempts=4
           while IFS= read -r -d '' file; do
             # Publish only the Toolbox APK, the framework DEX and the native
             # libraries. R8 reports, provenance, the standalone binary, the
@@ -699,30 +756,54 @@ jobs:
             fname=${file#dist/}
             expected=$((expected + 1))
             echo "Uploading $fname to tempfile..."
-            if ! resp=$(curl --fail --silent --show-error -F "file=@$file" -F "expire=172800" https://tmpfiles.org/api/v1/upload); then
-              echo "Upload failed for $fname" >&2
-              exit 1
+            resp=""
+            url=""
+            ok=0
+            for attempt in $(seq 1 "$max_attempts"); do
+              resp_file="$(mktemp)"
+              http_code="$(curl --silent --show-error --proto '=https' --tlsv1.2 \
+                --connect-timeout 15 --max-time 180 \
+                -o "$resp_file" -w '%{http_code}' \
+                -F "file=@$file" -F "expire=172800" \
+                https://tmpfiles.org/api/v1/upload || true)"
+              http_code="${http_code:-000}"
+              resp="$(cat "$resp_file")"
+              rm -f "$resp_file"
+              if [[ "$http_code" =~ ^2[0-9][0-9]$ ]]; then
+                if url=$(jq -er '.data.url | select(type == "string" and length > 0)' <<<"$resp" 2>/dev/null); then
+                  if [[ "$url" == https://tmpfiles.org/* && "$url" != *']('* && "$url" != *')'* && "$url" != *'['* && "$url" != *']'* && "$url" != *' '* && ! "$url" =~ [[:space:][:cntrl:]] ]]; then
+                    ok=1
+                    break
+                  fi
+                  echo "::warning::Attempt $attempt/$max_attempts returned unexpected/unsafe URL for $fname: $url"
+                else
+                  echo "::warning::Attempt $attempt/$max_attempts response missing URL for $fname: ${resp:0:240}"
+                fi
+              else
+                echo "::warning::Attempt $attempt/$max_attempts failed for $fname (HTTP $http_code): ${resp:0:240}"
+              fi
+              if (( attempt < max_attempts )); then
+                sleep_s=$((5 * (2 ** (attempt - 1))))
+                echo "Retrying $fname in ${sleep_s}s..."
+                sleep "$sleep_s"
+              fi
+            done
+            if (( ok == 1 )); then
+              dl_url=$(sed 's|tmpfiles.org/|tmpfiles.org/dl/|' <<<"$url")
+              echo "Artifact $fname: $dl_url"
+              echo "| \`$fname\` | [Download $fname]($dl_url) |" >> "$GITHUB_STEP_SUMMARY"
+              uploaded=$((uploaded + 1))
+            else
+              echo "::warning::tmpfiles.org upload failed for $fname after $max_attempts attempts; download it from the GitHub Actions artifact archive."
+              echo "| \`$fname\` | Upload failed (use GitHub Actions artifact) |" >> "$GITHUB_STEP_SUMMARY"
             fi
-            if ! url=$(jq -er '.data.url | select(type == "string" and length > 0)' <<<"$resp"); then
-              echo "Upload response did not contain a URL for $fname: $resp" >&2
-              exit 1
-            fi
-            if [[ "$url" == *']('* || "$url" == *')'* || "$url" == *'['* || "$url" == *']'* || "$url" == *' '* ]]; then
-              echo "Upload response contained unsafe URL characters for $fname" >&2
-              exit 1
-            fi
-            if [[ "$url" != https://tmpfiles.org/* ]]; then
-              echo "Upload response contained an unexpected URL for $fname: $url" >&2
-              exit 1
-            fi
-            dl_url=$(sed 's|tmpfiles.org/|tmpfiles.org/dl/|' <<<"$url")
-            echo "Artifact $fname: $dl_url"
-            echo "| \`$fname\` | [Download $fname]($dl_url) |" >> "$GITHUB_STEP_SUMMARY"
-            uploaded=$((uploaded + 1))
           done < <(find dist -type f -print0)
-          if (( expected == 0 || uploaded != expected )); then
-            echo "::error::Expected $expected artifacts but uploaded $uploaded"
+          if (( expected == 0 )); then
+            echo "::error::No publishable artifacts found in dist/"
             exit 1
+          fi
+          if (( uploaded < expected )); then
+            echo "::warning::Uploaded $uploaded/$expected artifacts to tmpfiles.org; all artifacts are preserved in the GitHub Actions artifact archive."
           fi
           {
             echo
