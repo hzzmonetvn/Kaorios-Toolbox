@@ -244,14 +244,20 @@ jobs:
             --no-daemon \
             --no-build-cache
 
-          # Boot API chèn vào android-37.0 — cùng platform framework đã compile
-          # với (app module với compileSdk 37.2 không đọc android-37.0).
-          public_android="$ANDROID_SDK_ROOT/platforms/android-37.0/android.jar"
+          # Boot API chèn vào CẢ hai platform:
+          #  - android-37.0: framework compile với compileSdk = 37 → AGP resolve 37.0
+          #    (đã merge AOSP stubs trước đó, giờ thêm boot API)
+          #  - android-37.2: app module pin compileSdk release(37){minor=2}, javac
+          #    bootclasspath chỉ chứa 37.2 — không có KaoriosFramework ở đây thì
+          #    :app:compileReleaseKotlin chết 277 unresolved reference.
           framework_classes="framework/build/intermediates/javac/release/compileReleaseJavaWithJavac/classes"
           api_dir="$RUNNER_TEMP/kaorios-framework-boot-api"
           api_package="$api_dir/com/kousei/framework"
 
-          test -f "$public_android"
+          android_370="$ANDROID_SDK_ROOT/platforms/android-37.0/android.jar"
+          android_372="$ANDROID_SDK_ROOT/platforms/android-37.2/android.jar"
+          test -f "$android_370"
+          test -f "$android_372"
           test -f "$framework_classes/com/kousei/framework/KaoriosFramework.class"
           mkdir -p "$api_package"
           find "$framework_classes/com/kousei/framework" \
@@ -269,15 +275,17 @@ jobs:
               -exec cp {} "$settings_api/" \;
           done
 
-          jar --update --file "$public_android" -C "$api_dir" .
-          unzip -Z1 "$public_android" > "$RUNNER_TEMP/android-api-37-with-kaorios.entries"
-          grep -Fx "com/kousei/framework/KaoriosFramework.class" \
-            "$RUNNER_TEMP/android-api-37-with-kaorios.entries"
-          grep -Fx "android/security/kaorios/settings/AdvancedPolicyClient.class" \
-            "$RUNNER_TEMP/android-api-37-with-kaorios.entries"
-          grep -Fx "android/security/kaorios/settings/AdvancedPolicyRuntimeStatus.class" \
-            "$RUNNER_TEMP/android-api-37-with-kaorios.entries"
-          unzip -tq "$public_android"
+          for platform_jar in "$android_370" "$android_372"; do
+            jar --update --file "$platform_jar" -C "$api_dir" .
+            unzip -Z1 "$platform_jar" > "$RUNNER_TEMP/kaorios-api-entries"
+            grep -Fx "com/kousei/framework/KaoriosFramework.class" \
+              "$RUNNER_TEMP/kaorios-api-entries"
+            grep -Fx "android/security/kaorios/settings/AdvancedPolicyClient.class" \
+              "$RUNNER_TEMP/kaorios-api-entries"
+            grep -Fx "android/security/kaorios/settings/AdvancedPolicyRuntimeStatus.class" \
+              "$RUNNER_TEMP/kaorios-api-entries"
+            unzip -tq "$platform_jar"
+          done
 
       - name: Install Rust toolchain and cargo-ndk
         shell: bash
