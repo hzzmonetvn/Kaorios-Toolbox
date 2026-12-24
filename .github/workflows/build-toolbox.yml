@@ -721,6 +721,7 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           TELEGRAM_THREAD_ID: ${{ secrets.TELEGRAM_THREAD_ID }}
+          SOURCE_REF: ${{ inputs.source_ref || 'hzzmonetvn/anthias' }}
         run: |
           set -euo pipefail
           if [[ -z "${TELEGRAM_BOT_TOKEN:-}" || -z "${TELEGRAM_CHAT_ID:-}" ]]; then
@@ -731,9 +732,13 @@ jobs:
             echo "::warning::Telegram upload skipped: tools/upload_telegram.py not present in source_ref."
             exit 0
           fi
+          branch_name="${SOURCE_REF#refs/heads/}"
+          branch_name="${branch_name#refs/tags/}"
+          safe_branch="$(printf '%s' "$branch_name" | sed 's/[^A-Za-z0-9._-]/-/g; s/-\{2,\}/-/g; s/^-//; s/-$//')"
+          safe_branch="${safe_branch:-unknown}"
           short_sha="$(git rev-parse --short=7 HEAD)"
           commit_msg="$(git log -1 --pretty=%B | sed '/^[[:space:]]*$/d' | tr '\r' ' ')"
-          caption="${short_sha}: ${commit_msg}"
+          caption="[${branch_name}] ${short_sha}: ${commit_msg}"
           help_out="$(python3 tools/upload_telegram.py --help 2>&1 || true)"
           caption_args=()
           if [[ "$help_out" == *"--caption"* ]]; then
@@ -746,9 +751,15 @@ jobs:
             exit 1
           fi
           for artifact in "${tg_files[@]}"; do
+            base_name="$(basename "$artifact")"
+            if [[ "$base_name" == KaoriosToolbox-* ]]; then
+              tg_name="KaoriosToolbox-${safe_branch}-${base_name#KaoriosToolbox-}"
+            else
+              tg_name="${safe_branch}-${base_name}"
+            fi
             python3 tools/upload_telegram.py \
               --file "$artifact" \
-              --filename "$(basename "$artifact")" \
+              --filename "$tg_name" \
               "${caption_args[@]}"
           done
 
