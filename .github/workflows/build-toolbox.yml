@@ -291,7 +291,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          rustup toolchain install 1.98.0 --profile minimal --component rustfmt --component clippy --target aarch64-linux-android
+          rustup toolchain install 1.98.0 --profile minimal --component rustfmt --component clippy --target aarch64-linux-android --target i686-linux-android --target x86_64-linux-android
           rustup default 1.98.0
           cargo install cargo-ndk --version 3.5.4 --locked
 
