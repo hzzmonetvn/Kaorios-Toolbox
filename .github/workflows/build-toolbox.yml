@@ -295,6 +295,24 @@ jobs:
           rustup default 1.98.0
           cargo install cargo-ndk --version 3.5.4 --locked
 
+      - name: Install pinned Blood toolchain
+        shell: bash
+        run: |
+          set -euo pipefail
+          BLOOD_VERSION=0.0.22
+          BLOOD_SHA256=f2189452575967f00d754e8a9c67dc6a915f9d8e8110b65514dcf52547e20b7b
+          blood_root="$RUNNER_TEMP/blood"
+          mkdir -p "$blood_root"
+          blood_tar="$RUNNER_TEMP/blood-${BLOOD_VERSION}.tar.gz"
+          curl --fail --location --retry 3 --retry-delay 5 \
+            --output "$blood_tar" \
+            "https://github.com/anomalyco/blood/releases/download/v${BLOOD_VERSION}/blood-${BLOOD_VERSION}-linux-x86_64.tar.gz"
+          echo "${BLOOD_SHA256}  ${blood_tar}" | sha256sum --check --strict
+          tar -xzf "$blood_tar" -C "$blood_root"
+          test -x "$blood_root/blood"
+          "$blood_root/blood" --version
+          echo "$blood_root" >> "$GITHUB_PATH"
+
       - name: Build rkp_ta Qualcomm CSR v2 helper
         shell: bash
         run: |
