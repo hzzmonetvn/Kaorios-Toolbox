@@ -11,88 +11,74 @@ For **version 2.0.4.0 and below**, see the legacy repository:
 
 ---
 
-## ✨ Features
+## ✨ Features (2.0.6.4)
 
-- ✅ **Play Integrity Fix:** Advanced fingerprint, build, and hardware attestation spoofing.
-- 🧩 **Pixel & Properties Spoofing:** Per-model build properties and attestation fields.
-- 🙈 **Hide Installed Applications:** Package visibility filtering and HMA template integration.
-- 🛠️ **Hide Developer Options & ADB Status:** Surgical `Settings$NameValueCache` entry guard for reporting `"0"` without breaking developer workflow.
-- 🔓 **Disable `FLAG_SECURE`:** Unblock screenshots and screen recording in secure apps.
-- 📦 **CorePatch Smali Recipes:** Disable package signature verification, signature mismatch enforcement, and downgrade restrictions at the OS level.
-- ☁️ **Google Photos Unlimited Backup:** Device spoofing for unlimited original-quality photo backup.
-- 🎮 **High-FPS Game Profiles:** Unlock 90/120 FPS modes in supported game titles.
-- 🦀 **Standalone Native Rust Engine:** Pure-Rust `kaorios-toolbox` CLI and interactive TUI dashboard.
-- 🧰 **Payload Dumper Integration:** Inspect and dump OTA `payload.bin` partitions directly on-device.
+- ✅ **Play Integrity Fix:** BASIC / DEVICE / STRONG verdict support with PIF fingerprint management, Keybox status/sync, RKP Keybox generation (Android 15+), and Direct Play Integrity API checks.
+- 🧩 **Per-App Device & Hardware Spoofing:** Device / Model / CPU-GPU / Hardware spoofing presets (including Google Photos unlimited backup) scoped per app.
+- 🙈 **Hide App List (HMA) & Package Visibility:** Per-caller package visibility filtering across `ComputerEngine` and `AppsFilterBase`.
+- 🛠️ **Hide Developer Options, ADB & Accessibility:** Surgical `Settings$NameValueCache`, `ContentProvider$Transport`, and `AccessibilityManagerService` hooks.
+- 📦 **Installer Source Spoofing & Optional `FLAG_SECURE` Disable:** Clean installer spoofing and opt-in screenshot/screen-recording unlock.
+- 🔓 **Standalone FakeGApps (microG) & OTA Payload Dumper:** Opt-in FakeGApps patch option (never run automatically) and built-in `payload.bin` partition extractor.
+- 🎨 **Dual UI Builds:** **Standard** (Material / OxygenOS style) and **MIUIX** (HyperOS glass UI).
+- 🧱 **4-ABI Native Support:** `libkaoripif.so` built for `arm64-v8a`, `armeabi-v7a`, `x86_64`, and `x86`, backed by the Rust/Blood native core.
 
 ---
 
 ## 🖼️ Screenshots
 
+### Standard UI (`beta` — `2.0.6.4-g5c025f4`)
+
 <p align="center">
-  <a href="https://raw.githubusercontent.com/hzzmonetvn/Kaorios-Toolbox/refs/heads/main/Toolbox-screenshots/Home.png">
-    <img src="https://raw.githubusercontent.com/hzzmonetvn/Kaorios-Toolbox/refs/heads/main/Toolbox-screenshots/Home.png" alt="Home Screen" width="45%" style="max-width:320px; border-radius:8px;"/>
+  <a href="https://raw.githubusercontent.com/hzzmonetvn/Kaorios-Toolbox/main/Toolbox-screenshots/Home.png">
+    <img src="https://raw.githubusercontent.com/hzzmonetvn/Kaorios-Toolbox/main/Toolbox-screenshots/Home.png" alt="Home Screen" width="19%" />
   </a>
-  <a href="https://raw.githubusercontent.com/hzzmonetvn/Kaorios-Toolbox/refs/heads/main/Toolbox-screenshots/Tools.png">
-    <img src="https://raw.githubusercontent.com/hzzmonetvn/Kaorios-Toolbox/refs/heads/main/Toolbox-screenshots/Tools.png" alt="Tools Screen" width="45%" style="max-width:320px; border-radius:8px;"/>
+  <a href="https://raw.githubusercontent.com/hzzmonetvn/Kaorios-Toolbox/main/Toolbox-screenshots/Tools.png">
+    <img src="https://raw.githubusercontent.com/hzzmonetvn/Kaorios-Toolbox/main/Toolbox-screenshots/Tools.png" alt="Spoof Screen" width="19%" />
+  </a>
+  <a href="https://raw.githubusercontent.com/hzzmonetvn/Kaorios-Toolbox/main/Toolbox-screenshots/IntegrityFix.png">
+    <img src="https://raw.githubusercontent.com/hzzmonetvn/Kaorios-Toolbox/main/Toolbox-screenshots/IntegrityFix.png" alt="Integrity Fix Screen" width="19%" />
+  </a>
+  <a href="https://raw.githubusercontent.com/hzzmonetvn/Kaorios-Toolbox/main/Toolbox-screenshots/Tweak.png">
+    <img src="https://raw.githubusercontent.com/hzzmonetvn/Kaorios-Toolbox/main/Toolbox-screenshots/Tweak.png" alt="Tweak Screen" width="19%" />
+  </a>
+  <a href="https://raw.githubusercontent.com/hzzmonetvn/Kaorios-Toolbox/main/Toolbox-screenshots/Settings.png">
+    <img src="https://raw.githubusercontent.com/hzzmonetvn/Kaorios-Toolbox/main/Toolbox-screenshots/Settings.png" alt="Settings Screen" width="19%" />
+  </a>
+</p>
+
+### MIUIX UI (`miuix` — `2.0.6.4-g862cb98`)
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/hzzmonetvn/Kaorios-Toolbox/main/Toolbox-screenshots/Home_MIUIX.png">
+    <img src="https://raw.githubusercontent.com/hzzmonetvn/Kaorios-Toolbox/main/Toolbox-screenshots/Home_MIUIX.png" alt="MIUIX Home Screen" width="32%" />
+  </a>
+  <a href="https://raw.githubusercontent.com/hzzmonetvn/Kaorios-Toolbox/main/Toolbox-screenshots/Tools_MIUIX.png">
+    <img src="https://raw.githubusercontent.com/hzzmonetvn/Kaorios-Toolbox/main/Toolbox-screenshots/Tools_MIUIX.png" alt="MIUIX Spoof Screen" width="32%" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/hzzmonetvn/Kaorios-Toolbox/tree/main/Toolbox-screenshots">🔍 See more screenshots →</a>
+  <a href="https://github.com/hzzmonetvn/Kaorios-Toolbox/tree/main/Toolbox-screenshots">🔍 Browse all screenshots →</a>
 </p>
 
 ---
 
-## 🚀 Documentation & Usage Guide
+## ⬇️ Downloads (`2.0.6.4`)
 
-### 1. Framework & Services Patching (Android 13–17, Clean Stock)
+Download the latest release assets from [**Releases → `2.0.6.4`**](https://github.com/hzzmonetvn/Kaorios-Toolbox/releases/tag/2.0.6.4):
 
-Surgical smali bytecode patching applied to clean stock copies of `framework.jar`, `services.jar`, and optionally `SettingsProvider.apk`:
+- `classes.dex` — Framework payload DEX (`5c025f4`)
+- `KaoriosToolbox-2.0.6.4-g5c025f4.apk` — Standard UI APK (`beta`)
+- `KaoriosToolbox-2.0.6.4-miuix-g862cb98.apk` — MIUIX UI APK (`miuix`)
+- `libkaoripif-2.0.6.4-all-abis.zip` — Native `libkaoripif.so` for all 4 ABIs (`arm64-v8a`, `armeabi-v7a`, `x86_64`, `x86`)
+- `SHA256SUMS.txt` — SHA-256 checksums for all release assets
 
-- **Patch Guide (Automated & Manual):** Complete clean-stock instructions for unified patching (`script/kaorios_patcher.py`), register safety, hook placement, payload DEX import, and SELinux deployment:
-  - [English](Toolbox-docs/2.0.6+/Patch_Guide_2.0.6.2.md) | [Tiếng Việt](Toolbox-docs/2.0.6+/Patch_Guide_2.0.6.2_VI.md)
-- **OEM ROM Patch Guide & Annotated Smali Templates (HyperOS, One UI, ColorOS/OxygenOS/Realme UI, OriginOS/FuntouchOS, HarmonyOS/MagicOS):**
-  - [English](Toolbox-docs/2.0.6+/OEM_ROM_Patch_Guide.md) | [Tiếng Việt](Toolbox-docs/2.0.6+/OEM_ROM_Patch_Guide_VI.md)
-  - Ready-to-inspect clean-stock smali templates: [`Toolbox-docs/2.0.6+/Template/`](Toolbox-docs/2.0.6+/Template/)
-- **Unified Python Patcher CLI & Verification Reference:** [`script/README.md`](script/README.md)
+---
 
-### 2. Optional Framework Modifications
+## 🚀 Patching
 
-- **Disable Secure Flag (`WindowState.isSecureLocked`):**
-  - [English](Toolbox-docs/2.0.6+/Disable_Secure_Flag.md) | [Tiếng Việt](Toolbox-docs/2.0.6+/Disable_Secure_Flag_VI.md)
-- **CorePatch (Signature & Downgrade Verification Bypass):**
-  - [English](Toolbox-docs/2.0.6+/CorePatch.md) | [Tiếng Việt](Toolbox-docs/2.0.6+/CorePatch_VI.md)
-
-### 3. Cross-Platform Patcher Application Specification
-
-Architecture, Rust Core (`kaorios_core`) FFI/API contracts, OEM compatibility matrix, and UI/UX specification for the Kaorios Patcher App:
-
-- **Patcher App Specification:**
-  - [English](Toolbox-docs/2.0.6+/Patcher_App_Specification.md) | [Tiếng Việt](Toolbox-docs/2.0.6+/Patcher_App_Specification_VI.md)
-
-### 4. Standalone Native Rust CLI & TUI Dashboard
-
-Operate Play Integrity, Keybox profiles, and framework features in headless or shell environments without the Android application:
-
-- **Binary Documentation & Deployment:**
-  - [`bin/kaorios-toolbox/README.md`](bin/kaorios-toolbox/README.md)
-
-### 5. Init & Early-Boot System Property Configuration
-
-Spoof bootloader lock states, AVB/vbmeta properties, and build security flags before the Zygote process and Android framework initialize:
-
-- **Init Configuration (`init.kaorios.rc`):** [`bin/init/README.md`](bin/init/README.md)
-- **Property Override Reference:** [`bin/init/resetprop.md`](bin/init/resetprop.md)
-- **`kaorihelper` Binary Reference:** [`bin/resetprop/README.md`](bin/resetprop/README.md)
-- **Native PIF libc Hook Libraries:** [`bin/lib/README.md`](bin/lib/README.md)
-
-### 6. Root Helper Zygisk Module (Alternative to ROM Patching)
-
-For rooted users who prefer not to modify ROM system JARs, the companion Zygisk module provides runtime hook injection:
-- [KaoriosHelper GitHub Repository](https://github.com/hzzmonetvn/KaoriosHelper)
-
-> [!WARNING]
-> Do not enable the KaoriosHelper Zygisk module simultaneously with ROM-patched framework/services hooks for the same features.
+- **Automated Patcher (Android App & single-binary CLI):** [`hzzmonetvn/Kaorios-Patcher`](https://github.com/hzzmonetvn/Kaorios-Patcher)
+- **Manual Smali Patch Guide (2.0.6.4+):** [`docs/guide/manual.md`](docs/guide/manual.md)
 
 ---
 
