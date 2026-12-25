@@ -623,7 +623,7 @@ jobs:
             > "dist/lib/arm64-v8a/$toolbox_so_name"
 
           readelf="$ANDROID_SDK_ROOT/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/llvm-readelf"
-          for abi in arm64-v8a armeabi-v7a; do
+          for abi in arm64-v8a armeabi-v7a x86_64 x86; do
             build="$RUNNER_TEMP/pif-release-$abi"
             cmake -S native/libkaoripif -B "$build" \
               -DCMAKE_TOOLCHAIN_FILE="$ANDROID_SDK_ROOT/ndk/28.2.13676358/build/cmake/android.toolchain.cmake" \
@@ -638,6 +638,8 @@ jobs:
             case "$abi" in
               arm64-v8a) grep -F AArch64 "$build/libkaoripif.so.header" ;;
               armeabi-v7a) grep -F ARM "$build/libkaoripif.so.header" ;;
+              x86_64) grep -F 'Advanced Micro Devices X86-64' "$build/libkaoripif.so.header" ;;
+              x86) grep -F 'Intel 80386' "$build/libkaoripif.so.header" ;;
             esac
             "$readelf" --dyn-syms --wide "$so" > "$build/libkaoripif.so.symbols"
             grep -E "GLOBAL +DEFAULT +[0-9]+ +Java_android_security_kaorios_KaoriosPifInstaller_nativeInstallPif$" "$build/libkaoripif.so.symbols"
@@ -686,6 +688,8 @@ jobs:
               "lib/arm64-v8a/$toolbox_so_name" \
               "lib/arm64-v8a/$pif_so_name" \
               "lib/armeabi-v7a/$pif_so_name" \
+              "lib/x86_64/$pif_so_name" \
+              "lib/x86/$pif_so_name" \
               framework-r8/*.txt \
               BUILD-PROVENANCE.txt \
               > SHA256SUMS
