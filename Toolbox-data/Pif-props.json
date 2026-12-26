@@ -1,11 +1,11 @@
 {
-  "name": "Pixel 11 Pro (grizzly)",
+  "name": "Pixel 6a (bluejay)",
   "MANUFACTURER": "Google",
   "BRAND": "google",
-  "MODEL": "Pixel 11 Pro",
-  "DEVICE": "grizzly",
-  "PRODUCT": "grizzly_beta",
-  "FINGERPRINT": "google/grizzly_beta/grizzly:17/DP11.261109.014/17195202:user/release-keys",
+  "MODEL": "Pixel 6a",
+  "DEVICE": "bluejay",
+  "PRODUCT": "bluejay_beta",
+  "FINGERPRINT": "google/bluejay_beta/bluejay:17/DP11.261109.014/17195202:user/release-keys",
   "SECURITY_PATCH": "2026-12-05",
-  "DEVICE_INITIAL_SDK_INT": "37"
+  "DEVICE_INITIAL_SDK_INT": "32"
 }

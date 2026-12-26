@@ -30,7 +30,7 @@ OTA_URL = re.compile(
     r"https://dl\.google\.com/(?:dl/android/aosp|developers/android/[a-z0-9_-]+/images/ota)/"
     r"[a-z0-9_.-]+\.zip"
 )
-DEFAULT_DEVICE = "grizzly"
+DEFAULT_DEVICE = "bluejay"
 META_PATH = "META-INF/com/android/metadata"
 FILENAME = re.compile(r"(?P<device>[a-z0-9]+)_beta-ota-(?P<build>[a-z0-9.]+)-[0-9a-f]{8}\.zip")
 FINGERPRINT = re.compile(
