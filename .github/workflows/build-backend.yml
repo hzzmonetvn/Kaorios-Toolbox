@@ -1,0 +1,451 @@
+name: Build Backend Payload ZIP (DEX + libkaoripif)
+
+# Build nhanh backend (classes.dex + 4-ABI libkaoripif.so) gộp chung 1 file
+# kaorios-backend-<version>.zip để nhập thẳng vào Kaorios-Patcher (app hoặc CLI)
+# mà không cần build lại toàn bộ APK Toolbox hay Patcher.
+
+on:
+  workflow_dispatch:
+    inputs:
+      source_ref:
+        description: "Private source branch, tag, or commit SHA"
+        type: string
+        required: false
+        default: "beta"
+      build_dex:
+        description: "Build framework classes.dex"
+        type: boolean
+        required: false
+        default: true
+      build_libs:
+        description: "Build 4-ABI libkaoripif.so (arm64-v8a, armeabi-v7a, x86_64, x86)"
+        type: boolean
+        required: false
+        default: true
+      release_build:
+        description: "Release build: bare version and file name (no -g<commit> suffix)"
+        type: boolean
+        required: false
+        default: false
+      upload_telegram:
+        description: "Upload backend payload ZIP to Telegram"
+        type: boolean
+        required: false
+        default: true
+
+permissions:
+  contents: read
+
+env:
+  ANDROID_ALL_VERSION: 17-robolectric-15733970
+  ANDROID_ALL_SHA256: f6a41ad548bb45cccd3b1d4774cb50d57826dd319b6e5accd6b6269876e12d71
+  NDK_VERSION: 28.2.13676358
+  CMAKE_VERSION: 3.22.1
+
+concurrency:
+  group: build-backend-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build-backend:
+    name: Backend Payload ZIP
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+
+    defaults:
+      run:
+        shell: bash
+        working-directory: src
+
+    steps:
+      - name: Validate workflow inputs
+        working-directory: .
+        env:
+          BUILD_DEX: ${{ inputs.build_dex }}
+          BUILD_LIBS: ${{ inputs.build_libs }}
+        run: |
+          set -euo pipefail
+          if [[ "$BUILD_DEX" != "true" && "$BUILD_LIBS" != "true" ]]; then
+            echo "::error::At least one of build_dex or build_libs must be true"
+            exit 1
+          fi
+
+      - name: Checkout private source repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: hzzmonetvn/KaoriosToolbox-Frameowrk
+          ref: ${{ inputs.source_ref || 'beta' }}
+          token: ${{ secrets.PRIVATE_REPO_TOKEN }}
+          path: src
+          fetch-depth: 1
+          persist-credentials: false
+
+      - name: Resolve source commit and build version
+        env:
+          RELEASE_BUILD: ${{ inputs.release_build }}
+          SOURCE_REF: ${{ inputs.source_ref || 'beta' }}
+        run: |
+          set -euo pipefail
+          SOURCE_SHA="$(git rev-parse HEAD)"
+          echo "SOURCE_SHA=$SOURCE_SHA" >> "$GITHUB_ENV"
+
+          branch_name="${SOURCE_REF#refs/heads/}"
+          branch_name="${branch_name#refs/tags/}"
+          safe_branch="$(printf '%s' "$branch_name" | sed 's/[^A-Za-z0-9._-]/-/g; s/-\{2,\}/-/g; s/^-//; s/-$//')"
+          safe_branch="${safe_branch:-unknown}"
+          echo "BRANCH_NAME=$branch_name" >> "$GITHUB_ENV"
+          echo "SAFE_BRANCH=$safe_branch" >> "$GITHUB_ENV"
+
+          if [[ "$RELEASE_BUILD" == "true" ]]; then
+            suffix=""
+          else
+            suffix="-g${SOURCE_SHA:0:7}"
+          fi
+
+          if [[ -f tools/stamp-build-version.py ]]; then
+            python3 tools/stamp-build-version.py --check
+            version="$(python3 tools/stamp-build-version.py --suffix="$suffix")"
+          else
+            base="$(grep -oP 'versionName = .*"\K[0-9]+(\.[0-9]+){3}' framework/build.gradle.kts 2>/dev/null | head -n 1 || true)"
+            if [[ -z "$base" ]]; then
+              base="$(grep -oP 'versionName = .*"\K[0-9]+(\.[0-9]+){3}' app/build.gradle.kts | head -n 1)"
+            fi
+            version="${base:?}${suffix}"
+          fi
+
+          echo "KAORIOS_BUILD_VERSION=$version" >> "$GITHUB_ENV"
+          echo "Backend version: $version (branch=$branch_name, sha=${SOURCE_SHA:0:7})"
+          rm -rf -- dist
+          mkdir -p dist/payload
+
+      - name: Set up Java 21 for Gradle
+        if: ${{ inputs.build_dex != false }}
+        uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - name: Set up Gradle without private build caching
+        if: ${{ inputs.build_dex != false }}
+        uses: gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c # v6.4.1
+        with:
+          cache-disabled: true
+
+      - name: Restore merged android.jar cache
+        if: ${{ inputs.build_dex != false }}
+        uses: actions/cache@caa296126883cff596d87d8935842f9db880ef25 # v5
+        with:
+          path: ~/merged-android-cache/android-37-merged.jar
+          key: android-public-stubs-v2-37-${{ env.ANDROID_ALL_SHA256 }}-${{ runner.os }}
+
+      - name: Install Android SDK 37
+        if: ${{ inputs.build_dex != false }}
+        run: |
+          set -euo pipefail
+          "$ANDROID_SDK_ROOT/cmdline-tools/latest/bin/sdkmanager" \
+            "platforms;android-37.0" \
+            "build-tools;37.0.0"
+          test -d "$ANDROID_SDK_ROOT/platforms/android-37.0"
+          test -d "$ANDROID_SDK_ROOT/build-tools/37.0.0"
+          [ -d "$ANDROID_SDK_ROOT/platforms/android-37" ] || \
+            ln -sfn android-37.0 "$ANDROID_SDK_ROOT/platforms/android-37"
+
+      - name: Install full AOSP API 37 compile stubs
+        if: ${{ inputs.build_dex != false }}
+        run: |
+          set -euo pipefail
+          public_android="$ANDROID_SDK_ROOT/platforms/android-37.0/android.jar"
+          core_modules="$ANDROID_SDK_ROOT/platforms/android-37.0/core-for-system-modules.jar"
+          cached_jar="$HOME/merged-android-cache/android-37-merged.jar"
+
+          if [ -f "$cached_jar" ]; then
+            echo "Cache hit — reusing merged android.jar."
+            test -f "$public_android"
+            install -m 0644 "$cached_jar" "$public_android"
+          else
+            echo "Cache miss — downloading and merging AOSP API 37 stubs."
+            android_all="$RUNNER_TEMP/android-all-${ANDROID_ALL_VERSION}.jar"
+            merged_dir="$RUNNER_TEMP/android-api-37-merged"
+            merged_android="$RUNNER_TEMP/android-api-37-merged.jar"
+            android_all_url="org/robolectric/android-all/${ANDROID_ALL_VERSION}/android-all-${ANDROID_ALL_VERSION}.jar"
+            downloaded=0
+            for base in \
+              https://repo.maven.apache.org/maven2 \
+              https://maven-central.storage-download.googleapis.com/maven2 \
+              https://repo1.maven.org/maven2; do
+              echo "Downloading android-all from $base"
+              if curl --fail --location --retry 3 --retry-delay 5 --progress-bar \
+                --output "$android_all" "$base/$android_all_url"; then
+                downloaded=1
+                break
+              fi
+              echo "::warning::Download failed from $base; trying next mirror."
+            done
+            if [ "$downloaded" -ne 1 ]; then
+              echo "::error::Failed to download android-all-${ANDROID_ALL_VERSION}.jar"
+              exit 1
+            fi
+            echo "${ANDROID_ALL_SHA256}  ${android_all}" | sha256sum --check --strict
+            unzip -tq "$android_all"
+
+            test -f "$public_android"
+            test -f "$core_modules"
+            mkdir -p "$merged_dir"
+            unzip -q "$public_android" -d "$merged_dir"
+            unzip -oq "$core_modules" -d "$merged_dir"
+            unzip -oq "$android_all" -d "$merged_dir"
+            jar --create --file "$merged_android" --no-manifest -C "$merged_dir" .
+
+            mkdir -p "$HOME/merged-android-cache"
+            cp "$merged_android" "$cached_jar"
+            install -m 0644 "$merged_android" "$public_android"
+          fi
+
+          unzip -Z1 "$public_android" > "$RUNNER_TEMP/android-api-37-merged.entries"
+          grep -Fx "java/lang/Object.class" "$RUNNER_TEMP/android-api-37-merged.entries"
+          grep -Fx "android/app/ActivityThread.class" "$RUNNER_TEMP/android-api-37-merged.entries"
+          grep -Fx "android/hardware/security/keymint/KeyParameter.class" "$RUNNER_TEMP/android-api-37-merged.entries"
+          unzip -tq "$public_android"
+
+      - name: Build and verify framework classes.dex
+        if: ${{ inputs.build_dex != false }}
+        run: |
+          set -euo pipefail
+          chmod +x gradlew
+          ./gradlew :framework:assembleRelease -x lintVitalRelease --no-daemon --stacktrace
+
+          framework_apk="$(find framework/build/outputs/apk/release -maxdepth 1 -type f -name '*.apk' -print -quit)"
+          if [[ -z "$framework_apk" ]]; then
+            echo "::error::Framework release APK not found"
+            exit 1
+          fi
+          unzip -tq "$framework_apk"
+
+          apkanalyzer="$ANDROID_SDK_ROOT/cmdline-tools/latest/bin/apkanalyzer"
+          test -x "$apkanalyzer"
+          framework_packages="$RUNNER_TEMP/kaorios-framework-packages.txt"
+          "$apkanalyzer" dex packages --defined-only "$framework_apk" > "$framework_packages"
+          grep -F 'com.kousei.framework.KaoriosFramework' "$framework_packages"
+          grep -F 'android.security.kaorios.KaoriosHook' "$framework_packages"
+          grep -F 'android.security.kaorios.KaoriosPifInstaller' "$framework_packages"
+          for api_class in AdvancedPolicyClient AdvancedPolicyRuntimeStatus AdvancedPolicyService AdvancedPolicySnapshot IAdvancedPolicyService 'IAdvancedPolicyService$Stub' 'IAdvancedPolicyService$Stub$Proxy' SettingDecisionParcel ServiceManagerBridge; do
+            grep -F "android.security.kaorios.settings.$api_class" "$framework_packages"
+          done
+
+          dex_entries="$(unzip -Z1 "$framework_apk" | grep -E '^classes([0-9]+)?\.dex$' || true)"
+          if [[ "$dex_entries" != "classes.dex" ]]; then
+            echo "::error::Framework APK must contain a single classes.dex; found: ${dex_entries:-none}"
+            exit 1
+          fi
+
+          mkdir -p dist/payload
+          unzip -p "$framework_apk" classes.dex > dist/payload/classes.dex
+          test -s dist/payload/classes.dex
+          if [[ "$(LC_ALL=C head -c 3 dist/payload/classes.dex)" != "dex" ]]; then
+            echo "::error::Extracted classes.dex does not have valid DEX magic"
+            exit 1
+          fi
+
+      - name: Install Android NDK and CMake for libkaoripif
+        if: ${{ inputs.build_libs != false }}
+        run: |
+          set -euo pipefail
+          "$ANDROID_SDK_ROOT/cmdline-tools/latest/bin/sdkmanager" \
+            "ndk;${NDK_VERSION}" \
+            "cmake;${CMAKE_VERSION}"
+          test -d "$ANDROID_SDK_ROOT/ndk/${NDK_VERSION}"
+          test -d "$ANDROID_SDK_ROOT/cmake/${CMAKE_VERSION}"
+
+      - name: Build and verify 4-ABI libkaoripif.so
+        if: ${{ inputs.build_libs != false }}
+        run: |
+          set -euo pipefail
+          readelf="$ANDROID_SDK_ROOT/ndk/${NDK_VERSION}/toolchains/llvm/prebuilt/linux-x86_64/bin/llvm-readelf"
+          jobs="$(nproc)"
+          for abi in arm64-v8a armeabi-v7a x86_64 x86; do
+            build="$RUNNER_TEMP/pif-backend-$abi"
+            cmake -S native/libkaoripif -B "$build" \
+              -DCMAKE_TOOLCHAIN_FILE="$ANDROID_SDK_ROOT/ndk/${NDK_VERSION}/build/cmake/android.toolchain.cmake" \
+              -DANDROID_ABI="$abi" -DANDROID_PLATFORM=android-31 \
+              -DANDROID_STL=c++_static -DCMAKE_BUILD_TYPE=Release
+            cmake --build "$build" --parallel "$jobs"
+
+            so="$build/libkaoripif.so"
+            test -s "$so"
+            "$readelf" -h "$so" > "$build/header.txt"
+            grep -F 'DYN (Shared object file)' "$build/header.txt"
+            case "$abi" in
+              arm64-v8a)
+                grep -F AArch64 "$build/header.txt"
+                dest="dist/payload/system/lib64/libkaoripif.so"
+                ;;
+              armeabi-v7a)
+                grep -F ARM "$build/header.txt"
+                dest="dist/payload/system/lib/libkaoripif.so"
+                ;;
+              x86_64)
+                grep -F 'Advanced Micro Devices X86-64' "$build/header.txt"
+                dest="dist/payload/kaoripif/x86_64/libkaoripif.so"
+                ;;
+              x86)
+                grep -F 'Intel 80386' "$build/header.txt"
+                dest="dist/payload/kaoripif/x86/libkaoripif.so"
+                ;;
+            esac
+            "$readelf" --dyn-syms --wide "$so" > "$build/symbols.txt"
+            grep -E "GLOBAL +DEFAULT +[0-9]+ +Java_android_security_kaorios_KaoriosPifInstaller_nativeInstallPif$" "$build/symbols.txt"
+            mkdir -p "$(dirname "$dest")"
+            install -m 0644 "$so" "$dest"
+          done
+
+      - name: Package kaorios-backend ZIP
+        env:
+          BUILD_DEX: ${{ inputs.build_dex }}
+          BUILD_LIBS: ${{ inputs.build_libs }}
+        run: |
+          set -euo pipefail
+          version="${KAORIOS_BUILD_VERSION:?}"
+          zip_name="kaorios-backend-${version}.zip"
+          zip_path="dist/${zip_name}"
+
+          has_dex="false"
+          [[ -s dist/payload/classes.dex ]] && has_dex="true"
+          abis=""
+          if [[ -s dist/payload/system/lib64/libkaoripif.so ]]; then abis="${abis}arm64-v8a,"; fi
+          if [[ -s dist/payload/system/lib/libkaoripif.so ]]; then abis="${abis}armeabi-v7a,"; fi
+          if [[ -s dist/payload/kaoripif/x86_64/libkaoripif.so ]]; then abis="${abis}x86_64,"; fi
+          if [[ -s dist/payload/kaoripif/x86/libkaoripif.so ]]; then abis="${abis}x86,"; fi
+          abis="${abis%,}"
+
+          printf 'version=%s\ntag=v%s\ncommit=%s\nbranch=%s\nhas_dex=%s\nabis=%s\n' \
+            "$version" "$version" "${SOURCE_SHA:0:7}" "$BRANCH_NAME" "$has_dex" "$abis" \
+            > dist/payload/backend.properties
+
+          (
+            cd dist/payload
+            mapfile -t payload_files < <(find . -type f ! -name 'SHA256SUMS' ! -name 'backend.properties' | sed 's|^\./||' | sort)
+            sha256sum "${payload_files[@]}" > SHA256SUMS
+          )
+
+          python3 - dist/payload "$zip_path" <<'PYZIP'
+          import sys, zipfile
+          from pathlib import Path
+
+          root = Path(sys.argv[1])
+          out_zip = Path(sys.argv[2])
+          files = sorted(p for p in root.rglob("*") if p.is_file())
+          with zipfile.ZipFile(out_zip, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9) as zf:
+              for p in files:
+                  rel = p.relative_to(root).as_posix()
+                  info = zipfile.ZipInfo(rel, date_time=(1980, 1, 1, 0, 0, 0))
+                  info.compress_type = zipfile.ZIP_DEFLATED
+                  info.external_attr = 0o644 << 16
+                  zf.writestr(info, p.read_bytes())
+
+          with zipfile.ZipFile(out_zip, "r") as zf:
+              bad = zf.testzip()
+              if bad is not None:
+                  raise SystemExit(f"Corrupt zip entry: {bad}")
+              print("Entries:", zf.namelist())
+          PYZIP
+
+          (cd dist && sha256sum "$zip_name" > SHA256SUMS)
+          cp dist/SHA256SUMS dist/SHA256SUMS.txt
+          echo "BACKEND_ZIP_NAME=$zip_name" >> "$GITHUB_ENV"
+
+          {
+            echo "## Kaorios Backend Payload ZIP"
+            echo
+            echo "- File: \`${zip_name}\`"
+            echo "- Branch: \`${BRANCH_NAME}\`"
+            echo "- Commit: \`${SOURCE_SHA}\`"
+            echo "- DEX included: \`${has_dex}\`"
+            echo "- Native ABIs: \`${abis:-none}\`"
+            echo
+            echo '```text'
+            cat dist/payload/SHA256SUMS
+            echo "---"
+            cat dist/SHA256SUMS
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload backend ZIP to GitHub Actions
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: kaorios-backend-${{ env.KAORIOS_BUILD_VERSION }}-${{ github.run_id }}
+          path: |
+            src/dist/kaorios-backend-*.zip
+            src/dist/SHA256SUMS
+            src/dist/SHA256SUMS.txt
+          if-no-files-found: error
+          retention-days: 7
+
+      - name: Upload backend ZIP to Telegram
+        if: ${{ inputs.upload_telegram != false }}
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_THREAD_ID: ${{ secrets.TELEGRAM_THREAD_ID }}
+        run: |
+          set -euo pipefail
+          if [[ -z "${TELEGRAM_BOT_TOKEN:-}" || -z "${TELEGRAM_CHAT_ID:-}" ]]; then
+            echo "::warning::Telegram upload skipped: missing TELEGRAM_BOT_TOKEN or TELEGRAM_CHAT_ID secrets."
+            exit 0
+          fi
+          if [[ ! -f tools/upload_telegram.py ]]; then
+            echo "::warning::Telegram upload skipped: tools/upload_telegram.py not present in source_ref."
+            exit 0
+          fi
+          short_sha="$(git rev-parse --short=7 HEAD)"
+          commit_msg="$(git log -1 --pretty=%B | sed '/^[[:space:]]*$/d' | tr '\r' ' ')"
+          caption="[${BRANCH_NAME}] [backend] ${short_sha}: ${commit_msg}"
+          help_out="$(python3 tools/upload_telegram.py --help 2>&1 || true)"
+          caption_args=()
+          if [[ "$help_out" == *"--caption"* ]]; then
+            caption_args=(--caption "$caption")
+          fi
+          tg_name="kaorios-backend-${SAFE_BRANCH}-${KAORIOS_BUILD_VERSION}.zip"
+          python3 tools/upload_telegram.py \
+            --file "dist/${BACKEND_ZIP_NAME}" \
+            --filename "$tg_name" \
+            "${caption_args[@]}"
+
+      - name: Upload backend ZIP to tempfile
+        run: |
+          set -euo pipefail
+          file="dist/${BACKEND_ZIP_NAME}"
+          fname="${BACKEND_ZIP_NAME}"
+          echo "### Download Artifact (tempfile)" >> "$GITHUB_STEP_SUMMARY"
+          echo "| File | Download URL |" >> "$GITHUB_STEP_SUMMARY"
+          echo "|---|---|" >> "$GITHUB_STEP_SUMMARY"
+          ok=0
+          url=""
+          for attempt in 1 2 3 4; do
+            resp_file="$(mktemp)"
+            http_code="$(curl --silent --show-error --proto '=https' --tlsv1.2 \
+              --connect-timeout 15 --max-time 180 \
+              -o "$resp_file" -w '%{http_code}' \
+              -F "file=@$file" -F "expire=172800" \
+              https://tmpfiles.org/api/v1/upload || true)"
+            resp="$(cat "$resp_file")"
+            rm -f "$resp_file"
+            if [[ "${http_code:-000}" =~ ^2[0-9][0-9]$ ]]; then
+              if url=$(jq -er '.data.url | select(type == "string" and length > 0)' <<<"$resp" 2>/dev/null); then
+                if [[ "$url" == https://tmpfiles.org/* && "$url" != *']('* && "$url" != *')'* && "$url" != *'['* && "$url" != *']'* && "$url" != *' '* && ! "$url" =~ [[:space:][:cntrl:]] ]]; then
+                  ok=1
+                  break
+                fi
+              fi
+            fi
+            if (( attempt < 4 )); then
+              sleep "$((5 * (2 ** (attempt - 1))))"
+            fi
+          done
+          if (( ok == 1 )); then
+            dl_url=$(sed 's|tmpfiles.org/|tmpfiles.org/dl/|' <<<"$url")
+            echo "Artifact $fname: $dl_url"
+            echo "| \`$fname\` | [Download $fname]($dl_url) |" >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "::warning::tmpfiles.org upload failed for $fname; use GitHub Actions artifact archive."
+            echo "| \`$fname\` | Upload failed (use GitHub Actions artifact) |" >> "$GITHUB_STEP_SUMMARY"
+          fi
