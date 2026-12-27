@@ -13,20 +13,20 @@ For **version 2.0.4.0 and below**, see the legacy repository:
 
 ## ✨ Features (2.0.6.4)
 
-- ✅ **Play Integrity Fix:** BASIC / DEVICE / STRONG verdict support with PIF fingerprint management, Keybox status/sync, RKP Keybox generation (Android 15+), and Direct Play Integrity API checks.
+- ✅ **Play Integrity Fix:** Android 13–17 support with hardware-first Keystore2/PIF hooks (OemPorts10T / Yasvara 17.0 alignment), BASIC / DEVICE / STRONG verdicts, RKP Keybox generation (Android 15+) with Android 14 `HARDWARE_TYPE_UNAVAILABLE` fallback, and Direct Play Integrity API checks.
 - 🧩 **Per-App Device & Hardware Spoofing:** Device / Model / CPU-GPU / Hardware spoofing presets (including Google Photos unlimited backup) scoped per app.
 - 🙈 **Hide App List (HMA) & Package Visibility:** Per-caller package visibility filtering across `ComputerEngine` and `AppsFilterBase`.
 - 🛠️ **Hide Developer Options, ADB & Accessibility:** Surgical `Settings$NameValueCache`, `ContentProvider$Transport`, and `AccessibilityManagerService` hooks.
 - 📦 **Installer Source Spoofing & Optional `FLAG_SECURE` Disable:** Clean installer spoofing and opt-in screenshot/screen-recording unlock.
 - 🔓 **Standalone FakeGApps (microG) & OTA Payload Dumper:** Opt-in FakeGApps patch option (never run automatically) and built-in `payload.bin` partition extractor.
-- 🎨 **Dual UI Builds:** **Standard** (Material / OxygenOS style) and **MIUIX** (HyperOS glass UI).
+- 🎨 **Dual UI Builds:** **Standard** (Material / OxygenOS style) and **MIUIX** (HyperOS glass UI with optimized morph transitions and animated splash).
 - 🧱 **4-ABI Native Support:** `libkaoripif.so` built for `arm64-v8a`, `armeabi-v7a`, `x86_64`, and `x86`, backed by the Rust/Blood native core.
 
 ---
 
 ## 🖼️ Screenshots
 
-### Standard UI (`beta` — `2.0.6.4-g5c025f4`)
+### Standard UI (`beta` — `2.0.6.4-g58e091f`)
 
 <p align="center">
   <a href="https://raw.githubusercontent.com/hzzmonetvn/Kaorios-Toolbox/main/Toolbox-screenshots/Home.png">
@@ -46,7 +46,7 @@ For **version 2.0.4.0 and below**, see the legacy repository:
   </a>
 </p>
 
-### MIUIX UI (`miuix` — `2.0.6.4-g862cb98`)
+### MIUIX UI (`miuix` — `2.0.6.4-g96423d0`)
 
 <p align="center">
   <a href="https://raw.githubusercontent.com/hzzmonetvn/Kaorios-Toolbox/main/Toolbox-screenshots/Home_MIUIX.png">
@@ -67,10 +67,11 @@ For **version 2.0.4.0 and below**, see the legacy repository:
 
 Download the latest release assets from [**Releases → `2.0.6.4`**](https://github.com/hzzmonetvn/Kaorios-Toolbox/releases/tag/2.0.6.4):
 
-- `classes.dex` — Framework payload DEX (`5c025f4`)
-- `KaoriosToolbox-2.0.6.4-g5c025f4.apk` — Standard UI APK (`beta`)
-- `KaoriosToolbox-2.0.6.4-miuix-g862cb98.apk` — MIUIX UI APK (`miuix`)
+- `classes.dex` — Framework payload DEX (`58e091f`)
+- `KaoriosToolbox-2.0.6.4-g58e091f.apk` — Standard UI APK (`beta`)
+- `KaoriosToolbox-2.0.6.4-miuix-g96423d0.apk` — MIUIX UI APK (`miuix`)
 - `libkaoripif-2.0.6.4-all-abis.zip` — Native `libkaoripif.so` for all 4 ABIs (`arm64-v8a`, `armeabi-v7a`, `x86_64`, `x86`)
+- `kaorios-backend-2.0.6.4-g58e091f.zip` — Combined backend payload ZIP (`classes.dex` + 4-ABI `libkaoripif.so`) for direct import in Kaorios-Patcher
 - `SHA256SUMS.txt` — SHA-256 checksums for all release assets
 
 ---
