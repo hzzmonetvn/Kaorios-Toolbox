@@ -67,11 +67,11 @@ For **version 2.0.4.0 and below**, see the legacy repository:
 
 Download the latest release assets from [**Releases → `2.0.6.4`**](https://github.com/hzzmonetvn/Kaorios-Toolbox/releases/tag/2.0.6.4):
 
-- `classes.dex` — Framework payload DEX (`58e091f`)
+- `classes.dex` — Framework payload DEX (`6d974b6`, Android 12–17 pure `bcprov` hotfix)
 - `KaoriosToolbox-2.0.6.4-g58e091f.apk` — Standard UI APK (`beta`)
 - `KaoriosToolbox-2.0.6.4-miuix-g96423d0.apk` — MIUIX UI APK (`miuix`)
 - `libkaoripif-2.0.6.4-all-abis.zip` — Native `libkaoripif.so` for all 4 ABIs (`arm64-v8a`, `armeabi-v7a`, `x86_64`, `x86`)
-- `kaorios-backend-2.0.6.4-g58e091f.zip` — Combined backend payload ZIP (`classes.dex` + 4-ABI `libkaoripif.so`) for direct import in Kaorios-Patcher
+- `kaorios-backend-2.0.6.4-g6d974b6.zip` — Combined backend payload ZIP (`classes.dex` + 4-ABI `libkaoripif.so`) for direct import in Kaorios-Patcher
 - `SHA256SUMS.txt` — SHA-256 checksums for all release assets
 
 ---
