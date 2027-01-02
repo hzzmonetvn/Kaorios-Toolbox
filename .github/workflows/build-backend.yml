@@ -1,4 +1,4 @@
-name: Build Backend Payload ZIP (DEX + libkaoripif)
+name: Build Core Payload ZIP (Framework DEX + libkaoripif)
 
 # Build nhanh backend (classes.dex + 4-ABI libkaoripif.so) gộp chung 1 file
 # kaorios-backend-<version>.zip để nhập thẳng vào Kaorios-Patcher (app hoặc CLI)
@@ -11,7 +11,7 @@ on:
         description: "Private source branch, tag, or commit SHA"
         type: string
         required: false
-        default: "beta"
+        default: "core"
       build_dex:
         description: "Build framework classes.dex"
         type: boolean
@@ -74,7 +74,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: hzzmonetvn/KaoriosToolbox-Frameowrk
-          ref: ${{ inputs.source_ref || 'beta' }}
+          ref: ${{ inputs.source_ref || 'core' }}
           token: ${{ secrets.PRIVATE_REPO_TOKEN }}
           path: src
           fetch-depth: 1
@@ -83,7 +83,7 @@ jobs:
       - name: Resolve source commit and build version
         env:
           RELEASE_BUILD: ${{ inputs.release_build }}
-          SOURCE_REF: ${{ inputs.source_ref || 'beta' }}
+          SOURCE_REF: ${{ inputs.source_ref || 'core' }}
         run: |
           set -euo pipefail
           SOURCE_SHA="$(git rev-parse HEAD)"
@@ -246,6 +246,19 @@ jobs:
             exit 1
           fi
 
+          # Export standalone boot API stub JAR alongside the ZIP (outside the Patcher ZIP schema).
+          fc="framework/build/intermediates/javac/release/compileReleaseJavaWithJavac/classes"
+          if [[ -f "$fc/com/kousei/framework/KaoriosFramework.class" ]]; then
+            api_dir="$RUNNER_TEMP/kaorios-framework-boot-api"
+            rm -rf "$api_dir"
+            mkdir -p "$api_dir/com/kousei/framework" "$api_dir/android/security/kaorios/settings"
+            find "$fc/com/kousei/framework" -maxdepth 1 -type f -name 'KaoriosFramework*.class' -exec cp {} "$api_dir/com/kousei/framework/" \;
+            for api_class in AdvancedPolicyClient AdvancedPolicyRuntimeStatus IAdvancedPolicyService SettingDecisionParcel ServiceManagerBridge; do
+              find "$fc/android/security/kaorios/settings" -maxdepth 1 -type f -name "${api_class}*.class" -exec cp {} "$api_dir/android/security/kaorios/settings/" \;
+            done
+            jar --create --file dist/kaorios-framework-boot-api.jar --no-manifest -C "$api_dir" .
+          fi
+
       - name: Install Android NDK and CMake for libkaoripif
         if: ${{ inputs.build_libs != false }}
         run: |
@@ -375,6 +388,7 @@ jobs:
           name: kaorios-backend-${{ env.KAORIOS_BUILD_VERSION }}-${{ github.run_id }}
           path: |
             src/dist/kaorios-backend-*.zip
+            src/dist/kaorios-framework-boot-api.jar
             src/dist/SHA256SUMS
             src/dist/SHA256SUMS.txt
           if-no-files-found: error

@@ -1,7 +1,9 @@
-name: Build APK and framework DEX
+name: Build Toolbox App APK (MIUIX)
 
-# Build app Toolbox và framework DEX từ private source repo (hzzmonetvn/KaoriosToolbox-Frameowrk)
-# được checkout vào thư mục src/ thông qua secret PRIVATE_REPO_TOKEN.
+# Build APK app Toolbox (MIUIX) từ nhánh `app` của hzzmonetvn/KaoriosToolbox-Frameowrk.
+# Khi `src/framework/build.gradle.kts` không tồn tại (nhánh `app` đã tách riêng),
+# workflow tự checkout nhánh `core` (`core_ref`) vào `core/` chỉ để biên dịch
+# boot API stubs (`KaoriosFramework` + `android.security.kaorios.settings.*`).
 #
 # Ký release APK bằng GitHub Actions Secrets:
 #   - KAORIOS_KEYSTORE_BASE64
@@ -9,27 +11,27 @@ name: Build APK and framework DEX
 #   - KAORIOS_KEY_ALIAS
 #   - KAORIOS_KEY_PASSWORD
 # Hoặc chọn unsigned_test=true khi dispatch để xuất bản test chưa ký.
-#
-# Gửi APK lên Telegram (tùy chọn, giống repo private) bằng GitHub Actions Secrets:
-#   - TELEGRAM_BOT_TOKEN
-#   - TELEGRAM_CHAT_ID
-#   - TELEGRAM_THREAD_ID (không bắt buộc)
 
 on:
   workflow_dispatch:
     inputs:
       source_ref:
-        description: "Private source branch, tag, or commit SHA"
+        description: "Private app source branch, tag, or commit SHA"
         type: string
         required: false
-        default: "hzzmonetvn/anthias"
+        default: "app"
+      core_ref:
+        description: "Private core source branch, tag, or commit SHA (for :framework boot API stubs)"
+        type: string
+        required: false
+        default: "core"
       unsigned_test:
         description: "Export unsigned test APK for manual signing (not a release)"
         type: boolean
         required: false
         default: false
       release_build:
-        description: "Release build: bare version and file names (no -g<commit> suffix). Needs signing; not with unsigned_test"
+        description: "Release build: bare version and file name (no -g<commit> suffix). Needs signing; not with unsigned_test"
         type: boolean
         required: false
         default: false
@@ -52,7 +54,7 @@ concurrency:
 
 jobs:
   build-release:
-    name: Android APK and framework DEX
+    name: Toolbox App APK (MIUIX)
     runs-on: ubuntu-24.04
     timeout-minutes: 60
 
@@ -62,13 +64,36 @@ jobs:
         working-directory: src
 
     steps:
-      - name: Checkout private source repository
+      - name: Checkout private app source repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: hzzmonetvn/KaoriosToolbox-Frameowrk
-          ref: ${{ inputs.source_ref || 'hzzmonetvn/anthias' }}
+          ref: ${{ inputs.source_ref || 'app' }}
           token: ${{ secrets.PRIVATE_REPO_TOKEN }}
           path: src
+          fetch-depth: 1
+          persist-credentials: false
+
+      - name: Detect layout and check out core branch for boot API stubs if split
+        working-directory: .
+        run: |
+          set -euo pipefail
+          if [[ -f src/framework/build.gradle.kts ]]; then
+            echo "NEEDS_CORE_CHECKOUT=false" >> "$GITHUB_ENV"
+            echo "Monorepo ref detected; compiling :framework boot stubs from src/."
+          else
+            echo "NEEDS_CORE_CHECKOUT=true" >> "$GITHUB_ENV"
+            echo "Split app branch detected; checking out core ref for :framework boot stubs."
+          fi
+
+      - name: Checkout private core source branch (boot API stubs only)
+        if: env.NEEDS_CORE_CHECKOUT == 'true'
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: hzzmonetvn/KaoriosToolbox-Frameowrk
+          ref: ${{ inputs.core_ref || 'core' }}
+          token: ${{ secrets.PRIVATE_REPO_TOKEN }}
+          path: core
           fetch-depth: 1
           persist-credentials: false
 
@@ -79,11 +104,17 @@ jobs:
           RELEASE_KEY_ALIAS: ${{ secrets.KAORIOS_KEY_ALIAS }}
           RELEASE_KEY_PASSWORD: ${{ secrets.KAORIOS_KEY_PASSWORD }}
         run: |
+          set -euo pipefail
           source_sha="$(git rev-parse HEAD)"
           echo "SOURCE_SHA=$source_sha" >> "$GITHUB_ENV"
-          echo "Building source commit $source_sha"
+          if [[ -d "${GITHUB_WORKSPACE}/core/.git" ]]; then
+            core_sha="$(git -C "${GITHUB_WORKSPACE}/core" rev-parse HEAD)"
+            echo "CORE_SHA=$core_sha" >> "$GITHUB_ENV"
+          else
+            echo "CORE_SHA=$source_sha" >> "$GITHUB_ENV"
+          fi
+          echo "Building app commit $source_sha (boot stubs from ${CORE_SHA:-$source_sha})"
           test -f app/build.gradle.kts
-          test -f framework/build.gradle.kts
           if [[ -n "${RELEASE_KEYSTORE_BASE64:-}" && -n "${RELEASE_STORE_PASSWORD:-}" && -n "${RELEASE_KEY_ALIAS:-}" && -n "${RELEASE_KEY_PASSWORD:-}" ]]; then
             echo "Signing credentials detected from GitHub Actions secrets."
           elif [[ -f KeySign/keystore.properties ]]; then
@@ -121,10 +152,8 @@ jobs:
             python3 tools/stamp-build-version.py --check
             version="$(python3 tools/stamp-build-version.py --suffix="$suffix")"
           else
-            # Older source refs cannot stamp their versionName: only the file names carry the commit.
             base="$(grep -oP 'versionName = .*"\K[0-9]+(\.[0-9]+){3}' app/build.gradle.kts | head -n 1)"
             version="${base:?}${suffix}"
-            echo "::warning::source predates tools/stamp-build-version.py; only file names carry the commit"
           fi
           {
             echo "KAORIOS_VERSION_SUFFIX=$suffix"
@@ -153,6 +182,7 @@ jobs:
       - name: Install Android SDK 37.0/37.2, NDK and CMake
         shell: bash
         run: |
+          set -euo pipefail
           "$ANDROID_SDK_ROOT/cmdline-tools/latest/bin/sdkmanager" \
             "platforms;android-37.0" \
             "platforms;android-37.2" \
@@ -164,36 +194,26 @@ jobs:
           test -d "$ANDROID_SDK_ROOT/build-tools/37.0.0"
           test -d "$ANDROID_SDK_ROOT/ndk/28.2.13676358"
           test -d "$ANDROID_SDK_ROOT/cmake/3.22.1"
-          # framework module khai compileSdk = 37: AGP resolve platforms/android-37.0
-          # khi cả 37.0 và 37.2 cùng cài. Symlink phải trỏ 37.0 — nơi chứa
-          # merged hidden-API stubs, không phải 37.2.
           [ -d "$ANDROID_SDK_ROOT/platforms/android-37" ] || \
             ln -sfn android-37.0 "$ANDROID_SDK_ROOT/platforms/android-37"
 
       - name: Install full AOSP API 37 compile stubs
         shell: bash
         run: |
-          # Merge vào android-37.0: framework compile qua AGP dùng platform này
-          # (compileSdk = 37 resolve về 37.0 trước), và bước boot-classpath bên
-          # dưới cũng đọc/ghi đè android-37.0.
+          set -euo pipefail
           public_android="$ANDROID_SDK_ROOT/platforms/android-37.0/android.jar"
           core_modules="$ANDROID_SDK_ROOT/platforms/android-37.0/core-for-system-modules.jar"
           cached_jar="$HOME/merged-android-cache/android-37-merged.jar"
 
           if [ -f "$cached_jar" ]; then
-            echo "Cache hit — dùng merged android.jar có sẵn, bỏ qua download ~1GB."
+            echo "Cache hit — dùng merged android.jar có sẵn."
             test -f "$public_android"
             install -m 0644 "$cached_jar" "$public_android"
           else
-            echo "Cache miss — download + merge AOSP stubs (chỉ chậm lần đầu)."
+            echo "Cache miss — download + merge AOSP stubs."
             android_all="$RUNNER_TEMP/android-all-${ANDROID_ALL_VERSION}.jar"
             merged_dir="$RUNNER_TEMP/android-api-37-merged"
             merged_android="$RUNNER_TEMP/android-api-37-merged.jar"
-
-            # Maven Central soft-rate-limits CI IPs (HTTP 429), and curl's own
-            # --retry cannot help when the limit outlasts it. Try the canonical
-            # host first, then community mirrors; the SHA256 check below decides
-            # whether what arrived is the file we asked for.
             android_all_url="org/robolectric/android-all/${ANDROID_ALL_VERSION}/android-all-${ANDROID_ALL_VERSION}.jar"
             downloaded=0
             for base in \
@@ -209,7 +229,7 @@ jobs:
               echo "::warning::Download failed from $base; trying the next mirror."
             done
             if [ "$downloaded" -ne 1 ]; then
-              echo "::error::Không tải được android-all-${ANDROID_ALL_VERSION}.jar từ mọi mirror."
+              echo "::error::Failed to download android-all-${ANDROID_ALL_VERSION}.jar"
               exit 1
             fi
             echo "${ANDROID_ALL_SHA256}  ${android_all}" | sha256sum --check --strict
@@ -234,40 +254,33 @@ jobs:
           grep -Fx "android/hardware/security/keymint/KeyParameter.class" "$RUNNER_TEMP/android-api-37-merged.entries"
           unzip -tq "$public_android"
 
-      - name: Add Kaorios framework API to compile boot classpath
+      - name: Build Kaorios framework boot API stub JAR (from core)
         shell: bash
         run: |
           set -euo pipefail
-          chmod +x gradlew
-          ./gradlew \
-            :framework:compileReleaseJavaWithJavac \
-            --no-daemon \
-            --no-build-cache
+          if [[ "$NEEDS_CORE_CHECKOUT" == "true" ]]; then
+            fw_root="${GITHUB_WORKSPACE}/core"
+          else
+            fw_root="${GITHUB_WORKSPACE}/src"
+          fi
+          (
+            cd "$fw_root"
+            chmod +x gradlew
+            ./gradlew :framework:compileReleaseJavaWithJavac --no-daemon --no-build-cache
+          )
 
-          # Boot API chèn vào CẢ hai platform:
-          #  - android-37.0: framework compile với compileSdk = 37 → AGP resolve 37.0
-          #    (đã merge AOSP stubs trước đó, giờ thêm boot API)
-          #  - android-37.2: app module pin compileSdk release(37){minor=2}, javac
-          #    bootclasspath chỉ chứa 37.2 — không có KaoriosFramework ở đây thì
-          #    :app:compileReleaseKotlin chết 277 unresolved reference.
-          framework_classes="framework/build/intermediates/javac/release/compileReleaseJavaWithJavac/classes"
+          framework_classes="$fw_root/framework/build/intermediates/javac/release/compileReleaseJavaWithJavac/classes"
           api_dir="$RUNNER_TEMP/kaorios-framework-boot-api"
           api_package="$api_dir/com/kousei/framework"
+          settings_api="$api_dir/android/security/kaorios/settings"
 
-          android_370="$ANDROID_SDK_ROOT/platforms/android-37.0/android.jar"
-          android_372="$ANDROID_SDK_ROOT/platforms/android-37.2/android.jar"
-          test -f "$android_370"
-          test -f "$android_372"
           test -f "$framework_classes/com/kousei/framework/KaoriosFramework.class"
-          mkdir -p "$api_package"
+          rm -rf "$api_dir"
+          mkdir -p "$api_package" "$settings_api"
           find "$framework_classes/com/kousei/framework" \
-            -maxdepth 1 \
-            -type f \
-            -name 'KaoriosFramework*.class' \
+            -maxdepth 1 -type f -name 'KaoriosFramework*.class' \
             -exec cp {} "$api_package/" \;
 
-          settings_api="$api_dir/android/security/kaorios/settings"
-          mkdir -p "$settings_api"
           for api_class in AdvancedPolicyClient AdvancedPolicyRuntimeStatus IAdvancedPolicyService SettingDecisionParcel ServiceManagerBridge; do
             test -f "$framework_classes/android/security/kaorios/settings/$api_class.class"
             find "$framework_classes/android/security/kaorios/settings" \
@@ -275,23 +288,24 @@ jobs:
               -exec cp {} "$settings_api/" \;
           done
 
-          for platform_jar in "$android_370" "$android_372"; do
-            jar --update --file "$platform_jar" -C "$api_dir" .
-            unzip -Z1 "$platform_jar" > "$RUNNER_TEMP/kaorios-api-entries"
-            grep -Fx "com/kousei/framework/KaoriosFramework.class" \
-              "$RUNNER_TEMP/kaorios-api-entries"
-            grep -Fx "android/security/kaorios/settings/AdvancedPolicyClient.class" \
-              "$RUNNER_TEMP/kaorios-api-entries"
-            grep -Fx "android/security/kaorios/settings/AdvancedPolicyRuntimeStatus.class" \
-              "$RUNNER_TEMP/kaorios-api-entries"
-            unzip -tq "$platform_jar"
-          done
+          boot_api_jar="$RUNNER_TEMP/kaorios-framework-boot-api.jar"
+          jar --create --file "$boot_api_jar" --no-manifest -C "$api_dir" .
+          echo "BOOT_API_JAR=$boot_api_jar" >> "$GITHUB_ENV"
 
-      - name: Install Rust toolchain and cargo-ndk
+          android_372="$ANDROID_SDK_ROOT/platforms/android-37.2/android.jar"
+          test -f "$android_372"
+          jar --update --file "$android_372" -C "$api_dir" .
+          unzip -Z1 "$android_372" > "$RUNNER_TEMP/kaorios-api-entries"
+          grep -Fx "com/kousei/framework/KaoriosFramework.class" "$RUNNER_TEMP/kaorios-api-entries"
+          grep -Fx "android/security/kaorios/settings/AdvancedPolicyClient.class" "$RUNNER_TEMP/kaorios-api-entries"
+          grep -Fx "android/security/kaorios/settings/AdvancedPolicyRuntimeStatus.class" "$RUNNER_TEMP/kaorios-api-entries"
+          unzip -tq "$android_372"
+
+      - name: Install Rust toolchain and cargo-ndk (for rkp_ta)
         shell: bash
         run: |
           set -euo pipefail
-          rustup toolchain install 1.98.0 --profile minimal --component rustfmt --component clippy --target aarch64-linux-android --target i686-linux-android --target x86_64-linux-android
+          rustup toolchain install 1.98.0 --profile minimal --target aarch64-linux-android
           rustup default 1.98.0
           cargo install cargo-ndk --version 3.5.4 --locked
 
@@ -336,66 +350,14 @@ jobs:
           file app/src/main/assets/rkp/rkp_ta
           ls -lh app/src/main/assets/rkp/rkp_ta
 
-      - name: Build app and framework release APKs
-        run: bash gradlew :framework:assembleRelease :app:assembleRelease --no-daemon --parallel --max-workers=2 --no-build-cache
-
-      - name: Test and build native Rust engine (aarch64-linux-android)
-        shell: bash
+      - name: Build app release APK
         run: |
           set -euo pipefail
-          cargo fmt --manifest-path rust_core/Cargo.toml --check
-          cargo clippy --manifest-path rust_core/Cargo.toml --all-targets --locked -- -D warnings
-          cargo test --manifest-path rust_core/Cargo.toml --locked
-          if [[ -f rust_app/Cargo.toml ]]; then
-            cargo test --manifest-path rust_app/Cargo.toml --no-default-features --locked
-            cargo doc --manifest-path rust_app/Cargo.toml --no-deps --locked
+          bash gradlew :app:assembleRelease \
+            "-PkaoriosFrameworkBootApi=${BOOT_API_JAR}" \
+            --no-daemon --parallel --max-workers=2 --no-build-cache
 
-            echo "Cross-compiling kaorios-toolbox standalone binary for aarch64-linux-android..."
-            NDK_TOOLCHAIN="$ANDROID_SDK_ROOT/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin"
-            export CARGO_TARGET_AARCH64_LINUX_ANDROID_LINKER="$NDK_TOOLCHAIN/aarch64-linux-android34-clang"
-            export CARGO_TARGET_AARCH64_LINUX_ANDROID_AR="$NDK_TOOLCHAIN/llvm-ar"
-            export CC_aarch64_linux_android="$NDK_TOOLCHAIN/aarch64-linux-android34-clang"
-            export AR_aarch64_linux_android="$NDK_TOOLCHAIN/llvm-ar"
-            test -x "$CC_aarch64_linux_android"
-            test -x "$AR_aarch64_linux_android"
-
-            cargo build \
-              --manifest-path rust_app/Cargo.toml \
-              --bin kaorios-toolbox \
-              --target aarch64-linux-android \
-              --release \
-              --no-default-features
-
-            test -f rust_app/target/aarch64-linux-android/release/kaorios-toolbox
-          fi
-
-      - name: Build and inspect native Rust development APK
-        run: |
-          set -euo pipefail
-          if [[ ! -d app-rust ]]; then
-            exit 0
-          fi
-          bash gradlew :app-rust:assembleDebug --no-daemon --no-build-cache
-          apk=app-rust/build/outputs/apk/debug/app-rust-debug.apk
-          unzip -tq "$apk"
-          unzip -Z1 "$apk" > "$RUNNER_TEMP/rust-apk.entries"
-          grep -Fx 'lib/arm64-v8a/libkaorios_rust_app.so' "$RUNNER_TEMP/rust-apk.entries"
-          if grep -Fq 'libkaorios_toolbox.so' "$RUNNER_TEMP/rust-apk.entries"; then
-            printf '%s\n' 'Baseline native library unexpectedly packaged in Rust APK.' >&2
-            exit 1
-          fi
-          "$ANDROID_SDK_ROOT/cmdline-tools/latest/bin/apkanalyzer" manifest print "$apk" > "$RUNNER_TEMP/rust-manifest.xml"
-          grep -F 'com.kousei.kaorios.rustdev' "$RUNNER_TEMP/rust-manifest.xml"
-          grep -F 'com.kousei.kaorios.rustapp.RustActivity' "$RUNNER_TEMP/rust-manifest.xml"
-          grep -F 'android.intent.category.LAUNCHER' "$RUNNER_TEMP/rust-manifest.xml"
-          unzip -p "$apk" lib/arm64-v8a/libkaorios_rust_app.so > "$RUNNER_TEMP/rust-app.so"
-          readelf="$ANDROID_SDK_ROOT/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/llvm-readelf"
-          "$readelf" -h "$RUNNER_TEMP/rust-app.so" | grep -F AArch64
-          "$readelf" --dyn-syms --wide "$RUNNER_TEMP/rust-app.so" > "$RUNNER_TEMP/rust-symbols.txt"
-          grep -w 'Java_com_kousei_kaorios_rustapp_RustActivity_requestBackNavigation' "$RUNNER_TEMP/rust-symbols.txt"
-          printf '%s\n' 'Native Rust development APK packaged; device launch is not verified. Development APK is excluded from release uploads.' >> "$GITHUB_STEP_SUMMARY"
-
-      - name: Remove boot framework helper classes from Toolbox APK
+      - name: Remove boot framework helper classes and sign Toolbox APK
         shell: bash
         env:
           SMALI_VERSION: 3.0.9
@@ -433,7 +395,7 @@ jobs:
           if grep -qE 'com\.kousei\.framework|android\.security\.kaorios' "$RUNNER_TEMP/toolbox-packages.txt"; then
             needs_strip=true
           else
-            echo "Toolbox APK đã sạch; không có class helper framework cần xóa."
+            echo "Toolbox APK is clean; no boot-framework classes to strip."
           fi
 
           if [[ "$needs_strip" == "true" ]]; then
@@ -454,7 +416,7 @@ jobs:
             shopt -s nullglob
             dex_files=("$apk_dir"/classes*.dex)
             if (( ${#dex_files[@]} == 0 )); then
-              echo "::error::Toolbox APK không chứa DEX"
+              echo "::error::Toolbox APK contains no DEX"
               exit 1
             fi
 
@@ -478,7 +440,7 @@ jobs:
             done
 
             if (( removed == 0 )); then
-              echo "::error::Không tìm thấy class helper framework trong DEX Toolbox để xóa"
+              echo "::error::Expected boot-framework classes were not found in Toolbox DEX"
               exit 1
             fi
 
@@ -510,8 +472,7 @@ jobs:
               "$aligned_apk"
             unset KAORIOS_STEP_STORE_PASS KAORIOS_STEP_KEY_PASS
 
-            "$ANDROID_SDK_ROOT/build-tools/37.0.0/apksigner" verify \
-              --verbose "$signed_apk"
+            "$ANDROID_SDK_ROOT/build-tools/37.0.0/apksigner" verify --verbose "$signed_apk"
             install -m 0644 "$signed_apk" "$app_apk"
             rm -f "$signing_file"
             signing_file=""
@@ -535,36 +496,24 @@ jobs:
               --key-pass env:KAORIOS_KEY_PASSWORD \
               --out "$signed_apk" \
               "$aligned_apk"
-            "$ANDROID_SDK_ROOT/build-tools/37.0.0/apksigner" verify \
-              --verbose "$signed_apk"
+            "$ANDROID_SDK_ROOT/build-tools/37.0.0/apksigner" verify --verbose "$signed_apk"
             install -m 0644 "$signed_apk" "$app_apk"
           elif [[ "${{ inputs.unsigned_test }}" == "true" ]]; then
             install -m 0644 "$aligned_apk" "$app_apk"
             echo "Unsigned test APK retained for manual signing; not a release."
           else
-            echo "::error::No signing credentials provided in environment or KeySign/keystore.properties; refusing to package an unsigned release APK."
+            echo "::error::No signing credentials provided; refusing to package an unsigned release APK."
             exit 1
           fi
 
-      - name: Prepare APKs and extract full framework DEX/Toolbox native library
+      - name: Verify APK and prepare dist artifacts
         shell: bash
         run: |
           set -euo pipefail
-
           app_apk="$(find app/build/outputs/apk/release -maxdepth 1 -type f -name '*.apk' -print -quit)"
-          framework_apk="$(find framework/build/outputs/apk/release -maxdepth 1 -type f -name '*.apk' -print -quit)"
-
-          if [[ -z "$app_apk" ]]; then
-            echo "::error::Không tìm thấy app release APK"
-            exit 1
-          fi
-          if [[ -z "$framework_apk" ]]; then
-            echo "::error::Không tìm thấy framework release APK"
-            exit 1
-          fi
-
+          test -n "$app_apk"
           unzip -tq "$app_apk"
-          unzip -tq "$framework_apk"
+
           if [[ "${{ inputs.unsigned_test }}" == "true" ]]; then
             echo "WARNING: Test APK exported without a signature requirement; sign before installation." >> "$GITHUB_STEP_SUMMARY"
           else
@@ -574,154 +523,54 @@ jobs:
 
           apkanalyzer="$ANDROID_SDK_ROOT/cmdline-tools/latest/bin/apkanalyzer"
           test -x "$apkanalyzer"
-
-          # Toolbox must link against the boot framework, never bundle its helper/hook classes.
           if "$apkanalyzer" dex packages --defined-only "$app_apk" | \
               grep -E 'com\.kousei\.framework|android\.security\.kaorios'; then
-            echo "::error::Toolbox APK vẫn đang đóng gói class của boot framework"
+            echo "::error::Toolbox APK must not bundle boot-framework classes"
             exit 1
           fi
 
-          toolbox_native_entry="lib/arm64-v8a/libkaorios_toolbox.so"
-          toolbox_native_count="$(unzip -Z1 "$app_apk" | grep -Fxc "$toolbox_native_entry" || true)"
-          if [[ "$toolbox_native_count" != "1" ]]; then
-            echo "::error::Toolbox APK thiếu ${toolbox_native_entry}"
-            exit 1
-          fi
-
-          framework_packages="$RUNNER_TEMP/kaorios-framework-packages.txt"
-          "$apkanalyzer" dex packages --defined-only "$framework_apk" > "$framework_packages"
-          grep -F 'com.kousei.framework.KaoriosFramework' "$framework_packages"
-          grep -F 'android.security.kaorios.KaoriosHook' "$framework_packages"
-          grep -F 'android.security.kaorios.KaoriosPifInstaller' "$framework_packages"
-
-          dex_entries="$(unzip -Z1 "$framework_apk" | grep -E '^classes([0-9]+)?\.dex$' || true)"
-          if [[ "$dex_entries" != "classes.dex" ]]; then
-            echo "::error::Framework APK phải chứa đúng một classes.dex; tìm thấy: ${dex_entries:-không có}"
-            exit 1
-          fi
+          readelf="$ANDROID_SDK_ROOT/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/llvm-readelf"
+          for entry in lib/arm64-v8a/libkaorios_toolbox.so lib/arm64-v8a/libkaorios_core.so; do
+            count="$(unzip -Z1 "$app_apk" | grep -Fxc "$entry" || true)"
+            if [[ "$count" != "1" ]]; then
+              echo "::error::Toolbox APK missing ${entry}"
+              exit 1
+            fi
+          done
 
           rm -rf -- dist
-          mkdir -p dist
+          mkdir -p dist/lib/arm64-v8a
           if [[ "${{ inputs.unsigned_test }}" == "true" ]]; then
             printf '%s\n' 'UNSIGNED TEST BUILD: APK must be signed before installation. Not a verified release.' > dist/UNSIGNED-TEST.txt
           fi
-          # Every CI file name carries the build version (2.0.6.4-g<commit>); only release_build
-          # leaves the bare version.
+
           version="${KAORIOS_BUILD_VERSION:?}"
           toolbox_apk_name="KaoriosToolbox-${version}.apk"
-          framework_apk_name="KaoriosFramework-${version}.apk"
-          dex_name="classes-${version}.dex"
           toolbox_so_name="libkaorios_toolbox-${version}.so"
-          pif_so_name="libkaoripif-${version}.so"
           cp "$app_apk" "dist/$toolbox_apk_name"
-          cp "$framework_apk" "dist/$framework_apk_name"
-          unzip -p "$framework_apk" classes.dex > "dist/$dex_name"
+          unzip -p "$app_apk" lib/arm64-v8a/libkaorios_toolbox.so > "dist/lib/arm64-v8a/$toolbox_so_name"
+          "$readelf" -h "dist/lib/arm64-v8a/$toolbox_so_name" | grep -F "AArch64"
 
-          mkdir -p dist/lib/arm64-v8a
-          unzip -p "$app_apk" "$toolbox_native_entry" \
-            > "dist/lib/arm64-v8a/$toolbox_so_name"
-
-          readelf="$ANDROID_SDK_ROOT/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/llvm-readelf"
-          for abi in arm64-v8a armeabi-v7a x86_64 x86; do
-            build="$RUNNER_TEMP/pif-release-$abi"
-            cmake -S native/libkaoripif -B "$build" \
-              -DCMAKE_TOOLCHAIN_FILE="$ANDROID_SDK_ROOT/ndk/28.2.13676358/build/cmake/android.toolchain.cmake" \
-              -DANDROID_ABI="$abi" -DANDROID_PLATFORM=android-31 \
-              -DANDROID_STL=c++_static -DCMAKE_BUILD_TYPE=Release
-            cmake --build "$build" --parallel 2
-            mkdir -p "dist/lib/$abi"
-            so="$build/libkaoripif.so"
-            test -s "$so"
-            "$readelf" -h "$so" > "$build/libkaoripif.so.header"
-            grep -F 'DYN (Shared object file)' "$build/libkaoripif.so.header"
-            case "$abi" in
-              arm64-v8a) grep -F AArch64 "$build/libkaoripif.so.header" ;;
-              armeabi-v7a) grep -F ARM "$build/libkaoripif.so.header" ;;
-              x86_64) grep -F 'Advanced Micro Devices X86-64' "$build/libkaoripif.so.header" ;;
-              x86) grep -F 'Intel 80386' "$build/libkaoripif.so.header" ;;
-            esac
-            "$readelf" --dyn-syms --wide "$so" > "$build/libkaoripif.so.symbols"
-            grep -E "GLOBAL +DEFAULT +[0-9]+ +Java_android_security_kaorios_KaoriosPifInstaller_nativeInstallPif$" "$build/libkaoripif.so.symbols"
-            install -m 0644 "$so" "dist/lib/$abi/$pif_so_name"
-          done
-
-          mkdir -p dist/framework-r8
-          for report in mapping.txt usage.txt seeds.txt configuration.txt; do
-            test -s "framework/build/outputs/mapping/release/$report"
-            cp "framework/build/outputs/mapping/release/$report" dist/framework-r8/
-          done
-          cp "$framework_packages" dist/framework-r8/defined-packages.txt
-          printf 'version=%s\nsource=%s\nworkflow=%s\nrun=%s\nndk=28.2.13676358\napi=31\n' \
-            "$version" "$SOURCE_SHA" "$GITHUB_SHA" "$GITHUB_RUN_ID" > dist/BUILD-PROVENANCE.txt
-
-          if [[ -f rust_app/target/aarch64-linux-android/release/kaorios-toolbox ]]; then
-            cp rust_app/target/aarch64-linux-android/release/kaorios-toolbox dist/kaorios-toolbox
-            chmod +x dist/kaorios-toolbox
-            tar -czf dist/kaorios-toolbox-aarch64.tar.gz -C dist kaorios-toolbox
-          fi
-
-          if [[ ! -s "dist/$dex_name" ]]; then
-            echo "::error::classes.dex được tách ra nhưng đang rỗng"
-            exit 1
-          fi
-          if [[ "$(LC_ALL=C head -c 3 "dist/$dex_name")" != "dex" ]]; then
-            echo "::error::File được tách ra không có DEX magic hợp lệ"
-            exit 1
-          fi
-          test -s "dist/lib/arm64-v8a/$toolbox_so_name"
-          "$ANDROID_SDK_ROOT/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/llvm-readelf" \
-            -h "dist/lib/arm64-v8a/$toolbox_so_name" | grep -F "AArch64"
-
-          if [[ -f dist/kaorios-toolbox ]]; then
-            test -s dist/kaorios-toolbox
-            "$ANDROID_SDK_ROOT/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/llvm-readelf" \
-              -h dist/kaorios-toolbox | grep -F "AArch64"
-          fi
+          printf 'version=%s\napp_source=%s\ncore_source=%s\nworkflow=%s\nrun=%s\nndk=28.2.13676358\napi=31\n' \
+            "$version" "$SOURCE_SHA" "${CORE_SHA:-$SOURCE_SHA}" "$GITHUB_SHA" "$GITHUB_RUN_ID" > dist/BUILD-PROVENANCE.txt
 
           (
             cd dist
-            sha256sum \
-              "$toolbox_apk_name" \
-              "$framework_apk_name" \
-              "$dex_name" \
-              "lib/arm64-v8a/$toolbox_so_name" \
-              "lib/arm64-v8a/$pif_so_name" \
-              "lib/armeabi-v7a/$pif_so_name" \
-              "lib/x86_64/$pif_so_name" \
-              "lib/x86/$pif_so_name" \
-              framework-r8/*.txt \
-              BUILD-PROVENANCE.txt \
-              > SHA256SUMS
-            if [[ -f kaorios-toolbox ]]; then
-              sha256sum kaorios-toolbox kaorios-toolbox-aarch64.tar.gz >> SHA256SUMS
+            sha256sum "$toolbox_apk_name" "lib/arm64-v8a/$toolbox_so_name" BUILD-PROVENANCE.txt > SHA256SUMS
+            if [[ -f UNSIGNED-TEST.txt ]]; then
+              sha256sum UNSIGNED-TEST.txt >> SHA256SUMS
             fi
+            cp SHA256SUMS SHA256SUMS.txt
+            sha256sum --check SHA256SUMS
           )
-          if [[ -f dist/UNSIGNED-TEST.txt ]]; then
-            (cd dist && sha256sum UNSIGNED-TEST.txt >> SHA256SUMS)
-          fi
-          cp dist/SHA256SUMS dist/SHA256SUMS.txt
-          (cd dist && sha256sum --check SHA256SUMS)
-          tar -czf "$RUNNER_TEMP/Kaorios-complete.tar.gz" -C dist .
-          mv "$RUNNER_TEMP/Kaorios-complete.tar.gz" dist/
-          (cd dist && sha256sum Kaorios-complete.tar.gz > Kaorios-complete.tar.gz.sha256)
 
           {
-            echo "## Kaorios CI build artifacts"
+            echo "## Kaorios Toolbox App APK (MIUIX)"
             echo
-            echo "Version: \`${version}\`"
-            echo
-            echo "Commit: \`${SOURCE_SHA}\`"
-            echo
-            echo "Not verified as a release. The SHA-256 values below identify the artifacts produced by this run; no published release checksum exists to compare them against."
-            echo
-            echo "Toolbox APK: boot-framework helper classes excluded."
-            echo
-            echo "Toolbox native logic: \`lib/arm64-v8a/${toolbox_so_name}\` (AArch64)."
-            echo
-            echo "Toolbox native CLI binary: \`kaorios-toolbox\` (AArch64 standalone)."
-            echo
-            echo "Framework full DEX: \`${dex_name}\` extracted from \`${framework_apk_name}\`."
+            echo "- Version: \`${version}\`"
+            echo "- App commit: \`${SOURCE_SHA}\`"
+            echo "- Core stubs commit: \`${CORE_SHA:-$SOURCE_SHA}\`"
+            echo "- Native libs: \`libkaorios_toolbox.so\` + \`libkaorios_core.so\` (arm64-v8a, Blood v0.0.22)"
             echo
             echo '```text'
             cat dist/SHA256SUMS
@@ -731,7 +580,7 @@ jobs:
       - name: Upload build artifacts to GitHub Actions
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
-          name: kaorios-build-${{ env.KAORIOS_BUILD_VERSION }}-${{ github.run_id }}
+          name: kaorios-toolbox-app-${{ env.KAORIOS_BUILD_VERSION }}-${{ github.run_id }}
           path: src/dist/
           if-no-files-found: error
           retention-days: 7
@@ -743,11 +592,11 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           TELEGRAM_THREAD_ID: ${{ secrets.TELEGRAM_THREAD_ID }}
-          SOURCE_REF: ${{ inputs.source_ref || 'hzzmonetvn/anthias' }}
+          SOURCE_REF: ${{ inputs.source_ref || 'app' }}
         run: |
           set -euo pipefail
           if [[ -z "${TELEGRAM_BOT_TOKEN:-}" || -z "${TELEGRAM_CHAT_ID:-}" ]]; then
-            echo "::warning::Telegram upload skipped: add TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID secrets to hzzmonetvn/Kaorios-Toolbox to enable Telegram delivery."
+            echo "::warning::Telegram upload skipped: missing TELEGRAM_BOT_TOKEN or TELEGRAM_CHAT_ID secrets."
             exit 0
           fi
           if [[ ! -f tools/upload_telegram.py ]]; then
@@ -757,7 +606,7 @@ jobs:
           branch_name="${SOURCE_REF#refs/heads/}"
           branch_name="${branch_name#refs/tags/}"
           safe_branch="$(printf '%s' "$branch_name" | sed 's/[^A-Za-z0-9._-]/-/g; s/-\{2,\}/-/g; s/^-//; s/-$//')"
-          safe_branch="${safe_branch:-unknown}"
+          safe_branch="${safe_branch:-app}"
           short_sha="$(git rev-parse --short=7 HEAD)"
           commit_msg="$(git log -1 --pretty=%B | sed '/^[[:space:]]*$/d' | tr '\r' ' ')"
           caption="[${branch_name}] ${short_sha}: ${commit_msg}"
@@ -785,78 +634,50 @@ jobs:
               "${caption_args[@]}"
           done
 
-      - name: Upload build artifacts to tempfile
+      - name: Upload Toolbox APK to tempfile
         shell: bash
         run: |
           set -euo pipefail
           echo "### Download Artifacts (tempfile)" >> "$GITHUB_STEP_SUMMARY"
           echo "| File | Download URL |" >> "$GITHUB_STEP_SUMMARY"
           echo "|---|---|" >> "$GITHUB_STEP_SUMMARY"
-          expected=0
           uploaded=0
-          max_attempts=4
-          while IFS= read -r -d '' file; do
-            # Publish only the Toolbox APK, the framework DEX and the native
-            # libraries. R8 reports, provenance, the standalone binary, the
-            # bundles and the checksum files stay in the job log and the
-            # GitHub artifact archive.
-            case "$file" in
-              dist/KaoriosToolbox-*.apk|dist/classes-*.dex|dist/lib/*/*.so) ;;
-              *) continue ;;
-            esac
-            fname=${file#dist/}
-            expected=$((expected + 1))
+          for file in dist/KaoriosToolbox-*.apk; do
+            [[ -f "$file" ]] || continue
+            fname="$(basename "$file")"
             echo "Uploading $fname to tempfile..."
-            resp=""
-            url=""
             ok=0
-            for attempt in $(seq 1 "$max_attempts"); do
+            url=""
+            for attempt in 1 2 3 4; do
               resp_file="$(mktemp)"
               http_code="$(curl --silent --show-error --proto '=https' --tlsv1.2 \
                 --connect-timeout 15 --max-time 180 \
                 -o "$resp_file" -w '%{http_code}' \
                 -F "file=@$file" -F "expire=172800" \
                 https://tmpfiles.org/api/v1/upload || true)"
-              http_code="${http_code:-000}"
               resp="$(cat "$resp_file")"
               rm -f "$resp_file"
-              if [[ "$http_code" =~ ^2[0-9][0-9]$ ]]; then
+              if [[ "${http_code:-000}" =~ ^2[0-9][0-9]$ ]]; then
                 if url=$(jq -er '.data.url | select(type == "string" and length > 0)' <<<"$resp" 2>/dev/null); then
                   if [[ "$url" == https://tmpfiles.org/* && "$url" != *']('* && "$url" != *')'* && "$url" != *'['* && "$url" != *']'* && "$url" != *' '* && ! "$url" =~ [[:space:][:cntrl:]] ]]; then
                     ok=1
                     break
                   fi
-                  echo "::warning::Attempt $attempt/$max_attempts returned unexpected/unsafe URL for $fname: $url"
-                else
-                  echo "::warning::Attempt $attempt/$max_attempts response missing URL for $fname: ${resp:0:240}"
                 fi
-              else
-                echo "::warning::Attempt $attempt/$max_attempts failed for $fname (HTTP $http_code): ${resp:0:240}"
               fi
-              if (( attempt < max_attempts )); then
-                sleep_s=$((5 * (2 ** (attempt - 1))))
-                echo "Retrying $fname in ${sleep_s}s..."
-                sleep "$sleep_s"
+              if (( attempt < 4 )); then
+                sleep "$((5 * (2 ** (attempt - 1))))"
               fi
             done
             if (( ok == 1 )); then
               dl_url=$(sed 's|tmpfiles.org/|tmpfiles.org/dl/|' <<<"$url")
-              echo "Artifact $fname: $dl_url"
               echo "| \`$fname\` | [Download $fname]($dl_url) |" >> "$GITHUB_STEP_SUMMARY"
               uploaded=$((uploaded + 1))
             else
-              echo "::warning::tmpfiles.org upload failed for $fname after $max_attempts attempts; download it from the GitHub Actions artifact archive."
               echo "| \`$fname\` | Upload failed (use GitHub Actions artifact) |" >> "$GITHUB_STEP_SUMMARY"
             fi
-          done < <(find dist -type f -print0)
-          if (( expected == 0 )); then
-            echo "::error::No publishable artifacts found in dist/"
+          done
+          if (( uploaded == 0 )); then
+            echo "::error::Không có file nào trong dist/ được upload"
             exit 1
           fi
-          if (( uploaded < expected )); then
-            echo "::warning::Uploaded $uploaded/$expected artifacts to tmpfiles.org; all artifacts are preserved in the GitHub Actions artifact archive."
-          fi
-          {
-            echo
-            echo "Only the Toolbox APK, the framework DEX and the native libraries are published here. The remaining outputs (R8 reports, provenance, standalone binary, bundles, checksums) are in the job log and the GitHub artifact archive; their SHA-256 values are listed above."
-          } >> "$GITHUB_STEP_SUMMARY"

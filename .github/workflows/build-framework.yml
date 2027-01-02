@@ -10,7 +10,7 @@ on:
         description: "Private source branch, tag, or commit SHA"
         type: string
         required: false
-        default: "hzzmonetvn/anthias"
+        default: "core"
 
 permissions:
   contents: read
@@ -39,7 +39,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: hzzmonetvn/KaoriosToolbox-Frameowrk
-          ref: ${{ inputs.source_ref || 'hzzmonetvn/anthias' }}
+          ref: ${{ inputs.source_ref || 'core' }}
           token: ${{ secrets.PRIVATE_REPO_TOKEN }}
           path: src
           fetch-depth: 1
